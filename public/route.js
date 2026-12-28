@@ -1,0 +1,73 @@
+function setupTheme(){
+ const button=$('night')
+ function render(){
+  const dark=document.documentElement.classList.contains('dark')
+  button.setAttribute('aria-label',dark?'الوضع النهاري':'الوضع الليلي')
+ }
+ button.onclick=()=>{
+  const dark=document.documentElement.classList.toggle('dark')
+  try{localStorage.whNight=dark?'1':'0'}catch{}
+  render()
+ }
+ render()
+}
+function visit(){
+ $('points').textContent=s.score
+ const index=codes.indexOf(params.get('level'))
+ const shared=location.hash.match(/^#daily-([ABC][12])$/)
+ if(shared)return location.replace('/daily/?level='+shared[1])
+ switch(screenName){
+ case 'home':{
+  const continuing=s.started&&s.i<s.ids.length&&(s.date==null||s.date===day())
+  const level=s.l>=3?codes[s.l-3]:'A1'
+  $('stage').textContent=continuing?(s.review?'مراجعة الأخطاء':s.date!=null?'تحدّي اليوم • '+level:s.l<3?levels[s.l]:'المستوى '+level+' • الجولة '+(s.round+1)):'المستوى '+level
+  if(continuing&&(s.i||s.choice!==null||s.l!==3||s.round||s.date!=null)){
+   $('welcome').textContent='كمّل من وين وقفت'
+   $('resumeText').textContent='السؤال '+(s.i+1)+' من '+s.ids.length+' • تقدّمك محفوظ على جهازك'
+   $('resume').querySelector('span').textContent='متابعة الجولة'
+  }else if(s.started&&s.i===s.ids.length){
+   $('welcome').textContent='جاهز لجولة جديدة؟'
+   $('resume').href='/levels/'
+   $('resume').querySelector('span').textContent='اختَر جولة'
+  }
+  break
+ }
+ case 'play':{
+  const l=Number(params.get('l')),r=Number(params.get('r')||0)
+  if(params.has('l')&&Number.isInteger(l)&&data[l]&&Number.isInteger(r)&&r>=0&&r<data[l].length/10){
+    start(l,r,params.get('mode')==='daily'&&l>=3?'daily':'normal')
+  }else if(!s.started)start(3)
+  else draw()
+  break
+ }
+ case 'daily':if(index>=0)dialog('تحدّي اليوم • '+codes[index],'عشر كلمات جديدة. اختبر نفسك وقارن نتيجتك مع أصدقائك.',[['ابدأ التحدّي',()=>start(index+3,0,'daily')],['اختَر مستوى آخر',()=>go('/daily/')]]);else menu(true);break
+ case 'levels':if(index>=0)rounds(index+3);else menu();break
+ case 'practice':classic();break
+ case 'writing':penHome();break
+ case 'conversation':topics();break
+ case 'placement':placement();break
+ case 'certificates':certificates();break
+ case 'stats':statistics();break
+ case 'leaderboard':starPage();break
+ case 'today':ranking(index>=0?index:Math.max(0,(s.l??3)-3));break
+ case 'profile':if(params.has('sync'))cloud.panel(s,log,playerName());else if(params.has('edit')){
+   document.querySelector('.account').hidden=true
+   const to=['leaderboard','today'].includes(params.get('back'))?params.get('back'):'profile'
+   editPlayer(()=>go('/'+to+'/'))
+  }break
+ }
+}
+cloud.listen((remote,here)=>{
+ here.whVoice=remote.whVoice??null
+ s.score=here.wordhop.score=remote.wordhop.score
+ $('points').textContent=s.score
+ for(const k of ['days','badges','nickname','nicknameConfirmed','nameConflict','publicStars','starId','syncedStars'])log[k]=here.whLog[k]=remote.whLog[k]
+ $('days').textContent=chain()
+ displayProfile()
+ if($('deviceName'))$('deviceName').textContent=playerName()+' • '+s.score+' ★'
+ queueStars()
+})
+visit()
+initHeader()
+queueStars()
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})

@@ -1,0 +1,239 @@
+const cloud=(()=>{
+ const fields=['wordhop','whLog','wordhopTest','whRead1','whVoice']
+ const meta='whVault1',abc='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
+ const json=JSON.stringify,eq=(a,b)=>json(a)===json(b)
+ const get=key=>JSON.parse(localStorage.getItem(key))
+ const snapshot=()=>Object.fromEntries(fields.map(k=>[k,get(k)]))
+ const enc=new TextEncoder()
+ const format=value=>value.match(/.{1,4}/g).join('-')
+ const make=()=>[...crypto.getRandomValues(new Uint8Array(24))].map(n=>abc[n%32]).join('')
+ let active=false,busy=false,timer,again=false,live,paused=false
+ const info=t=>{const el=document.getElementById('cloudInfo');if(el)el.textContent=t}
+ const lock=fn=>navigator.locks?navigator.locks.request('wh-save',fn):fn()
+ async function open(code){
+  const hash=async label=>new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(label+code)))
+  const access=Array.from(await hash('access:'),x=>x.toString(16).padStart(2,'0')).join('')
+  const key=await crypto.subtle.importKey('raw',await hash('key:'),'AES-GCM',false,['encrypt','decrypt'])
+  async function call(op,rev,box){
+   const body=json({op,rev,box,access})
+   const res=await fetch('/.netlify/functions/vault',{method:'POST',cache:'no-store',headers:{'Content-Type':'application/json'},body,keepalive:body.length<58000,signal:AbortSignal.timeout(9000)})
+   if(!res.ok)throw Error(String(res.status))
+   return res.json()
+  }
+  async function pack(data){
+   const iv=crypto.getRandomValues(new Uint8Array(12))
+   const bytes=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(json(data))))
+   let str=String.fromCharCode(...iv)
+   for(let i=0;i<bytes.length;i+=8192)str+=String.fromCharCode(...bytes.subarray(i,i+8192))
+   return btoa(str)
+  }
+  async function read(rev){
+   const result=await call('get',rev)
+   if(!result.box)return null
+   const bytes=Uint8Array.from(atob(result.box),c=>c.charCodeAt(0))
+   const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12)},key,bytes.slice(12))
+   const data=JSON.parse(new TextDecoder().decode(plain),(k,v)=>{
+    if(['__proto__','constructor','prototype'].includes(k)||typeof v==='string'&&k!=='draft'&&/[<>]/.test(v))throw Error('invalid')
+    return v
+   })
+   if(!data.state?.whLog?.starToken||!Number.isSafeInteger(data.state.wordhop?.score)||!data.ops)throw Error('invalid')
+   return {...data,rev:result.rev}
+  }
+  return {read,call,pack}
+ }
+ function merge(base,local,remote){
+  const out=structuredClone(remote),game=out.wordhop,l=local.wordhop,b=base.wordhop
+  const logs=out.whLog
+  if(local.whLog.starToken!==logs.starToken||base.whLog.starToken!==logs.starToken)throw Error('identity')
+  game.score+=Math.max(0,l.score-b.score)
+  for(const [day,d] of Object.entries(local.whLog.days)){
+   const row=logs.days[day]??={total:0,right:0}
+   for(const k of ['total','right'])row[k]+=Math.max(0,d[k]-(base.whLog.days[day]?.[k]||0))
+  }
+  for(const [k,v] of Object.entries(local.whLog.badges))if(!logs.badges[k]||logs.badges[k].n<v.n)logs.badges[k]=v
+  for(const k of ['nickname','nicknameConfirmed','nameConflict','starId','publicStars','syncedStars','postedDays'])if(!eq(base.whLog[k],local.whLog[k]))logs[k]=local.whLog[k]
+  game.best=game.best.map((v,i)=>Math.max(v,l.best[i]))
+  for(const [k,v] of Object.entries(l.record))game.record[k]=Math.max(v,game.record[k]||0)
+  const combine=(before,here,there,progress)=>{
+   for(const [k,x] of Object.entries(here)){
+    if(eq(x,before[k]))continue
+    const y=there[k]
+    if(y&&!eq(before[k],y)&&progress(y)>progress(x))continue
+    there[k]=x
+   }
+  }
+  combine(b.slots,l.slots,game.slots,x=>(x.date||0)*100+x.i*2+Number(x.choice!=null))
+  combine(b.pen.slots,l.pen.slots,game.pen.slots,x=>x.rounds*22+x.i*2+Number(x.solved))
+  if(l.pen.last&&(!eq(l.pen.slots[l.pen.last],b.pen.slots[l.pen.last])||b.pen.last!==l.pen.last))game.pen.last=l.pen.last
+  if(l.started&&(b.key!==l.key||!eq(l.slots[l.key],b.slots[l.key]))){
+   Object.assign(game,game.slots[l.key],{started:true,run:l.run})
+  }
+  if(!eq(base.whVoice??null,local.whVoice))out.whVoice=local.whVoice
+  if(!eq(base.wordhopTest,local.wordhopTest))out.wordhopTest=local.wordhopTest
+  if(!eq(base.whRead1,local.whRead1)){
+   const prev=base.whRead1||[],here=local.whRead1||[],seen=new Set(out.whRead1||[])
+   for(const k of prev)if(!here.includes(k))seen.delete(k)
+   for(const k of here)if(!prev.includes(k))seen.add(k)
+   out.whRead1=[...seen]
+  }
+  return out
+ }
+ function install(state,m){
+  const old=fields.concat(meta).map(k=>[k,localStorage.getItem(k)])
+  try{
+   for(const k of fields)if(state[k]==null)localStorage.removeItem(k);else localStorage.setItem(k,json(state[k]))
+   localStorage.setItem(meta,json(m))
+  }catch(err){
+   for(const [k,v] of old)if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)
+   throw err
+  }
+ }
+ // A pending operation survives a navigation or a lost HTTP response.
+ async function sync(first=false){
+  if(paused)return
+  const m=get(meta)
+  if(!m)return
+  const vault=await open(m.code)
+  for(let retry=0;retry<4;retry++){
+   const file=await vault.read()
+   if(m.pending&&file.ops[m.device]===m.pending.id){
+    m.base=m.pending.state
+    delete m.pending
+    localStorage.setItem(meta,json(m))
+   }
+   const local=snapshot()
+   let merged=merge(m.base,local,file.state)
+   if(!eq(merged,file.state)){
+    const id=crypto.randomUUID()
+    m.pending={id,state:local}
+    localStorage.setItem(meta,json(m))
+    const box=await vault.pack({state:merged,ops:{...file.ops,[m.device]:id}})
+    try{await vault.call('put',file.rev,box)}catch(e){if(e.message==='409')continue;throw e}
+    delete m.pending
+   }
+   const now=snapshot()
+   if(!eq(now,local)){m.base=local;localStorage.setItem(meta,json(m));again=true;return}
+   if(first||!live){
+    m.base=merged
+    install(merged,m)
+   }else{
+    // Keep an in-progress question intact. Other slots are pulled at the next navigation.
+    live(merged,local)
+    m.base=local
+    install(local,m)
+   }
+   info('تمت المزامنة • '+new Date().toLocaleTimeString('ar-IQ',{hour:'2-digit',minute:'2-digit'}))
+   return
+  }
+  throw Error('busy')
+ }
+ function fail(e){
+ if(e.message==='404'){paused=true;localStorage.removeItem(meta);if(document.querySelector('.devices'))location.reload()}
+ info(e.message==='404'?'النسخة غير موجودة. التقدّم محفوظ محلياً.':'تعذّرت المزامنة. تقدّمك محفوظ هنا، حاول عند عودة الاتصال.')}
+ async function run(first=false){
+  if(!active||paused)return
+  if(busy){again=true;return}
+  busy=true
+  try{await lock(()=>sync(first))}catch(e){fail(e)}
+  finally{busy=false;if(again){again=false;dirty()}}
+ }
+ function dirty(){
+  if(!active||paused)return
+  if(!busy&&eq(get(meta)?.base,snapshot()))return
+  clearTimeout(timer);timer=setTimeout(()=>run(),950)
+ }
+ function watch(){
+   window.addEventListener('online',()=>run())
+   document.addEventListener('visibilitychange',()=>{if(!document.hidden||!eq(get(meta)?.base,snapshot()))run()})
+   setInterval(()=>{if(!document.hidden)run()},35000)
+   window.addEventListener('storage',e=>{if(e.key===meta&&(!e.newValue||e.oldValue&&JSON.parse(e.oldValue).code!==JSON.parse(e.newValue).code))location.reload()})
+ }
+ function boot(start){
+  try{active=!!get(meta)}catch{}
+  const begin=()=>{
+   start()
+   if(!active||paused)return
+   watch()
+  }
+  if(active){
+   const el=document.createElement('div')
+   el.className='syncBanner';el.textContent='جارٍ تحميل تقدّمك…';document.body.append(el)
+   run(true).finally(()=>{el.remove();begin()})
+  }else begin()
+ }
+ function panel(game,log,name){
+  const host=document.querySelector('.account')
+  host.replaceChildren()
+  const add=(tag,t,cls='')=>{
+   const el=document.createElement(tag);el.className=cls;el.textContent=t;host.append(el);return el
+  }
+  const button=(t,fn,cls)=>{const el=add('button',t,cls);el.onclick=async()=>{
+   if(el.disabled)return
+   el.disabled=true
+   try{await fn()}catch(e){info(e.message==='404'?'ما لگينا نسخة لهذا الرمز. تأكّد من الحروف والأرقام.':'تعذّر إكمال العملية. تأكّد من الإنترنت ومساحة المتصفح.')}
+   finally{el.disabled=false}
+  };return el}
+  host.classList.add('devices')
+  add('h1','ربط الأجهزة')
+  const label=add('b',name+' • '+game.score+' ★');label.dir='auto';label.id='deviceName'
+  add('p','استخدم نفس اللاعب على الموبايل واللابتوب. الرمز يفتح ملفك بالكامل، احتفظ بيه بمكان آمن ولا تشاركه ويا أحد.','note')
+  const status=add('p',active?'المزامنة مفعّلة':'','note')
+  status.id='cloudInfo';status.setAttribute('role','status')
+  const reveal=code=>{
+   const text=add('input','')
+   text.value=format(code);text.dir='ltr';text.readOnly=true;text.setAttribute('aria-label','رمز الربط السرّي')
+   text.onclick=()=>text.select()
+   button('نسخ الرمز',async()=>{try{await navigator.clipboard.writeText(text.value);info('تم نسخ الرمز')}catch{text.select();info('حدّد الرمز وانسخه يدوياً')}})
+   add('p','بالجهاز الثاني افتح ملفي ← ربط الأجهزة ← عندي رمز. تگدر تستخدم نفس الرمز للاسترجاع لاحقاً.')
+  }
+  if(active){
+   const show=button('إظهار رمز الربط',()=>{show.remove();reveal(get(meta).code)},'primary')
+   button('مزامنة الآن',async()=>{info('جارٍ المزامنة…');await run()})
+   button('حذف النسخة السحابية',async()=>{
+    if(!confirm('راح ينقطع الربط بكل الأجهزة وينحذف الحفظ السحابي. يبقى التقدّم المحفوظ على كل جهاز. متأكد؟'))return
+    await lock(async()=>{
+     const v=await open(get(meta).code),f=await v.read()
+     await v.call('erase',f.rev)
+     paused=true;localStorage.removeItem(meta);location.reload()
+    })
+   })
+  }else{
+   add('p','على جهازك الأصلي، فعّل الحفظ حتى تنرفع نسخة مشفّرة من تقدّمك وتتحدّث تلقائياً.','note')
+   const create=button('تفعيل الحفظ وإنشاء رمز',async()=>{
+    info('جارٍ حفظ التقدّم…')
+    await lock(async()=>{
+     if(get(meta))return location.reload()
+     log.starToken??=crypto.randomUUID()
+     localStorage.whLog=json(log);localStorage.wordhop=json(game)
+     const code=make(),v=await open(code),state=snapshot()
+     await v.call('put',null,await v.pack({state,ops:{}}))
+     localStorage.setItem(meta,json({code,base:state,device:crypto.randomUUID()}))
+     active=true;watch()
+     create.remove();join.remove();info('تم تفعيل الحفظ. انسخ الرمز الآن.');reveal(code)
+     button('تم، ارجع لملفي',()=>location.assign('/profile/'))
+    })
+   },'primary')
+   const join=button('عندي رمز • ربط أو استرجاع',()=>{
+    create.remove();join.remove()
+    const input=add('input','');input.dir='ltr';input.placeholder='XXXX-XXXX-XXXX-XXXX-XXXX-XXXX';input.autocomplete='off';input.spellcheck=false
+    input.setAttribute('aria-label','رمز الربط');input.focus()
+    button('عرض الملف',async()=>{
+     const code=input.value.toUpperCase().replace(/[-\s]/g,'')
+     if(code.length!==24||![...code].every(x=>abc.includes(x)))return info('الرمز يتكوّن من ٢٤ حرف ورقم، تأكّد منه.')
+     info('جارٍ البحث…')
+     const v=await open(code),f=await v.read(),l=f.state.whLog
+     const label=l.nicknameConfirmed&&l.nickname||'Fox-'+(l.starId||l.id).slice(0,8)
+     info('')
+     if(!confirm('ربط '+label+' • '+f.state.wordhop.score+' نجمة؟ راح تستبدل تقدّم هذا المتصفح ('+game.score+' نجمة) بملفك المسترجع. استخدم رمزك الشخصي فقط.'))return
+     await lock(()=>{
+      if(get(meta))return location.reload()
+      install(f.state,{code,base:f.state,device:crypto.randomUUID()})
+      location.replace('/profile/')
+     })
+    },'primary')
+   })
+  }
+  add('a','رجوع لملفي').href='/profile/'
+ }
+ return {boot,dirty,panel,listen:fn=>{live=fn}}
+})()

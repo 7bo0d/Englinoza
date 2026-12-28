@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wordhopen.netlify.app/sitemap.xml
