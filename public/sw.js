@@ -1,5 +1,5 @@
 const version='wordhop-2026-12-r5'
-self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(['/','/game.js','/words.js','/lab.js','/hub.js','/style.css','/app.webmanifest','/192.png','/512.png','/apple.png','/lessons/','/reading/','/read.css','/read.js','/play/','/levels/','/daily/','/practice/','/writing/','/conversation/','/placement/','/stats/','/certificates/','/profile/','/install/','/leaderboard/','/today/','/grammar/','/games/','/det/','/mistakes/','/player/','/trail.svg','/fonts/tajawal-arabic-800-normal.woff2','/fonts/tajawal-arabic-500-normal.woff2','/fonts/tajawal-arabic-700-normal.woff2'])).then(()=>self.skipWaiting())))
+self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(['/','/game.js','/words.js','/lab.js','/hub.js','/style.css','/app.webmanifest','/192.png','/512.png','/apple.png','/lessons/','/reading/','/read.css','/read.js','/play/','/levels/','/daily/','/practice/','/writing/','/conversation/','/placement/','/stats/','/certificates/','/profile/','/install/','/leaderboard/','/today/','/grammar/','/games/','/det/','/mistakes/','/player/','/trail.svg','/fonts/tajawal-arabic-800-normal.woff2','/fonts/tajawal-arabic-500-normal.woff2','/fonts/tajawal-arabic-700-normal.woff2']).then(()=>caches.match('/en.js')).then(used=>used&&c.add('/en.js'))).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ids=>Promise.all(ids.filter(k=>k.startsWith('wordhop-')&&k!==version).map(k=>caches.delete(k)))).then(()=>self.clients.claim())))
 self.addEventListener('fetch',event=>{
  const req=event.request,url=new URL(req.url)
@@ -17,7 +17,7 @@ self.addEventListener('fetch',event=>{
    }
    return res
   }catch{
-   return req.mode==='navigate'?new Response('<html lang=ar dir=rtl><meta charset=utf-8><meta name=viewport content=width=device-width><p>هذا الدرس يحتاج اتصالاً بالإنترنت أول مرة.</p><a href=/>الرجوع إلى اللعبة</a></html>',{headers:{'Content-Type':'text/html;charset=utf-8'}}):Response.error()
+   return req.mode==='navigate'?new Response('<html lang=ar dir=rtl><meta charset=utf-8><meta name=viewport content=width=device-width><p>هذا الدرس يحتاج اتصالاً بالإنترنت أول مرة.</p><p lang=en dir=ltr>This page needs the internet the first time you open it.</p><a href=/>الرجوع إلى اللعبة</a></html>',{headers:{'Content-Type':'text/html;charset=utf-8'}}):Response.error()
   }
  })()
  event.respondWith(response)

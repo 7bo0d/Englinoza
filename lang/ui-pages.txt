@@ -1,0 +1,221 @@
+// Interface texts. Arabic == English, one per line. {} stands for a changing part, [day|days] follows the number before it.
+// about/index.html
+من نحن == About us
+الرئيسية == Home
+الدروس == Lessons
+القصص == Stories
+الترتيب == Ranking
+تقدّمي == Progress
+شلون تستخدم الموقع؟ == How do I use the site?
+من الكلمة إلى المحادثة == From a word to a conversation
+درس طلب الوجبة == lesson on ordering a meal
+كيف نختار المحتوى؟ == How do we choose the content?
+التصحيح والتواصل == Corrections and contact
+نموذج التواصل == contact form
+حتى نقدر نراجعها. == so that we can review it.
+على إنستغرام == on Instagram
+اختَر درساً == Choose a lesson
+اتصل بنا == Contact us
+الخصوصية == Privacy
+تثبيت اللعبة == Install the game
+
+// certificates/index.html
+شهاداتي == My certificates
+
+// contact/index.html
+إذا المشكلة بسؤال، اكتب الكلمة والمستوى هنا == If the problem is in a question, write the word and the level here
+بلّغنا عن خطأ، اقترح درساً أو تواصل بخصوص تعاون تعليمي. ما تحتاج حساب حتى ترسل رسالة. == Tell us about a mistake, suggest a lesson or write to us about working together. You do not need an account to send a message.
+اترك هذا الحقل فارغاً == Leave this field empty
+موضوع الرسالة == Subject
+تصحيح سؤال أو ترجمة == Correct a question or a translation
+مشكلة تقنية == Technical problem
+اقتراح درس == Suggest a lesson
+تعاون أو رعاية == Partnership or sponsorship
+طلب خصوصية == Privacy request
+استفسار آخر == Another question
+البريد الإلكتروني للردّ (اختياري) == Your email for a reply (optional)
+رسالتك == Your message
+سياسة الخصوصية == privacy policy
+لمعرفة التفاصيل. == for the details.
+إرسال الرسالة == Send the message
+تفضّل رسالة مباشرة؟ == Would you rather message us directly?
+راسلنا عبر == Write to us on
+. قد يتطلب إنستغرام تسجيل الدخول. == . Instagram may ask you to log in.
+
+// index.html
+المستوى A1 == Level A1
+ابدأ رحلتك بالإنكليزي == Start your English journey
+تعلّم عشر كلمات في كل جولة واجمع النجوم. == Learn ten words in each round and collect stars.
+ابدأ اللعب == Start playing
+كل أنواع الأسئلة، واختبار تجريبي، وخطة نحو ١٣٠ == Every question type, a practice test and a plan for 130
+اختَر تدريبك == Choose your practice
+اختبار تحديد المستوى == Placement test
+٥٠٠٠ كلمة في ٦ مستويات == 5000 words in 6 levels
+٢٤٠ تمريناً تفاعلياً == 240 interactive exercises
+اكتب الكلمات والجمل == Write words and sentences
+اسمع وتدرّب بصوتك == Listen and practise out loud
+٨ ألعاب وميداليات == 8 games with medals
+قواعد وأمثلة وتمارين == Rules, examples and exercises
+اقرأ مع الترجمة العربية == Read stories at your level
+١٠ أسئلة جديدة كل يوم == 10 new questions every day
+راجع ما أخطأت فيه == Review what you got wrong
+جمل سريعة == Quick sentences
+إضافة للشاشة الرئيسية == Add to Home Screen
+
+// leaderboard/index.html
+مجموع النجوم == Total stars
+
+// lessons/articles/index.html
+اطلب وجبة بالإنكليزي == Order a meal in English
+دروس A1 == A1 lessons
+اسمع بداية الكلمة == Listen to the start of the word
+جرّب مع المشروبات == Try it with drinks
+اختبر نفسك == Test yourself
+الجواب والسبب == Answer and reason
+اقرأ قصة بمستواك • A1 == Read a story at your level • A1
+تدرّب باللعبة == Practise in the game
+
+// lessons/claims/index.html
+صِف نتائج بحثك بدقّة == Describe your research results precisely
+دروس C1 == C1 lessons
+حدّد نطاق الادّعاء == Set the limits of your claim
+راجع كلمة واحدة == Check one word
+اقرأ قصة بمستواك • C1 == Read a story at your level • C1
+
+// lessons/concession/index.html
+اعترف بنقطة قوية ثم حدّد أثرها == Admit a strong point, then limit its effect
+دروس C2 == C2 lessons
+ابنِ ردّاً من خطوتين == Build a two-step reply
+اقترح مقياساً بديلاً == Suggest a different measure
+اقرأ قصة بمستواك • C2 == Read a story at your level • C2
+العودة لكل الدروس == Back to all lessons
+
+// lessons/conditionals/index.html
+رتّب خطة بديلة == Make a backup plan
+دروس B1 == B1 lessons
+افصل الشرط عن النتيجة == Separate the condition from the result
+النتيجة قد تكون نصيحة == The result can be advice
+اقرأ قصة بمستواك • B1 == Read a story at your level • B1
+
+// lessons/contrast/index.html
+عبّر عن نتيجة غير متوقعة == Express an unexpected result
+دروس B2 == B2 lessons
+شوف شنو يجي بعدها == Look at what comes next
+تجنّب رابطاً إضافياً == Avoid an extra linking word
+اقرأ قصة بمستواك • B2 == Read a story at your level • B2
+
+// lessons/deduction/index.html
+استنتج شنو صار من الدليل == Work out what happened from the clues
+ثلاث درجات للثقة == Three levels of certainty
+اختبر قوة الدليل == Test the strength of the evidence
+
+// lessons/directions/index.html
+دلّ شخصاً على الطريق == Give someone directions
+دروس A2 == A2 lessons
+الحركة والموقع == Movement and position
+تأكّد من آخر خطوة == Check the last step
+اقرأ قصة بمستواك • A2 == Read a story at your level • A2
+
+// lessons/implication/index.html
+اقرأ ما بين السطور == Read between the lines
+افصل الكلام عن الاستنتاج == Separate the words from the conclusion
+اطلب توضيحاً باحترام == Ask politely for clarification
+
+// lessons/index.html
+دروس الإنكليزي من A1 إلى C2 == English lessons from A1 to C2
+دروس الإنكليزي بالعربي == English lessons
+قسم القواعد • ٢٤ قاعدة و٢٤٠ تمريناً تفاعلياً == Grammar section • 24 topics and 240 interactive exercises
+مكتبة القصص • اقرأ بالإنكليزي مع ترجمة عربيّة == Story library • read English stories at your level
+عرّف بنفسك بثلاث جمل == Introduce yourself in three sentences
+احچِ شنو صار أمس == Talk about what happened yesterday
+كم صارلك تتعلّم؟ == How long have you been learning?
+شدّد على المفاجأة بتغيير الترتيب == Stress a surprise by changing the word order
+
+// lessons/introductions/index.html
+اختَر الفعل حسب الشخص == Choose the verb for the person
+كيف تسأل؟ == How do you ask a question?
+
+// lessons/inversion/index.html
+ابحث عن الفعل المساعد == Find the helping verb
+وين يصير القلب؟ == Where does the change happen?
+
+// lessons/past/index.html
+مَن يحمل علامة الماضي؟ == Which word carries the past?
+احذر من تكرار الماضي == Do not mark the past twice
+
+// lessons/since-for/index.html
+نقطة البداية أو طول الفترة == A starting point or a length of time
+إذا انتهت التجربة == If the experience is over
+
+// levels/index.html
+المستويات == Levels
+
+// play/index.html
+تدريب الكلمات == Word practice
+تلميح == Hint
+
+// practice/index.html
+الجمل والقواعد == Sentences and grammar
+
+// privacy/index.html
+آخر تحديث في ٢٩ كانون الأول ٢٠٢٦. توضّح هذه الصفحة كيف يتعامل WordHop مع بياناتك عند اللعب أو الدراسة أو التواصل معنا. == Last updated on 29 December 2026. This page explains how WordHop handles your data when you play, study or contact us.
+اللعب بدون حساب == Playing without an account
+الحفظ السحابي وربط الأجهزة == Cloud saving and connecting devices
+الصوت والمايكروفون == Sound and microphone
+الكتابة وترتيب النجوم العام == Writing and the public star ranking
+الملف العام للاعب == A player's public profile
+ترتيب اليوم الاختياري == The optional daily ranking
+الاستضافة والرسائل == Hosting and messages
+سياسة Netlify == Netlify policy
+الإعلانات والروابط الخارجية == Ads and external links
+مركز الإعلانات == Ads Center
+، والتحكم في إعلانات الجهات المشاركة عبر == and control ads from participating companies through
+خيارات الإعلانات == ad choices
+كيف تستخدم Google البيانات == How Google uses data
+طلبات الخصوصية == Privacy requests
+
+// profile/index.html
+ربط الأجهزة واسترجاع التقدّم == Connect devices and restore progress
+حفظ البيانات والنسخ الاحتياطية == Saving data and backups
+ملفي العام وملفات اللاعبين == My public profile and player profiles
+
+// reading/blue-bag/index.html
+مكتبة القصص == Story library
+مفردات للتذكّر == Words to remember
+ليش قالت نور a bag بالبداية وبعدين the bag؟ == Why did Noor say a bag first and the bag later?
+منو كانت تحمل حقيبة نور عند الباب؟ == Who had Noor's bag at the door?
+اكتب بطريقتك == Write it your way
+تدرّب على أسلوب القصة == Practise the language of this story
+العودة للعبة == Back to the game
+كل القصص == All stories
+
+// reading/careful-praise/index.html
+كيف تغيّر السياق من دون تغيير الكلام؟ == How did the context change without any change in the words?
+هل يثبت الظرف الثاني أن الناقد أحبّ المسرحية كلها؟ == Does the second envelope prove that the critic loved the whole play?
+
+// reading/empty-studio/index.html
+قارن بين عبارتين في الفقرة الثانية == Compare two phrases in the second paragraph
+هل كانت إضاءة الاستوديو كافية لإثبات سلامة نظام البث؟ == Did the studio lights prove that the broadcast system was working?
+
+// reading/index.html
+قصص إنكليزية بالترجمة العربية == English stories by level
+قصص تقرأها بمستواك == Stories you can read at your level
+
+// reading/rain-plan/index.html
+شلون نميّز السبب عن الشرط؟ == How do we tell a reason from a condition?
+كم شخصاً كان سيبقى بدون كرسي في جلسة واحدة؟ == How many people would have no chair in one session?
+
+// reading/shorter-queue/index.html
+كيف تبرز المعلومة المؤجّلة؟ == How do you highlight information that came late?
+أي عنوان ينقل النتيجة بأمانة؟ == Which headline reports the result honestly?
+
+// reading/wrong-turn/index.html
+ليش استعملنا took وبعدها walked؟ == Why did we use took and then walked?
+هل نعرف ساعة بداية الدرس بالضبط؟ == Do we know exactly when the lesson starts?
+
+// thanks/index.html
+شكراً لتواصلك == Thank you for writing to us
+استلمنا رسالتك. إذا تركت بريدك الإلكتروني نقدر نتواصل وياك عند الحاجة. == We have received your message. If you left your email, we can contact you when needed.
+استكشف الدروس == Explore the lessons
+الدرس التالي == Next lesson
+مصادر الأمثلة والمفردات == Sources of the examples and vocabulary

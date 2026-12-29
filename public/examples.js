@@ -32,7 +32,7 @@ function sample(level,index,anchor,visible){
   const word=bank[level][index][0],i=en.toLowerCase().search(new RegExp('\\b'+word+'\\b'))
   term.textContent=en.slice(i,i+word.length)
   line.append(en.slice(0,i),term,en.slice(i+word.length))
-  translation.textContent=ar
+  translation.textContent=ar;translation.dataset.translation=''
   box.replaceChildren(line,translation)
   const play=action('اسمع الجملة',()=>narrator.speak(en,()=>play.textContent='تعذّر النطق، جرّب مرّة ثانية'),'',box)
  }).catch(()=>{

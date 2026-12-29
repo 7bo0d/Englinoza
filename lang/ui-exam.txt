@@ -1,0 +1,456 @@
+// Interface texts. Arabic == English, one per line. {} stands for a changing part, [day|days] follows the number before it.
+// det.js
+اقرأ واختر == Read and Select
+أكمل الكلمة == Fill in the Blanks
+أكمل النص == Read and Complete
+اسمع واكتب == Listen and Type
+القراءة التفاعلية == Interactive Reading
+الاستماع التفاعلي == Interactive Listening
+اكتب عن الصورة == Write About the Photo
+الكتابة التفاعلية == Interactive Writing
+تكلّم عن الصورة == Speak About the Photo
+اقرأ ثم تكلّم == Read, Then Speak
+المحادثة الشفهية == Interactive Speaking
+عيّنة الكتابة == Writing Sample
+عيّنة الكلام == Speaking Sample
+مزيّفة == fake
+هل هذه كلمة إنجليزية حقيقية؟ == Is this a real English word?
+كلمة مزيّفة == fake word
+نعم، حقيقية == Yes, it is real
+لا، مزيّفة == No, it is fake
+خروج == Leave
+{} من {} == {} of {}
+أكمل الكلمة الناقصة == Complete the missing word
+المفردات من A1 إلى C1 • جولات بنتيجة ٨ فأكثر == Vocabulary from A1 to C1 • rounds with 8 or more
+القواعد حتى C1 • قواعد أتقنتها == Grammar up to C1 • topics you mastered
+الألعاب • ميدالية فضّية فأعلى في كل لعبة == Games • a silver medal or better in every game
+أنواع أسئلة الاختبار • ميدالية ذهبية في كل نوع == Test question types • a gold medal in every type
+اختباران كاملان بتقدير ١٣٠ فأكثر == Two full tests estimated at 130 or more
+الاستعداد لاختبار Duolingo == Duolingo Test Prep
+لم يكتمل تحميل هذا القسم. تأكد من الاتصال بالإنترنت ثم حاول مرة أخرى. == This section did not finish loading. Check your internet connection and try again.
+
+// scenes.js
+رسم لحديقة == Drawing of a park
+رسم لمطبخ == Drawing of a kitchen
+رسم لصفّ == Drawing of a classroom
+رسم لمحطة == Drawing of a station
+رسم لسوق == Drawing of a market
+رسم لمكتب == Drawing of an office
+رسم لشاطئ == Drawing of a beach
+رسم لمكتبة == Drawing of a library
+رسم لشارع تحت المطر == Drawing of a street in the rain
+رسم لمقهى == Drawing of a café
+رسم لملعب == Drawing of a sports field
+رسم لمزرعة == Drawing of a farm
+رسم لعيادة == Drawing of a clinic
+رسم لموقف باص == Drawing of a bus stop
+
+// exam.js
+القراءة == Reading
+الاستماع == Listening
+الكتابة == Writing
+المحادثة == Speaking
+لم تبدأ == Not started
+برونزي == bronze
+فضّي == silver
+ذهبي == gold
+ماسي == diamond
+٥ ثوانٍ لكل كلمة == 5 seconds per word
+١٥–١٨ كلمة == 15–18 words
+٢٠ ثانية لكل جملة == 20 seconds per sentence
+٦–٩ جمل == 6–9 sentences
+٣ دقائق لكل نص == 3 minutes per text
+٣–٦ نصوص == 3–6 texts
+دقيقة لكل جملة == 1 minute per sentence
+٧ أو ٨ دقائق لكل نص == 7 or 8 minutes per text
+نصّان أو ثلاثة == 2 or 3 texts
+٧:٤٥ دقيقة لكل محادثة == 7:45 minutes per conversation
+محادثتان أو ثلاث == 2 or 3 conversations
+الاستماع والكتابة == Listening and Writing
+دقيقة لكل صورة == 1 minute per photo
+٣ صور == 3 photos
+٣٠ ثانية تحضير، ثم ٥ دقائق + ٣ دقائق == 30 seconds to prepare, then 5 minutes + 3 minutes
+سؤال ومتابعة == a question and a follow-up
+٢٠ ثانية تحضير، ثم ٩٠ ثانية == 20 seconds to prepare, then 90 seconds
+صورة واحدة == 1 photo
+موضوع واحد == 1 topic
+٣٥ ثانية لكل جواب == 35 seconds per answer
+٦–٨ أسئلة == 6–8 questions
+٣٠ ثانية تحضير، ثم ٥ دقائق == 30 seconds to prepare, then 5 minutes
+٣٠ ثانية تحضير، ثم حتى ٣ دقائق == 30 seconds to prepare, then up to 3 minutes
+أكملت خطة اليوم == Today's plan is done
+الإحماء اليومي == Daily warm-up
+٦ كلمات، ٣ جمل، وإملاءان • ٥ دقائق == 6 words, 3 sentences and 2 dictations • 5 minutes
+اختبار كامل == Full test
+مرّ أسبوع على آخر اختبار == A week has passed since your last test
+استراتيجية: {} == Strategy: {}
+تدريب: {} == Practice: {}
+جاهزيتك == ready
+هدفك ١٣٠ == Your goal: 130
+خطة اليوم • {} من {} == Today's plan • {} of {}
+الأنواع الـ١٣ في الاختبار == The 13 question types in the test
+أدواتك == Your tools
+خارطة الوصول إلى ١٣٠ == The road to 130
+أفضل تقدير في اختبار كامل: {} == Best full test estimate: {}
+ابدأ بالاختبار السريع لتعرف نقطة انطلاقك. == Start with the quick test to find out where you stand.
+موعد اختبارك == Your test date
+مضى الموعد == The date has passed
+اختبارك اليوم. بالتوفيق! == Your test is today. Good luck!
+بقي {} يوماً == {} [day|days] left
+تابع الاختبار الكامل • أكملت {} من {} جزءاً == Continue the full test • {} of {} parts done
+اختبار كامل بترتيب الاختبار الحقيقي • ساعة إلى ساعة وربع == Full test in the real order • 60 to 75 minutes
+تابع الاختبار السريع == Continue the quick test
+⚡ اختبار سريع • ١٢ دقيقة == ⚡ Quick test • 12 minutes
+• {} أيام == • {} days
+🔥 الإحماء اليومي{} == 🔥 Daily warm-up{}
+(من غير المحادثة) == (without speaking)
+آخر اختبار كامل: {} == Last full test: {}
+آخر اختبار سريع: {} == Last quick test: {}
+تقديرك {} • {} تدريب == Your estimate: {} • practised {} [time|times]
+دليل الاختبار والدرجات == Guide to the test and scores
+بنك العبارات == Phrase bank
+مسموح أم ممنوع؟ == Allowed or not?
+حاسبة الدرجة == Score calculator
+فحص الصوت والمايك == Sound and microphone check
+تقرير آخر اختبار == Last test report
+يتكيّف مع مستواك == Adapts to your level
+غير متكيّف == Not adaptive
+يؤثر على {} == Counts towards {}
+خطة الحل خطوة بخطوة == Step-by-step plan
+أخطاء تخسّرك الدرجات == Mistakes that cost you points
+كيف يُصحَّح؟ == How is it marked?
+ابدأ التدريب == Start practising
+• أفضل نتيجة {} من ١٠ == • best score {} out of 10
+🎯 تمرين الاستراتيجية: {} == 🎯 Strategy exercise: {}
+{} • آخر تقديراتك == {} • your latest estimates
+كل الأنواع == All types
+مسار الأسئلة == Question path
+{} من 160 == {} out of 160
+تقدير هذا التدريب{} == Estimate for this practice{}
+وصلت إلى المستوى ال{} == You reached the {} level
+ال{} {} يحتاج {} تدريبات على الأقل بمعدّل {} == The {} {} level needs at least {} practices with an average of {}
+🎯 تمرين الاستراتيجية أولاً == 🎯 Strategy exercise first
+تدريب آخر == Practise again
+تدريب مكتمل == Practice finished
+أتقنت هذه الاستراتيجية. طبّقها الآن في التدريب. == You mastered this strategy. Now use it in practice.
+اقرأ الملاحظات وأعد التمرين حتى تصل إلى ٨ من ١٠. == Read the notes and repeat the exercise until you reach 8 out of 10.
+استراتيجية جديدة == New strategy
+طبّقها: {} == Use it: {}
+إعادة التمرين == Repeat the exercise
+أيام متتالية من الإحماء == days of warm-up in a row
+يومك الأول. ارجع غداً حتى تستمر السلسلة. == This is your first day. Come back tomorrow to keep the streak going.
+إملاء == dictation
+تقدير اليوم {} • أفضل إحماء {} == Today's estimate {} • best warm-up {}
+إحماء اليوم == Today's warm-up
+المهمّة التالية في خطتك == Next task in your plan
+الصورة 1 من 3 == Photo 1 of 3
+الصورة 2 من 3 == Photo 2 of 3
+الصورة 3 من 3 == Photo 3 of 3
+إملاء ونصوص == Dictation and texts
+قراءة == Reading
+محادثة == Conversation
+كتابة == Writing
+كلام == Speaking
+عيّنات == Samples
+في الاختبار الحقيقي، ترك النافذة قد يلغي نتيجتك == In the real test, leaving the window can cancel your result
+الاختبار الكامل == Full test
+الاختبار السريع == Quick test
+قبل أن تبدأ == Before you start
+يُحفظ كل جزء عند إكماله. إذا أغلقت الصفحة ترجع إلى الجزء نفسه. == Each part is saved when you finish it. If you close the page, you come back to the same part.
+أنا في مكان هادئ ومعي ساعة وربع == I am in a quiet place and have 75 minutes
+الصوت والمايك يعملان == My sound and microphone work
+أغلقت المدقّق الإملائي وبقية التطبيقات == I closed the spell checker and all other apps
+🎧 فحص الصوت والمايك == 🎧 Sound and microphone check
+⏱ {} • الجزء {} من {} == ⏱ {} • part {} of {}
+تخطّي هذا الجزء == Skip this part
+أكمل لاحقاً == Finish later
+إلغاء هذا الاختبار == Cancel this test
+ستُحذف أجزاء هذا الاختبار غير المكتمل. متأكد؟ == The parts of this unfinished test will be deleted. Are you sure?
+اختبار كامل مكتمل == Full test finished
+اختبار سريع مكتمل == Quick test finished
+تقرير الاختبار الكامل == Full test report
+تقرير الاختبار السريع == Quick test report
+• من غير احتساب أجزاء تخطّيتها == • without the parts you skipped
+▲ أعلى بـ {} من اختبارك السابق == ▲ {} higher than your last test
+▼ أقل بـ {} من اختبارك السابق == ▼ {} lower than your last test
+مثل اختبارك السابق == The same as your last test
+وصلت إلى نطاق هدفك. ثبّته باختبار ثانٍ في يوم آخر. == You are in your target range. Confirm it with a second test on another day.
+أضعف مهارة لديك الآن هي {}، وقد رتّبنا لك الأنواع من الأضعف إلى الأقوى. == Your weakest skill now is {}. We ordered the question types for you from weakest to strongest.
+تقدير تدريبي من ١٦٠، والمدى المتوقّع {} إلى {} == Practice estimate out of 160, expected range {} to {}
+القراءة والكتابة == Reading and writing
+المحادثة والاستماع == Speaking and listening
+الفهم == Comprehension
+الإنتاج == Production
+تركت نافذة الاختبار {} مرة. في الاختبار الحقيقي قد يُلغى الاختبار بسبب ذلك. == You left the test window {} [time|times]. In the real test, this could cancel your test.
+راجع إجاباتك == Review your answers
+ابدأ بالأضعف: {} == Start with the weakest: {}
+خطة اليوم == Today's plan
+دليل الاختبار == Test guide
+النوع == Type
+العدد == Number
+الوقت == Time
+كيف يتكيّف الاختبار؟ == How does the test adapt?
+كيف تُحسب الدرجة؟ == How is the score worked out?
+الدرجة == Score
+المستوى == Level
+يقابل IELTS تقريباً == Roughly equal in IELTS
+بداية C1 == Low C1
+بداية B2 == Low B2
+بداية B1 == Low B1
+ماذا يعني مستوى ١٣٠؟ == What does a score of 130 mean?
+خطة أسبوعية مقترحة == A suggested weekly plan
+يوم الاختبار == Test day
+الموقع الرسمي == official website
+الاختبار التدريبي الرسمي المجاني == free official practice test
+🚦 اختبر معرفتك بالقوانين == 🚦 Test how well you know the rules
+رجوع إلى القسم == Back to the section
+طبّقها في كلام تفاعلي == Use them in interactive speaking
+ممتاز. لن تخسر اختبارك بسبب قانون. == Excellent. You will not lose your test over a rule.
+راجع القوانين، فمخالفة واحدة قد تلغي النتيجة. == Review the rules. One break can cancel your result.
+إعادة == Repeat
+حرّك الدرجات الفرعية لترى الدرجة الكلية وما تحتاجه للوصول إلى هدفك. == Move the four scores to see your overall score and what you need to reach your goal.
+هذه الدرجات تكفي لهدف ١٣٠. == These scores are enough for a goal of 130.
+ينقصك {} نقطة موزّعة على المهارات الأربع. أسرع مكان للزيادة غالباً هو {}. == You need {} more [point|points] across the four skills. The quickest gain is usually in {}.
+١ • الصوت == 1 • Sound
+اضغط الزر. هل تسمع الجملة بوضوح؟ == Press the button. Can you hear the sentence clearly?
+٢ • المايك == 2 • Microphone
+اضغط الزر وقل: == Press the button and say:
+٣ • قائمة يوم الاختبار == 3 • Test day checklist
+🔊 شغّل الجملة == 🔊 Play the sentence
+النطق غير متاح في هذا المتصفح. جرّب Chrome أو Edge على الحاسوب. == Speech is not available in this browser. Try Chrome or Edge on a computer.
+جرّب مرة ثانية == Try again
+التعرّف على الكلام غير متاح هنا، لذلك ستقيّم كلامك بنفسك. اسمع تسجيلك إن ظهر. == Speech recognition is not available here, so you will rate your own speaking. Listen to your recording if it appears.
+المايك يعمل، وهذا ما التقطناه منك. == The microphone works, and this is what we heard.
+لم نلتقط كلاماً. تأكد من إذن المايك وقرّبه منك. == We heard no speech. Check the microphone permission and move closer.
+🎤 ابدأ التسجيل == 🎤 Start recording
+أنهيت الكلام == I finished speaking
+ابدأ الاختبار الكامل == Start the full test
+
+// exam-tasks.js
+خطة الحل == Plan
+تبدأ بـ {} وتنقصها {} حروف == Starts with {} and is missing {} letters
+{} من {} == {} of {}
+الجواب: {} == Answer: {}
+• الدليل كلمة مرادفة أو معاكسة في الجملة == • the clue is a synonym or an opposite in the sentence
+• متلازمة ثابتة، احفظها كوحدة واحدة == • a fixed collocation, learn it as one unit
+اكتب الحروف الناقصة في كل كلمة == Type the missing letters in each word
+{} من {} كلمة == {} of {} words
+{}% تطابق == {}% match
+اكتب الجملة التي تسمعها، مع علامات الترقيم == Type the sentence you hear, with punctuation
+النطق غير متاح على هذا الجهاز. يمكنك تخطّي الجملة. == Speech is not available on this device. You can skip the sentence.
+🐢 أبطأ == 🐢 Slower
+🔊 اسمع • بقي {} == 🔊 Listen • {} left
+انتهت مرات الاستماع == No plays left
+التطابق {}% == Match {}%
+🔊 اسمعها وأنت تقرأ == 🔊 Hear it while you read
+النص. استخدم الأسهم للتنقّل بين الكلمات وShift مع الأسهم للتحديد == The text. Use the arrow keys to move between words and Shift with the arrows to select
+أكمل الجمل: اختر الكلمة الأنسب لكل فراغ == Complete the sentences: choose the best word for each gap
+أكمل النص: أي جملة تناسب الفراغ؟ == Complete the passage: which sentence fits the gap?
+ما الفكرة التي يعبّر عنها النص؟ == Which idea does the passage express?
+ما أفضل عنوان للنص؟ == What is the best title for the passage?
+{} من 6 مهمّات == {} of 6 tasks
+المهمّة {} من 6 == Task {} of 6
+تأكيد == Confirm
+فراغات == gaps
+جملة == sentence
+تحديد == highlight
+فكرة == idea
+عنوان == title
+الجواب الصحيح مظلّل بالأخضر == The correct answer is highlighted in green
+المهمّة التالية == Next task
+الفراغ {} == Gap {}
+أصبت {} من {} == You got {} of {}
+لم تحدّد شيئاً بعد == You have not selected anything yet
+المس أول كلمة من الجواب ثم آخر كلمة. == Tap the first word of the answer, then the last one.
+اسحب المؤشر على الجواب داخل النص. == Drag over the answer in the text.
+تحديد دقيق == Exact highlight
+تحديد قريب: {}% من الدرجة == Close: {}% of the points
+الجواب المطلوب مظلّل بالأخضر == The answer is highlighted in green
+اسمع الموقف ثم أكمل الجمل. تُقبل كلماتك الخاصة. == Listen to the situation, then complete the sentences. Your own words are accepted.
+١ • أكمل الموقف == 1 • Complete the situation
+🔊 اسمع الموقف == 🔊 Hear the situation
+الموقف == The situation
+فهمت {}% من الموقف == You understood {}% of the situation
+ابدأ المحادثة == Start the conversation
+راجع المحادثة الآن، فهي تختفي عند كتابة الملخص. == Review the conversation now. It disappears when you write the summary.
+اكتب الملخص == Write the summary
+٢ • الرد {} من {} == 2 • Reply {} of {}
+اختر أفضل رد == Choose the best reply
+أنت تبدأ المحادثة. اختر الجملة الأنسب. == You start the conversation. Choose the best sentence.
+رد {} == reply {}
+٣ • الملخص == 3 • Summary
+لخّص المحادثة بجمل كاملة: من؟ ولماذا؟ وماذا اتفقا؟ == Summarise the conversation in full sentences: who, why, and what did they agree on?
+ملخص نموذجي == Model summary
+من ولماذا == Who and why
+المشكلة == Problem
+الاقتراح == Suggestion
+الاتفاق == Agreement
+ردود صحيحة {} من {} == {} of {} replies correct
+اكتب بالإنجليزية == Write in English
+0 كلمة == 0 words
+رابط == linking word
+سبب == reason
+مثال أو تخمين == example or guess
+جملة مركّبة == complex sentence
+{} كلمة == {} [word|words]
+رأيك == Your opinion
+السبب == Reason
+مثال == Example
+الرأي الآخر == The other side
+الخاتمة == Conclusion
+استرجعنا مسودتك المحفوظة. == We brought back your saved draft.
+إرسال == Submit
+خروج • المسودّة محفوظة == Leave • your draft is saved
+اكتب جوابك == Write your answer
+وقت التخطيط: اقرأ السؤال ورتّب أفكارك. == Planning time: read the question and organise your ideas.
+ابدأ الكتابة الآن == Start writing now
+حسّن نصك وقِس الفرق == Improve your text and measure the difference
+قِس من جديد == Measure again
+ارتفع تقديرك من {} إلى {} == Your estimate rose from {} to {}
+التقدير ما زال {} == The estimate is still {}
+انخفض التقدير من {} إلى {} == The estimate fell from {} to {}
+نص أفضل == A better text
+عام == General
+في المقدّمة == Foreground
+في الخلفية == Background
+تفصيل == Detail
+تخمين == Guess
+صِف الصورة بجملة كاملة أو أكثر == Describe the photo in one sentence or more
+الجزء 1 من 2 == Part 1 of 2
+اكتب جوابك. الهدف نحو ١٢٠ كلمة == Write your answer. Aim for about 120 words
+الجزء 2 من 2 == Part 2 of 2
+سؤال متابعة عن جانب لم تذكره. الهدف نحو ٧٠ كلمة بأفكار جديدة == A follow-up question about a side you did not mention. Aim for about 70 words with new ideas
+جوابك الأول == Your first answer
+سؤال المتابعة == Follow-up question
+اكتب عن الموضوع. الهدف ١٢٠ إلى ١٥٠ كلمة == Write about the topic. Aim for 120 to 150 words
+تكلّمت معظم الوقت المتاح == I spoke for most of the time
+أجبت عن كل أجزاء السؤال == I answered every part of the question
+أعطيت سبباً ومثالاً محدّداً == I gave a reason and a clear example
+ربطت الجمل بروابط متنوّعة == I linked my sentences with varied linking words
+لم أتوقّف أكثر من ثانيتين إلا نادراً == I rarely paused for more than two seconds
+قيّم نفسك بصدق: ما الذي فعلته؟ == Rate yourself honestly: what did you do?
+احسب التقدير == Work out the estimate
+اسمع تسجيلك. يبقى داخل هذه الصفحة فقط ولا يُحفظ. == Listen to your recording. It stays on this page only and is not saved.
+تخطّي • لا أستطيع الكلام الآن == Skip • I cannot speak now
+سجّل الآن == Record now
+وقت التحضير: رتّب أفكارك، ولا تتكلّم بعد. == Preparation time: organise your ideas and do not speak yet.
+التعرّف على الكلام غير متاح. أكمل الكلام، وقيّم نفسك بعدها. == Speech recognition is not available. Finish speaking and rate yourself afterwards.
+● تكلّم الآن… == ● Speak now…
+تقييم ذاتي == self rating
+انتهى التسجيل. == The recording has ended.
+لم يلتقط المتصفح كلاماً واضحاً. == The browser did not pick up clear speech.
+هذا ما التقطه المتصفح من كلامك == This is what the browser heard you say
+مشهد عام == General scene
+الأشخاص == People
+المكان والخلفية == Place and background
+تخمين وختام == Guess and ending
+افتتاح == Opening
+النقطة {} == Point {}
+ختام == Ending
+مقدّمة == Introduction
+الفكرة الأولى + مثال == First idea + example
+الفكرة الثانية + مثال == Second idea + example
+خلاصة == Summary
+اسمع السؤال. يُقال مرة واحدة. == Listen to the question. You hear it only once.
+أنهيت الجواب == I finished the answer
+أظهر السؤال مكتوباً == Show the question in writing
+اضغط «سجّل الآن» وابدأ جوابك فوراً. == Press "Record now" and start answering at once.
+{} من {} أجوبة == {} of {} answers
+انتهت المحادثة == The conversation is over
+لم تضغط زر التسجيل == you did not press the record button
+راجع هذه الكلمات == Review these words
+
+// exam-rate.js
+روابط == linking words
+كلمات متقدمة == advanced words
+كلمة في الدقيقة == words per minute
+كلمة مختلفة == different words
+جواب نموذجي == Model answer
+أصلح هذا أولاً == Fix this first
+
+// exam-data.js
+أنت طالب تتحدث مع أستاذك لأنك تريد تمديد موعد تسليم البحث. == You are a student talking to your professor because you want more time to hand in your paper.
+أنت تتحدث مع زميلتك في السكن عن مشاركة أعمال البيت. == You are talking to your roommate about sharing the housework.
+أنت تتصل بمكتبة الجامعة لأن كتاباً تحتاجه غير متوفر. == You are calling the university library because a book you need is not available.
+أنت في مقابلة للتطوع في متحف المدينة. == You are in an interview to volunteer at the city museum.
+تتحدث مع أستاذتك لتطلب منها رسالة توصية لبرنامج صيفي. == You are asking your professor for a recommendation letter for a summer programme.
+تخطّط مع زميلك لعرض تقديمي مشترك، ولم يبقَ إلا أسبوع. == You are planning a joint presentation with a classmate, and only one week is left.
+تسأل أستاذ الاقتصاد عن فكرة لم تفهمها في المحاضرة. == You are asking your economics professor about an idea from the lecture that you did not understand.
+غبت عن محاضرتين بسبب المرض وتريد استعارة ملاحظات زميلتك. == You missed two lectures because you were ill and want to borrow your classmate's notes.
+تستشير مشرفتك الأكاديمية لأنك تفكّر بتغيير تخصّصك. == You are talking to your academic adviser because you are thinking of changing your major.
+زميلك عُرض عليه عمل جزئي ويطلب رأيك. == Your classmate has been offered a part-time job and asks for your opinion.
+
+// exam-coach.js
+رتّب الكلمات لتكوين جملة وصف == Put the words in order to make a descriptive sentence
+ثانية ١ == Second 1
+ثانية ٢ == Second 2
+ثانية ٣ == Second 3
+محقّق الكلمات == Word detective
+كلمة واحدة فقط صحيحة. أيها؟ == Only one word is correct. Which one?
+٥ ثوانٍ == 5 seconds
+صيد الدليل == Clue hunt
+أي كلمة في الجملة تكشف الجواب؟ == Which word in the sentence gives the answer away?
+٣٠ ثانية == 30 seconds
+دقيقة == 1 minute
+الكلمات الصغيرة == Small words
+أكمل الكلمة الناقصة واكتبها كاملة == Complete the missing word and type it in full
+الاستماع ١ == Listen 1
+الاستماع ٢ == Listen 2
+الاستماع ٣ == Listen 3
+آخر ١٠ ثوانٍ == Last 10 seconds
+أذن دقيقة == Exact ear
+اسمع ثم اختر الجملة المكتوبة بشكل صحيح == Listen, then choose the sentence that is written correctly
+دقيقة ونصف == 90 seconds
+دقيقتان == 2 minutes
+قنّاص الجواب == Answer sniper
+اختر الجواب الأدق == Choose the most exact answer
+قبل كل رد == Before each reply
+اختيار الرد == Choosing a reply
+الوقت المتبقي == The time left
+٧٥ ثانية == 75 seconds
+لماذا الرد خطأ؟ == Why is the reply wrong?
+ما مشكلة هذا الرد؟ == What is the problem with this reply?
+٤٠ ثانية == 40 seconds
+١٥ ثانية == 15 seconds
+ارسم بالكلمات == Paint with words
+اختر الأنسب للوصف == Choose the best description
+٣٠ ثانية تحضير == 30 seconds to prepare
+٤ دقائق == 4 minutes
+المتابعة ٣ دقائق == Follow-up, 3 minutes
+مختبر الروابط == Linking lab
+اختر الأنسب للكتابة الرسمية == Choose the best option for formal writing
+٢٠ ثانية تحضير == 20 seconds to prepare
+أول ١٥ ثانية == First 15 seconds
+٦٠ ثانية == 60 seconds
+آخر ١٥ ثانية == Last 15 seconds
+نسيت الكلمة؟ == Forgot the word?
+نسيت الكلمة أثناء الكلام! اختر الوصف الأوضح == You forgot the word while speaking! Choose the clearest description
+١٠ ثوانٍ == 10 seconds
+٧٠ ثانية == 70 seconds
+هيكل التسعين ثانية == The 90-second frame
+اختر الأفضل عند الكلام == Choose the best option when speaking
+أثناء السؤال == During the question
+فوراً == At once
+إذا لم تفهم == If you did not understand
+جواب فوري == Instant answer
+اختر أفضل بداية للجواب == Choose the best way to start the answer
+ارفع المستوى == Raise the level
+اختر الصياغة الأقوى للكتابة الرسمية == Choose the stronger version for formal writing
+أول ٣٠ ثانية == First 30 seconds
+آخر ٢٠ ثانية == Last 20 seconds
+وقفات ونبرة == Pauses and stress
+اختر النطق الطبيعي == Choose the natural pronunciation
+ابدأ وصف الصورة == Start describing a photo
+خمّن بذكاء == Make a smart guess
+أعطِ رأيك == Give your opinion
+السبب والنتيجة == Cause and effect
+المثال == Examples
+اكسب وقتاً أثناء الكلام == Gain time while speaking
+نسيت كلمة == When you forget a word
+لخّص محادثة == Summarise a conversation
+اختم == Finish
+هل هذا مقبول أثناء الاختبار الرسمي؟ == Is this accepted during the official test?
+المحتوى == Content
+الترابط == Coherence
+الطلاقة == Fluency
+{} + {} == {} + {}

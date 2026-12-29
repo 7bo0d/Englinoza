@@ -1,0 +1,629 @@
+// Interface texts. Arabic == English, one per line. {} stands for a changing part, [day|days] follows the number before it.
+// hub.js
+إحصائياتي == My statistics
+النجوم == Stars
+أيام متتالية == Day streak
+دقّة الإجابات == Accuracy
+صحيحة من المجموع == Correct out of total
+عدد الإجابات خلال ٧ أيام == Answers in the last 7 days
+الجولات المكتملة == Finished rounds
+قواعد متقنة == Grammar topics mastered
+ميداليات الألعاب == Game medals
+أخطاء مستحقّة اليوم == Mistakes due today
+الجاهزية لخطة ١٣٠ == Ready for the 130 plan
+الشهادات == Certificates
+ترتيب اليوم == Today's ranking
+أفضل ٣٠ نتيجة في تحدّي {} اليوم == Top 30 results in today's {} challenge
+جارٍ التحميل… == Loading…
+اسمك المستعار == Your nickname:
+• الترتيب للتسلية ويتجدّد عند منتصف الليل بتوقيت بغداد. == This ranking is for fun and restarts at midnight, Baghdad time.
+تغيير الاسم ✎ == Change name
+ابدأ تحدّي {} == Start the {} challenge
+انشر نتيجتي بالاسم المستعار == Post my result under my nickname
+بعد ما شارك أحد. كن أول لاعب! == Nobody has joined yet. Be the first!
+نتيجتك خارج أول ٣٠ اليوم. == Your result is outside today's top 30.
+تعذّر الاتصال بلوحة الترتيب. نتيجتك تبقى محفوظة عندك. == Could not reach the ranking. Your result is still saved here.
+إعادة المحاولة == Try again
+تثبيت الآن == Install now
+افتح اللعبة في == Open the game in
+واضغط زر المشاركة، أو افتح قائمة الصفحة ثم اختَر «مشاركة». == and tap the Share button, or open the page menu and choose "Share".
+مرّر للأسفل واختَر «إضافة إلى الشاشة الرئيسية» == Scroll down and choose "Add to Home Screen"
+فعّل «فتح كتطبيق ويب» إذا ظهر، ثم اضغط «إضافة». == Turn on "Open as Web App" if you see it, then tap "Add".
+افتح الرابط في == Open the link in
+واضغط القائمة ⋮. == and tap the menu ⋮.
+اختَر «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق». == Choose "Add to Home screen" or "Install app".
+اضغط «إضافة» أو «تثبيت» للتأكيد. == Tap "Add" or "Install" to confirm.
+أو == or
+ابحث عن رمز تثبيت التطبيق بشريط العنوان أو خيار التثبيت بقائمة المتصفح. == Look for the install icon in the address bar, or for the install option in the browser menu.
+إذا ما ظهر الخيار، تقدر تحفظ الرابط بالمفضّلة. == If you cannot see it, you can bookmark the link instead.
+إضافة إلى الشاشة الرئيسية == Add to Home Screen
+اللعبة مثبّتة على جهازك. == The game is installed on your device.
+
+// route.js
+الوضع النهاري == Light mode
+الوضع الليلي == Dark mode
+مراجعة الأخطاء == Mistakes review
+تحدّي اليوم • {} == Today's challenge • {}
+المستوى {} • الجولة {} == Level {} • Round {}
+المستوى {} == Level {}
+كمّل من وين وقفت == Pick up where you left off
+السؤال {} من {} • تقدّمك محفوظ على جهازك == Question {} of {} • your progress is saved on this device
+متابعة الجولة == Continue the round
+جاهز لجولة جديدة؟ == Ready for a new round?
+اختَر جولة == Choose a round
+جاهزيتك {}% == {}% ready
+{} للمراجعة اليوم == {} to review today
+عشر كلمات جديدة. اختبر نفسك وقارن نتيجتك مع أصدقائك. == Ten new words. Test yourself and compare your result with your friends.
+ابدأ التحدّي == Start the challenge
+اختَر مستوى آخر == Choose another level
+
+// plus.js
+أجب ٢٥ إجابة صحيحة في أي قسم == Give 25 correct answers in any section
+أكمل تمارين قاعدة واحدة == Finish the exercises of one grammar topic
+العب لعبتين من ألعاب التحدّي == Play two challenge games
+أنهِ جولتين من المفردات == Finish two vocabulary rounds
+أكمل تدريباً من قسم Duolingo == Finish one Duolingo practice
+أكمل تحدّي اليوم == Finish today's challenge
+اكتب ٨ إجابات في قسم الكتابة == Write 8 answers in the writing section
+أكملت كل مهمّات اليوم == All of today's missions are done
+مهمّة مكتملة == Mission complete
+مهمّات اليوم == Today's missions
+
+// drill.js
+اسمع == Listen
+الصوت غير متاح على هذا الجهاز == Sound is not available on this device
+اسمع مرّة ثانية == Listen again
+الصوت غير متاح. اضغط «تخطّي». == Sound is not available. Press "Skip".
+أتقنته! خرج من قائمة أخطائك == Mastered! It has left your mistakes list
+إجابة صحيحة == Correct
+انتهى الوقت == Time is up
+تم التخطّي == Skipped
+ليست صحيحة == Not correct
+الجواب == Answer:
+النتيجة == See result
+التالي == Next
+تحقّق == Check
+اكتب الجواب == Type the answer
+اكتب جوابك أولاً. == Type your answer first.
+تخطّي == Skip
+خروج • تقدّمك محفوظ == Leave • your progress is saved
+راجع هذه الإجابات == Review these answers
+
+// game.js
+كلمات يومية == Everyday words
+جمل ومواقف == Sentences and situations
+قواعد == Grammar
+مبتدئ == Beginner
+أساسي == Elementary
+متوسط == Intermediate
+فوق المتوسط == Upper intermediate
+متقدّم == Advanced
+إتقان == Mastery
+تحدّي اليوم == Today's challenge
+جولة {} == Round {}
+السؤال {} من {} == Question {} of {}
+ما معنى هذه الكلمة؟ == What does this word mean?
+ما معنى هذه الجملة؟ == What does this sentence mean?
+اختر الكلمة المناسبة == Choose the right word
+أحسنت! +{} نجوم == Well done! +{} stars
+الجواب الصحيح هو {*} == The correct answer is {}
+الجواب الصحيح هو {*} • {} == The correct answer is {} • {}
+بقى خيارين، جرّب هسه! == Two options are left. Try now!
+النطق غير متاح حالياً. تأكد من توفر صوت إنكليزي على جهازك. == Sound is not available right now. Make sure your device has an English voice.
+لمن هذه الحقيبة؟ == Whose bag is this?
+انعطافة قبل الجسر == A turn before the bridge
+ماذا لو هطلت الأمطار؟ == What if it rains?
+لغز الاستوديو الفارغ == The mystery of the empty studio
+هل صار الانتظار أقصر فعلاً؟ == Is the wait really shorter?
+مديح يحتاج إلى تفسير == Praise that needs explaining
+راجع أخطاءك ({}) == Review your mistakes ({})
+تحدّي مستوى آخر == Challenge another level
+الجولة التالية == Next round
+المستوى التالي == Next level
+إعادة الجولة للتدريب == Repeat the round for practice
+الاختبار النهائي لشهادة {} == Final test for the {} certificate
+قسم الأخطاء == Mistakes
+كل المستويات == All levels
+أكملت تحدّي {} == You finished the {} challenge
+ممتاز! كل إجاباتك صحيحة == Excellent! Every answer is correct
+أنهيت الجولة == Round finished
+جولات {} المتقنة نحو الشهادة {} من {} == {} rounds mastered for the certificate: {} of {}
+التحدّي القادم عند منتصف الليل بتوقيت بغداد. == The next challenge starts at midnight, Baghdad time.
+إجابات صحيحة == correct answers
+مجموع نجومك {} == Your total stars: {}
+مستويات المفردات == Vocabulary levels
+اختَر مستواك لتبدأ تحدّي اليوم. يتجدّد عند منتصف الليل بتوقيت بغداد. == Choose your level to start today's challenge. A new one comes at midnight, Baghdad time.
+٥٠٠٠ كلمة في ٥٠٠ جولة. اختَر مستوى حتى تشوف الجولات. == 5000 words in 500 rounds. Choose a level to see its rounds.
+{} من {} جولة == {} of {} rounds
+النتيجة {} من 10 == Score {} out of 10
+تابع السؤال {} == Continue question {}
+جولات {} == {} rounds
+{} كلمة • تظهر أفضل نتيجة تحت رقم الجولة == {} words • your best score is shown under each round
+تابع == Continue
+ابدأ == Start
+تمارين إضافية == Extra practice
+أفضل نتيجة من ١٠ == Best score out of 10
+قسم القواعد • ٢٤٠ تمريناً تفاعلياً == Grammar section • 240 interactive exercises
+راجع قاعدة السؤال • {} == Review the rule for this question • {}
+راجع كلمة {} في قصة == See the word {} in the story
+اقرأ قصة {} == Read the story {}
+شارك نتيجتك وتحدَّ صديقاً == Share your result and challenge a friend
+نتيجتي {}/10 في تحدّي WordHop اليوم • {}، شكد تتوقّع تجيب؟ == My score is {}/10 in today's WordHop challenge • {}. How many can you get?
+تم نسخ النتيجة ورابط التحدّي == Your result and the challenge link are copied
+انسخ رابط التحدّي == Copy the challenge link
+
+// lab.js
+إغلاق == Close
+تحديد المستوى == Placement test
+من وين تبدأ؟ == Where should you start?
+متابعة الاختبار == Continue the test
+ابدأ الاختبار == Start the test
+السؤال {} من 18 == Question {} of 18
+ما أعرف == I don't know
+نتيجة تحديد المستوى == Your placement result
+نقترح تبدأ من == We suggest you start at
+أجبت صح عن {} من 18 == You answered {} of 18 correctly
+ابدأ تدريب {} == Start {} practice
+مراجعة الأجوبة == Check the answers
+إعادة الاختبار == Take the test again
+مراجعة الاختبار == Test review
+إجابتك == Your answer
+التعارف == Meeting people
+في المقهى == At the café
+في المطار == At the airport
+مقابلة عمل == Job interview
+مناقشة مشروع == Discussing a project
+حوار نقدي == A critical discussion
+اختبار المحادثة == Speaking test
+اختَر موقفاً وتدرّب بصوتك == Choose a situation and practise out loud
+اسمع السؤال، ثم اقرأ الردّ المقترح بالإنكليزي. بكل حوار ثلاث جولات. == Listen to the question, then read the suggested reply in English. Each conversation has three turns.
+متوسط تطابق الكلمات في {} من 3 ردود == Average word match in {} of 3 replies
+أكملت التدريب الذاتي دون تقييم آلي. == You finished the self practice without automatic marking.
+أكملت الحوار! == Conversation complete!
+إعادة الحوار == Repeat the conversation
+حوار آخر == Another conversation
+{} • {} من 3 == {} • {} of 3
+ردّك المقترح == Your suggested reply
+اسمع الردّ == Hear the reply
+اسمع السؤال == Hear the question
+النطق غير متاح على هذا الجهاز. == Sound is not available on this device.
+تعذّر النطق. جرّب صوتاً آخر من إعدادات النطق. == Could not play the sound. Try another voice in the voice settings.
+تخطّي هذا الردّ == Skip this reply
+اسمح باستخدام المايك من إعدادات الموقع ثم جرّب مرة ثانية. == Allow the microphone in the site settings, then try again.
+تأكد من توصيل المايك وإغلاق التطبيقات التي تستخدمه. == Make sure the microphone is connected and close other apps that use it.
+ما سمعتك بوضوح. اقترب من المايك وأعد المحاولة. == I could not hear you clearly. Move closer to the microphone and try again.
+تعذّر الاتصال بخدمة الكلام. جرّب التسجيل الذاتي. == Could not reach the speech service. Try recording yourself instead.
+تعذّر التعرّف على الصوت. جرّب التسجيل الذاتي أو افتح اللعبة في Chrome. == Could not recognise the speech. Try recording yourself, or open the game in Chrome.
+ابدأ اختبار المايك == Start the microphone test
+جرّب مرّة ثانية == Try again
+ممتاز! == Excellent!
+أعد الكلمات المظلّلة. == Repeat the highlighted words.
+حاول بدون كلمات إضافية. == Try without extra words.
+تطابق الكلمات {}% • {} == Word match {}% • {}
+نتيجة الحوار == See the result
+السؤال التالي == Next question
+أسمعك الآن… اقرأ الردّ بالإنكليزي == I am listening… read the reply in English
+إنهاء الكلام == Finish speaking
+سجّل واسمع صوتك == Record and hear yourself
+بانتظار إذن المايك… == Waiting for microphone permission…
+سجّل مرّة ثانية == Record again
+اسمع تسجيلك وقارنه بالردّ النموذجي. هذا التدريب بدون درجة. == Listen to your recording and compare it with the model reply. This practice has no score.
+إنهاء الحوار == Finish the conversation
+إيقاف التسجيل == Stop recording
+جارٍ التسجيل لمدة ٢٠ ثانية كحد أقصى… == Recording, 20 seconds at most…
+اختيار حوار آخر == Choose another conversation
+التقييم الآلي غير مدعوم هنا. تقدر تسجّل وتقارن صوتك بنفسك. == Automatic marking is not supported here. You can record and compare your voice yourself.
+افتح الرابط في Chrome على جهاز يدعم المايك. == Open the link in Chrome on a device with a microphone.
+
+// voice.js
+إعدادات النطق == Voice settings
+اللهجة == Accent
+أمريكية == American
+بريطانية == British
+نوع الصوت == Voice type
+كل الأصوات == All voices
+نسائي == Female
+رجالي == Male
+صوت الجهاز == Device voice
+سرعة النطق == Speed
+بطيء == Slow
+هادئ == Calm
+طبيعي == Normal
+جرّب الصوت == Try the voice
+حفظ الإعدادات == Save settings
+الافتراضي == Default
+اختيار تلقائي{} == Automatic choice{}
+هذا المتصفّح ما يدعم النطق. جرّب متصفّحاً آخر. == This browser does not support speech. Try another one.
+ما لگينا صوت معروف من هذا النوع. راح نستخدم صوت بديل متاح على جهازك بنفس السرعة. تگدر تختار «كل الأصوات» لتجربة البقية. == We found no known voice of this type, so another voice on your device will be used at the same speed. Choose "All voices" to try the others.
+المتصفّح ما عرض أصوات لهذي اللهجة. جرّب النطق الافتراضي، ممكن تختلف اللهجة. == The browser lists no voices for this accent. Try the default speech; the accent may differ.
+صوتك المحفوظ مو موجود هنا. اخترنا بديلاً على هذا الجهاز. == Your saved voice is not on this device, so we picked another one.
+الأصوات مجانية حسب المتاح بجهازك. بعض الأصوات تحتاج إنترنت. == The voices are free and depend on your device. Some need the internet.
+إيقاف == Stop
+تعذّر تشغيل الصوت. جرّب صوتاً آخر أو تأكّد من أصوات الجهاز. == Could not play the sound. Try another voice, or check the voices on your device.
+تم حفظ إعدادات النطق == Voice settings saved
+تعذّر الحفظ. اسمح بتخزين بيانات الموقع وجرّب مرّة ثانية. == Could not save. Allow the site to store data, then try again.
+
+// profile.js
+اسمك مأخوذ، اختَر غيره == Your name is taken, choose another
+تغيير الاسم == Change name
+مثلاً صقر بغداد == For example: Baghdad Falcon
+اسم اللاعب == Player name
+من ٢ إلى ٢٠ خانة. كل لقب للاعب واحد. نتجاهل المسافات وحجم الحروف الإنكليزية والتشكيل العربي. تغيير الاسم يحرّر لقبك السابق. لا تستخدم معلومات شخصية. == 2 to 20 characters. Each nickname belongs to one player. We ignore spaces, capital letters and Arabic vowel marks. Changing your name frees the old one. Do not use personal information.
+حجز الاسم == Reserve the name
+الاسم القديم محجوز للاعب آخر. اختَر اسماً جديداً. == Your old name belongs to another player. Choose a new one.
+الرجوع للاسم التلقائي == Go back to the automatic name
+رجوع == Back
+جارٍ تأكيد الاسم… == Checking the name…
+هذا الاسم مأخوذ. جرّب لقباً آخر أو أضف رقماً. == This name is taken. Try another or add a number.
+الاسم غير صالح. اختَر لقباً مختلفاً. == This name is not allowed. Choose a different one.
+ما قدرنا نؤكّد حجز الاسم. تأكد من الإنترنت والسماح بحفظ بيانات الموقع ثم أعد المحاولة. == We could not confirm the name. Check your internet and that the site may save data, then try again.
+اختَر لقباً من ٢ إلى ٢٠ خانة يبدأ بحرف أو رقم ويحتوي على حرف واحد على الأقل. لا تستخدم الرموز أو الأسماء التلقائية. == Choose a name of 2 to 20 characters that starts with a letter or number and has at least one letter. Do not use symbols or automatic names.
+
+// read.js
+اسمع المثال == Hear the example
+إجابة صحيحة! {} == Correct! {}
+جرّب مرّة ثانية أو افتح شرح الجواب. == Try again, or open the explanation of the answer.
+أنهيت {} من {} قصص == You finished {} of {} stories
+✓ قرأتها • إلغاء علامة الإكمال == ✓ Read • remove the mark
+أنهيت قراءة القصة == I finished this story
+تعذّر حفظ التقدّم في هذا المتصفح == Could not save your progress in this browser
+ملفي == My profile
+اسمع الفقرة == Hear the paragraph
+تعذّر النطق، جرّب مرّة ثانية == Could not play the sound, try again
+عشرة تمارين تفاعلية على هذه القاعدة == Ten interactive exercises on this rule
+
+// games.js
+سباق الدقيقة == One-minute race
+هل المعنى صحيح؟ كل خمس إجابات متتالية ترفع قيمة النقطة، والخطأ يخصم ٣ ثوانٍ. == Is the meaning right? Every five correct answers in a row make each point worth more, and a mistake costs 3 seconds.
+نقطة == points
+توصيل الأزواج == Matching pairs
+صِل كل كلمة بمعناها في أربع لوحات خلال ١٠٠ ثانية. الثواني المتبقية تُضاف إلى نقاطك. == Match each word with its meaning on four boards in 100 seconds. The seconds left are added to your score.
+حروف مبعثرة == Mixed letters
+رتّب الحروف لتكوّن الكلمة من معناها. لديك ٩٠ ثانية. == Put the letters in order to build the word from its meaning. You have 90 seconds.
+كلمة == words
+بنّاء الجمل == Sentence builder
+رتّب كلمات ثماني جمل بثلاث محاولات خاطئة كحد أقصى. == Put the words of eight sentences in order, with three wrong tries at most.
+جمل == sentences
+أذن حادّة == Sharp ear
+اسمع الكلمة واختر كتابتها بين كلمات متشابهة. ١٥ جولة وثلاث أرواح. == Hear the word and find its spelling among similar ones. 15 rounds and three lives.
+تحدّي البقاء == Survival
+تبدأ من A1 وتصعد مستوى كل ست إجابات، والوقت ينقص معك. ثلاث أرواح فقط. == Start at A1 and climb a level every six answers while the time gets shorter. Only three lives.
+إجابة == answers
+صيّاد الكلمات المزيّفة == Fake word hunter
+عشرون كلمة، بعضها لا وجود له في الإنجليزية. خمس ثوانٍ لكل كلمة، كما في اختبار Duolingo. == Twenty words, and some do not exist in English. Five seconds each, as in the Duolingo test.
+من ٢٠ == out of 20
+مرايا المعنى == Meaning mirrors
+اختر المرادف الأقرب. ١٥ سؤالاً، ثماني ثوانٍ لكل سؤال. == Choose the closest synonym. 15 questions, eight seconds each.
+من ١٥ == out of 15
+بلا ميدالية == No medal
+برونزية == bronze
+فضّية == silver
+ذهبية == gold
+ألعاب التحدّي == Challenge games
+لكل لعبة ثلاث ميداليات. الميدالية الجديدة تعطيك ١٥ نجمة، والأخطاء تنتقل تلقائياً إلى قسم الأخطاء. == Each game has three medals. A new medal gives you 15 stars, and your mistakes go to the Mistakes section by themselves.
+العب الآن == Play now
+{} أفضل {} == {} Best {}
+أفضل نتيجة {} {} == Best score {} {}
+كل الألعاب == All games
+رقم قياسي جديد! السابق {}. == New record! Before: {}.
+أفضل نتيجة {}. == Best score {}.
+الميدالية {} من {}. == The {} medal needs {}.
+وصلت إلى الذهبية. == You reached gold.
+ميدالية {} == A {} medal
+العب مرّة ثانية == Play again
+جرّب {} == Try {}
+صح ✓ == True ✓
+خطأ ✗ == False ✗
+سلسلة {} • ×{} == Streak {} • ×{}
+صحيح == correct
+حاول مرة ثانية == Try again
+الترتيب غير صحيح. اضغط على حرف لإرجاعه. == The order is not right. Tap a letter to take it back.
+أول حرفين == First two letters
+تبدأ بـ {} == It starts with {}
+رتّب الكلمات لتكوّن الجملة == Put the words in order to make the sentence
+النطق غير متاح على هذا الجهاز. هذه اللعبة تحتاج صوتاً إنجليزياً. == Sound is not available on this device. This game needs an English voice.
+🔊 اسمع مرّة ثانية == 🔊 Listen again
+صعدت مستوى! == Level up!
+ما أقرب مرادف؟ == Which is the closest synonym?
+
+// mistakes.js
+المفردات == Vocabulary
+كتابة الجمل == Writing sentences
+القواعد == Grammar
+إكمال الكلمة == Complete the word
+المرادفات == Synonyms
+ما الكلمة الإنجليزية؟ == What is the English word?
+اكتب الكلمة بالإنجليزية == Type the word in English
+ما المعنى الصحيح؟ == What is the right meaning?
+اكتب الجملة بالإنجليزية == Type the sentence in English
+أخطائي == My mistakes
+أخطاء شائعة == Common mistakes
+قيد المراجعة == Being reviewed
+للمراجعة اليوم == To review today
+أخطاء أتقنتها == Mistakes mastered
+ابدأ جولة كلمات == Start a word round
+لا توجد أخطاء محفوظة. العب أي تمرين وستظهر أخطاؤك هنا. == There are no saved mistakes. Play any exercise and your mistakes will appear here.
+الكل {} == All {}
+راجع أخطاء اليوم • {} == Review today's mistakes • {}
+أنهيت مراجعة اليوم. التدريب الإضافي لا يغيّر موعد المراجعة القادم. == You finished today's review. Extra practice does not change the next review date.
+تدرّب على كل الأخطاء == Practise all mistakes
+الصحيح == Correct:
+مرّة == time
+مرّات == times
+اليوم == today
+غداً == tomorrow
+بعد {} أيام == in {} days
+{} • أخطأت {} • أتقنت {}/3 • {} == {} • wrong {} • mastered {}/3 • {}
+نعرض أحدث ٦٠ خطأً. == We show the latest 60 mistakes.
+رجعت الأخطاء المتبقية إلى قائمتك. == The remaining mistakes are back in your list.
+مراجعة مكتملة == Review complete
+قائمة الأخطاء == Mistakes list
+أكثر الأخطاء التي تتكرّر عند المتحدثين بالعربية، مع التصحيح والسبب. == The mistakes Arabic speakers make most, with the correction and the reason.
+اختبر نفسك في الأخطاء الشائعة == Test yourself on common mistakes
+أي جملة صحيحة؟ == Which sentence is correct?
+مجموعة جديدة == New set
+القائمة == The list
+
+// awards.js
+مستوى {} • {} == Level {} • {}
+جولات بنتيجة ٨ من ١٠ فأكثر == Rounds with 8 out of 10 or more
+الاختبار النهائي == Final test
+برنامج القواعد == Grammar programme
+قواعد أتقنتها == Topics you mastered
+برنامج الاستعداد للاختبار == Test preparation programme
+أنواع أسئلة تدرّبت عليها ٣ مرات == Question types practised 3 times
+اختبارات تجريبية مكتملة == Practice tests finished
+اختباران بتقدير ١٣٠ فأكثر == Two tests estimated at 130 or more
+برنامج WordHop الكامل == Full WordHop programme
+شهادات مكتملة == Certificates earned
+شهادة جديدة == New certificate
+عرض الشهادة == View the certificate
+تابع الاختبار النهائي == Continue the final test
+ابدأ الاختبار النهائي == Start the final test
+أكمل الجولات == Finish the rounds
+افتح البرنامج == Open the programme
+سجلّ الجولات: {} جولة و{} تحدٍّ يومي بنتيجة ٨ من ١٠ فأكثر. == Round record: {} rounds and {} daily challenges with 8 out of 10 or more.
+الاختبار النهائي • {} == Final test • {}
+٣٠ سؤالاً: ٢٠ في المفردات والاستماع و١٠ في القواعد. == 30 questions: 20 on vocabulary and listening and 10 on grammar.
+الوقت ٢٥ دقيقة، والنجاح من ٢٤ إجابة صحيحة. == You have 25 minutes and need 24 correct answers to pass.
+لا يظهر التصحيح إلا في النهاية. == Corrections appear only at the end.
+إجاباتك محفوظة إذا أغلقت الصفحة، لكن الوقت يستمر. == Your answers are saved if you close the page, but the clock keeps running.
+اسمع واختر الكلمة == Listen and choose the word
+نتيجة اختبار {} == {} test result
+نجحت في الاختبار النهائي. == You passed the final test.
+النجاح من ٢٤ إجابة. راجع أخطاءك ثم أعد المحاولة، والأسئلة تتغيّر كل مرة. == You need 24 correct answers to pass. Review your mistakes and try again; the questions change every time.
+راجع أخطاءك == Review your mistakes
+كل الشهادات == All certificates
+شهادة {} == {} certificate
+اكتب اسمك الكامل == Write your full name
+الاسم على الشهادة == Name on the certificate
+اكتب الاسم كما تريد ظهوره. يُحفظ مع تقدّمك ولا يظهر في ملفك العام. == Write the name as you want it to appear. It is saved with your progress and is not shown on your public profile.
+تحميل الشهادة PNG == Download the certificate as PNG
+شهادة == =
+شهادة إتمام == =
+
+// players.js
+ملفات اللاعبين == Player profiles
+اكتب الاسم كما يظهر في الترتيب == Type the name as it appears in the ranking
+ابحث عن لاعب باسمه == Find a player by name
+بحث == Search
+تصفّح ترتيب النجوم == Browse the star ranking
+شاهد ملفي كما يراه الآخرون == See my profile as others see it
+ملفك العام ظاهر للاعبين == Players can see your public profile
+ملفك العام مخفي == Your public profile is hidden
+يرى الآخرون نجومك وسلسلتك ومستوياتك وميدالياتك وشهاداتك. لا يظهر اسمك على الشهادة ولا أخطاؤك ولا كتاباتك. == Others can see your stars, streak, levels, medals and certificates. They cannot see the name on your certificate, your mistakes or your writing.
+عند إظهاره يرى اللاعبون نجومك وسلسلتك ومستوياتك وميدالياتك وشهاداتك. لا يظهر اسمك على الشهادة ولا أخطاؤك ولا كتاباتك. == When you show it, players will see your stars, streak, levels, medals and certificates. They will not see the name on your certificate, your mistakes or your writing.
+إخفاء ملفي == Hide my profile
+إظهار ملفي للاعبين == Show my profile to players
+تعذّر الاتصال. حاول مرة ثانية. == Could not connect. Try again.
+ملف لاعب == Player profile
+جارٍ تحميل الملف… == Loading the profile…
+لم نجد لاعباً بهذا الاسم. تأكد من كتابته كما يظهر في الترتيب. == We found no player with this name. Check that you typed it as it appears in the ranking.
+تعذّر تحميل الملف. تحقّق من الإنترنت. == Could not load the profile. Check your internet.
+المركز {} في ترتيب النجوم • == Place {} in the star ranking •
+• هذا ملفك == • this is your profile
+ملفك التفصيلي مخفي. يرى الآخرون الاسم والنجوم فقط. == Your detailed profile is hidden. Others see only your name and stars.
+هذا اللاعب لم ينشر تفاصيل ملفه. == This player has not shared profile details.
+الاستعداد للاختبار == Test preparation
+البرنامج الكامل == Full programme
+أيام تدريب == practice days
+أخطاء تجاوزها == mistakes mastered
+أفضل تقدير للاختبار == best test estimate
+جولات المفردات == vocabulary rounds
+جولات المفردات مقارنةً بك == Vocabulary rounds compared with yours
+الشريط الأول للاعب والثاني لك. نجومك {}. == The first bar is this player and the second is you. Your stars: {}.
+نسخ رابط الملف == Copy the profile link
+تم نسخ الرابط == Link copied
+انسخ الرابط == Copy the link
+ابحث عن لاعب آخر == Find another player
+ترتيب النجوم == Star ranking
+
+// backup.js
+حفظ البيانات == Saving your data
+تقدّمك محفوظ على هذا المتصفح == Your progress is saved in this browser
+كل إجابة تُحفظ لحظة الضغط، فإغلاق الموقع لا يضيّع تقدّمك. == Every answer is saved the moment you press, so closing the site loses nothing.
+نحتفظ بنسخة ثانية داخل المتصفح تُسترجع تلقائياً إذا تلفت الأولى. == We keep a second copy inside the browser and restore it automatically if the first is damaged.
+مسح بيانات الموقع أو تغيير الجهاز يحتاج حفظاً سحابياً أو ملف نسخة. == If you clear the site data or change device, you need cloud saving or a backup file.
+نسخ الأيام السابقة == Copies from earlier days
+الحفظ متوقف في هذا المتصفح == Saving is blocked in this browser
+اسمح بتخزين بيانات الموقع أو أغلق وضع التصفّح الخاص. == Allow the site to store data, or leave private browsing.
+• الحفظ السحابي مفعّل == • Cloud saving is on
+• الحفظ السحابي غير مفعّل == • Cloud saving is off
+{} ★ • {} جولة{} == {} ★ • {} rounds{}
+إدارة الحفظ السحابي == Manage cloud saving
+تفعيل الحفظ السحابي == Turn on cloud saving
+تنزيل ملف نسخة احتياطية == Download a backup file
+استرجاع من ملف == Restore from a file
+ملف بتاريخ {} == File from {}
+الملف غير صالح أو تالف == The file is not valid or is damaged
+رجوع لملفي == Back to my profile
+لا توجد نسخ سابقة بعد. == There are no earlier copies yet.
+استرجاع == Restore
+نسخة {} == Copy from {}
+جهازك مرتبط بالسحابة، ونسختك تُسترجع منها تلقائياً == This device is connected to the cloud, and your copy is restored from there automatically
+{} • {} نجمة. ستحلّ محل تقدّمك الحالي في هذا المتصفح ({} نجمة). متأكد؟ == {} • {} stars. This will replace your current progress in this browser ({} stars). Are you sure?
+تعذّر الاسترجاع ولم يتغيّر شيء == Could not restore. Nothing has changed.
+احتفظ بالملف في مكان خاص، فهو يفتح تقدّمك كاملاً == Keep the file somewhere private. It opens all of your progress.
+
+// cloud.js
+تمت المزامنة • {} == Synced • {}
+النسخة غير موجودة. التقدّم محفوظ محلياً. == The cloud copy was not found. Your progress is saved on this device.
+تعذّرت المزامنة. تقدّمك محفوظ هنا، حاول عند عودة الاتصال. == Could not sync. Your progress is saved here; try again when you are back online.
+جارٍ تحميل تقدّمك… == Loading your progress…
+ما لگينا نسخة لهذا الرمز. تأكّد من الحروف والأرقام. == We found no copy for this code. Check the letters and numbers.
+تعذّر إكمال العملية. تأكّد من الإنترنت ومساحة المتصفح. == Could not finish. Check your internet and the browser's storage space.
+ربط الأجهزة == Connect devices
+استخدم نفس اللاعب على الموبايل واللابتوب. الرمز يفتح ملفك بالكامل، احتفظ بيه بمكان آمن ولا تشاركه ويا أحد. == Use the same player on your phone and laptop. The code opens your whole profile, so keep it safe and do not share it with anyone.
+المزامنة مفعّلة == Sync is on
+رمز الربط السرّي == Secret connection code
+نسخ الرمز == Copy the code
+تم نسخ الرمز == Code copied
+حدّد الرمز وانسخه يدوياً == Select the code and copy it yourself
+بالجهاز الثاني افتح ملفي ← ربط الأجهزة ← عندي رمز. تگدر تستخدم نفس الرمز للاسترجاع لاحقاً. == On the other device, open My profile → Connect devices → I have a code. You can use the same code to restore your progress later.
+إظهار رمز الربط == Show the connection code
+مزامنة الآن == Sync now
+جارٍ المزامنة… == Syncing…
+حذف النسخة السحابية == Delete the cloud copy
+راح ينقطع الربط بكل الأجهزة وينحذف الحفظ السحابي. يبقى التقدّم المحفوظ على كل جهاز. متأكد؟ == All devices will be disconnected and the cloud copy will be deleted. The progress saved on each device stays. Are you sure?
+على جهازك الأصلي، فعّل الحفظ حتى تنرفع نسخة مشفّرة من تقدّمك وتتحدّث تلقائياً. == On your main device, turn on saving to upload an encrypted copy of your progress. It then updates by itself.
+تفعيل الحفظ وإنشاء رمز == Turn on saving and create a code
+جارٍ حفظ التقدّم… == Saving your progress…
+تم تفعيل الحفظ. انسخ الرمز الآن. == Saving is on. Copy the code now.
+تم، ارجع لملفي == Done, back to my profile
+عندي رمز • ربط أو استرجاع == I have a code • connect or restore
+رمز الربط == Connection code
+عرض الملف == Show the profile
+الرمز يتكوّن من ٢٤ حرف ورقم، تأكّد منه. == The code has 24 letters and numbers. Please check it.
+جارٍ البحث… == Searching…
+ربط {} • {} نجمة؟ راح تستبدل تقدّم هذا المتصفح ({} نجمة) بملفك المسترجع. استخدم رمزك الشخصي فقط. == Connect {} • {} stars? This will replace the progress in this browser ({} stars) with your restored profile. Use only your own code.
+
+// keep.js
+المتصفح يمنع حفظ تقدّمك. أوقف وضع التصفّح الخاص أو اسمح بتخزين بيانات الموقع. == The browser is blocking your progress from being saved. Leave private browsing or allow the site to store data.
+
+// grammar.js
+اكتب الكلمة الناقصة == Type the missing word
+اضغط على الكلمة الخاطئة == Tap the wrong word
+قسم القواعد == Grammar
+٢٤ قاعدة من A1 إلى C2، في كل واحدة شرح قصير وعشرة تمارين: اختيار وكتابة وترتيب كلمات واكتشاف الخطأ. تتقن القاعدة عند ٨ من ١٠. == 24 topics from A1 to C2. Each has a short explanation and ten exercises: choosing, typing, ordering words and spotting mistakes. You master a topic with 8 out of 10.
+أفضل نتيجة {}/10 == Best score {}/10
+تحدّي {} المختلط • ١٥ تمريناً == Mixed {} challenge • 15 exercises
+ابدأ التمارين • ١٠ == Start the exercises • 10
+كل القواعد == All topics
+أتقنت هذه القاعدة. == You mastered this topic.
+تحتاج ٨ من ١٠ لإتقانها. أخطاؤك محفوظة في قسم الأخطاء. == You need 8 out of 10 to master it. Your mistakes are saved in the Mistakes section.
+نتيجة أفضل في القواعد == Better score in grammar
+القاعدة التالية • {} == Next topic • {}
+أعد التمارين == Repeat the exercises
+تحدّي {} المختلط == Mixed {} challenge
+تحدّي {} == {} challenge
+نتيجة قوية تحت ضغط الوقت. == A strong result under time pressure.
+أعد التحدّي بعد مراجعة القواعد التي أخطأت فيها. == Try again after reviewing the topics you got wrong.
+نتيجة أفضل في التحدّي == Better score in the challenge
+تحدٍّ جديد == New challenge
+
+// writing.js
+تدريب الكتابة == Writing practice
+اسمع أو اقرأ المعنى، واكتب الجواب بالإنكليزي حتى تنتقل للسؤال التالي. نغضّ النظر عن حالة الأحرف وعلامات الترقيم. == Hear or read the meaning, then type the answer in English to move on. Capital letters and punctuation do not matter.
+١٠ نجوم للكلمة و٢٠ للجملة. إعادة المحاولة بعد الخطأ بنصف النجوم، ونسخ الجواب بعد إظهاره للتدريب فقط. == 10 stars for a word and 20 for a sentence. A second try after a mistake earns half, and copying the answer after showing it is only for practice.
+كلمات == words
+تابع {} • {} • {}/10 == Continue {} • {} • {}/10
+كتابة الكلمات • ٥٠٠٠ كلمة == Writing words • 5000 words
+كتابة الجمل • ٦٠ جملة == Writing sentences • 60 sentences
+كتابة الكلمات == Writing words
+اختَر المستوى. كل جولة ١٠ أسئلة، وتگدر ترجع لنفس المكان من هذا المتصفح. == Choose a level. Each round has 10 questions, and you can come back to the same place in this browser.
+تابع {}/10 == Continue {}/10
+جولات مكتملة {} == Rounds finished: {}
+ابدأ {} == Start {}
+أنهيت جولة الكتابة == Writing round finished
+صحيحة من أول محاولة • {} من 10 == right on the first try • {} of 10
+جولة أخرى == Another round
+أنواع الكتابة == Writing types
+الكلمات == Words
+الجمل == Sentences
+كتابة {} • {} • {}/10 == Writing {} • {} • {}/10
+الكلمة == the word
+الجملة == the sentence
+اكتب {} بالإنكليزي == Type {} in English
+محفوظ على هذا المتصفح • ★ {} == Saved in this browser • ★ {}
+الحفظ غير متاح في هذا المتصفح == Saving is not available in this browser
+حاول تكتبها بنفسك. == Try to write it yourself.
+اسمع النطق == Hear it
+الصوت غير متاح، تقدر تظهر الجواب للتدريب. == Sound is not available. You can show the answer to practise.
+إظهار الحل • ٠ ★ == Show the answer • 0 ★
+أحسنت! +{} ★ == Well done! +{} ★
+أحسنت، كتبت الجواب الصحيح. == Well done, you typed the correct answer.
+جرّب مرة ثانية. اسمع النطق أو أظهر الحل. == Try again. Hear it or show the answer.
+جرّب مرة ثانية. تبدأ بـ {} وعدد حروفها {}. == Try again. It starts with {} and has {} letters.
+أكو كلمات زائدة في النهاية. == There are extra words at the end.
+راجع الكلمة رقم {} من {}، تبدأ بـ {} == Check word {} of {}, it starts with {}
+اختيار تدريب آخر == Choose another practice
+ترتيب النجوم العام == Public star ranking
+نجومك من اللعب والكتابة • كل المستويات == Your stars from playing and writing • all levels
+جارٍ تحميل الترتيب… == Loading the ranking…
+• خارج أول ٥٠ == • outside the top 50
+اسمك {} == Your name: {}
+ماكو نتائج منشورة بعد. == No results have been posted yet.
+تعذّرت المزامنة. تحقّق من الإنترنت والسماح بحفظ بيانات الموقع ثم أعد المحاولة. == Could not sync. Check your internet and that the site may save data, then try again.
+تحديث الترتيب == Refresh the ranking
+إزالة نتيجتي وإيقاف المشاركة == Remove my result and stop sharing
+انضم باسمي وحدّث نجومي تلقائياً == Join with my name and keep my stars updated
+اجمع أول نجومك بالكتابة == Earn your first stars by writing
+إظهار تفاصيل ملفي للاعبين == Show my profile details to players
+ابحث عن لاعب == Find a player
+ترتيب تحدّي اليوم == Today's challenge ranking
+
+// Grammar topics
+عرّف واسأل بالفعل be == Introduce and ask with the verb be
+متى نستخدم a وan وthe == When to use a, an and the
+احكِ عن يومك == Talk about your day
+صِف مكان الأشياء == Say where things are
+احكِ ما حدث أمس == Talk about yesterday
+الآن أم عادةً؟ == Now or usually?
+قارن بين شيئين == Compare two things
+خطط وتوقّعات == Plans and predictions
+من الماضي حتى الآن == From the past until now
+ماذا لو؟ == What if?
+ركّز على الحدث == Focus on the action
+واجب ونصيحة وإذن == Duty, advice and permission
+اربط الجمل بالوصف == Join sentences with a description
+انقل كلام غيرك == Report what others said
+استنتج من الدليل == Work it out from the clues
+بعد الفعل: to أم ing؟ == After the verb: to or ing?
+ماضٍ لم يحدث == A past that never happened
+قلب الترتيب للتأكيد == Changing the order for emphasis
+اختصر الجمل بأسلوب أكاديمي == Shorten sentences in an academic style
+اربط أفكارك في المقال == Link your ideas in an essay
+سلّط الضوء على ما يهم == Highlight what matters
+اقتراح ومطالبة رسمية == Formal suggestions and demands
+احذف ما يُفهم == Leave out what is understood
+دقّة التعبير والتلازم == Precise words and collocations
+
+// Dates and times
+٢٩/١٢/٢٠٢٦، ٥:٠٤ ص == 29/12/2026, 5:04 am
+٢٩/١٢/٢٠٢٦، ٥:٠٤ م == 29/12/2026, 5:04 pm
+٥:٠٤ ص == 5:04 am
+٥:٠٤ م == 5:04 pm
+
+// Results of a wrong-word exercise
+(بدون {}) == (without {})
+
+// Counts
+المفردات {} == Vocabulary {}
+كتابة الجمل {} == Writing sentences {}
+القواعد {} == Grammar {}
+إكمال الكلمة {} == Complete the word {}
+المرادفات {} == Synonyms {}
+{} مرّة == {} [time|times]
+{} مرّات == {} times
+{} نقطة == {} [point|points]
+{} جمل == {} [sentence|sentences]
+{} إجابة == {} [answer|answers]
+
+// Example sentences of the new words
+جارٍ تحميل المثال… == Loading the example…
+اسمع الجملة == Hear the sentence
+المثال يحتاج اتصالاً أول مرة. == The example needs the internet the first time.
+جمل الكلمات الجديدة • ٣٠٠٠ جملة == Sentences for the new words • 3000 sentences
+جارٍ تحميل جمل المستوى… == Loading the sentences of this level…
+تحتاج اتصالاً بالإنترنت لتحميل هذا المستوى أول مرة. == You need the internet to load this level the first time.
+حاول مرّة ثانية == Try again

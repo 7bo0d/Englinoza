@@ -1,0 +1,269 @@
+// Explanations. They stay Arabic when the visitor asked for Arabic explanations. A single - hides a translation in English mode.
+// about/index.html
+WordHop لعبة تعليمية للناطقين بالعربية. نربط الكلمات اللي تتعلّمها بمواقف مثل طلب وجبة أو شرح نتيجة بحث. == WordHop is a learning game for Arabic speakers. We connect the words you learn with real situations, such as ordering a meal or explaining a research result.
+تقدر تبدأ باختبار من ١٨ سؤالاً أو تختار مستواك بنفسك. في كل جولة عشر كلمات. إذا أخطأت، راجع الجواب وحاول تستعمل الكلمة بجملة من حياتك. باليوم التالي جرّب تتذكّرها قبل الضغط على التلميح. == You can start with an 18-question test or choose your level yourself. Each round has ten words. If you make a mistake, look at the answer and try to use the word in a sentence from your life. The next day, try to remember it before you press the hint.
+تعلّمت كلمة sandwich؟ افتح == Have you learned the word sandwich? Open the
+وركّب طلباً من اختيارك. بعد ذلك اختَر «المحادثة» من اللعبة وتدرّب على موقف المقهى. قارن تسجيلك بالنموذج وانتبه لأي كلمة سقطت من الجملة. == and build an order of your own. Then choose "Conversation" in the game and practise the café situation. Compare your recording with the model and watch for any word you dropped from the sentence.
+قسّمنا ٥٠٠٠ كلمة إلى ست مجموعات متدرّجة. تبدأ بمفردات البيت والطعام وتصل إلى مفاهيم دقيقة تُستعمل في الكتابة والنقاش. الدروس والتمارين أُعدّت للموقع بمساعدة الذكاء الاصطناعي. مستويات A1 إلى C2 إرشادية، والشهادة توثّق نتيجة تدريب فقط. تقييم الصوت يقارن الكلمات التي يتعرّف عليها المتصفح، وقد يخطئ عند وجود ضجيج. == We divided 5000 words into six graded groups. They start with words for home and food and reach precise ideas used in writing and discussion. The lessons and exercises were prepared for this site with the help of artificial intelligence. Levels A1 to C2 are a guide, and the certificate only records a practice result. Voice marking compares the words the browser recognises, and it can be wrong when there is noise.
+إذا لاحظت ترجمة تحتمل جوابين، اذكر الكلمة والمستوى والجواب البديل في == If you find a translation that could have two answers, send the word, the level and the other answer through the
+
+// contact/index.html
+لا ترسل كلمات سر أو تسجيلات أو بيانات حساسة. عند الإرسال نستخدم Netlify لاستقبال رسالتك وتخزينها. اقرأ == Do not send passwords, recordings or sensitive data. When you send the form, Netlify receives and stores your message. Read the
+
+// lessons/articles/index.html
+دخلت مقهى وطلبت شطيرة. بعد دقائق تريد تسأل عن الشطيرة اللي طلبتها تحديداً. تغيّر صغير قبل الاسم يوضّح للنادل إذا كنت تتكلم عن شيء جديد أو شيء يعرفه. == You walked into a café and ordered a sandwich. A few minutes later you want to ask about that exact sandwich. A small change before the noun tells the waiter whether you mean something new or something they already know about.
+استعمل a قبل صوت ساكن وan قبل صوت علّة مع الاسم المفرد المعدود. العبرة بالصوت التالي مباشرة، حتى لو كان صفة. لاحظ أننا نقول an egg ونقول a boiled egg لأن كلمة boiled تبدأ بصوت الباء. == Use a before a consonant sound and an before a vowel sound, with a singular noun you can count. What matters is the very next sound, even if it belongs to an adjective. Notice that we say an egg but a boiled egg, because boiled starts with a b sound.
+ممكن بيضة وشطيرة، من فضلك؟ == -
+ممكن تقطع الشطيرة إلى نصفين؟ هنا صارت الشطيرة معروفة للطرفين. == Now both people know which sandwich it is, so it takes the.
+الماء عادةً غير معدود. اطلب some water أو استعمل وعاء يمكن عدّه مثل a glass of water. تخيّل طلباً فيه عصير وتفاحة، ثم اطلب من النادل أن يضع التفاحة في كيس. أي أداة تتغيّر في الجملة الثانية؟ == We do not usually count water. Ask for some water, or use a container you can count, such as a glass of water. Imagine an order with juice and an apple, then ask the waiter to put the apple in a bag. Which article changes in the second sentence?
+orange تبدأ بصوت علّة والاسم هنا مفرد. == Orange starts with a vowel sound, and the noun here is singular.
+سبق أن ذكرت الكعكة، فأصبح واضحاً أي كعكة تقصد. == You already mentioned the cake, so it is clear which cake you mean.
+
+// lessons/claims/index.html
+في تجربة محاكاة لمدينة رقمية، رفعت سعر النقل فلاحظت انخفاض عدد الرحلات. كتابة أن ارتفاع الأسعار يمنع الناس من السفر تتجاوز ما تسمح به التجربة. القارئ يحتاج يعرف أين تنتهي الملاحظة وأين يبدأ التفسير. == In a simulation of a digital city, you raised the price of transport and noticed fewer trips. Writing that higher prices stop people from travelling goes beyond what the experiment allows. The reader needs to know where the observation ends and the interpretation begins.
+اذكر البيئة أو العيّنة أولاً. استخدم suggest عندما تشير البيانات إلى تفسير، وmay عندما توجد احتمالات أخرى. إذا كنت تصف رقماً رصدته مباشرة فاذكره بوضوح من دون تكديس عبارات التحفّظ. == Name the setting or the sample first. Use suggest when the data points to an explanation, and may when other possibilities exist. If you are describing a number you observed directly, state it clearly without piling up careful words.
+داخل المحاكاة انخفض عدد الرحلات بنسبة اثني عشر بالمئة. هذا وصف مباشر لنتيجة افتراضية. == This directly describes a result inside the simulation.
+تشير النتائج إلى أن ارتفاع الأجرة قد يثني عن الرحلات القصيرة. هنا انتقلنا للتفسير. == Here we moved on to interpretation.
+استبدل proves بـ suggests إذا كان الدليل محدوداً، ثم أضف ظرف التجربة. لا تستعمل might possibly perhaps معاً. التحفّظ المفيد يحدّد موضع الشك، ويترك بقيّة الجملة واضحة. == Replace proves with suggests if the evidence is limited, then add the conditions of the experiment. Do not use might, possibly and perhaps together. Useful caution shows exactly where the doubt is and leaves the rest of the sentence clear.
+الدراسة الاستطلاعية الصغيرة تدعم احتمالاً ولا تعطي ضماناً عاماً. == A small pilot study supports a possibility and does not give a general guarantee.
+كلمة after ترتّب الحدثين زمنياً من دون تقرير السببية. == After puts the two events in order of time without claiming that one caused the other.
+
+// lessons/concession/index.html
+أثناء مناظرة عن تطبيق تعليمي، يعرض الطرف الآخر دليلاً على ارتفاع عدد المستخدمين. يمكنك قبول الرقم ومناقشة مدى صلته بجودة التعلّم. قوة ردّك تعتمد على الفصل بين صحّة المعلومة وصحّة الاستنتاج. == In a debate about a learning app, the other side shows evidence that the number of users has grown. You can accept the number and discuss how far it relates to the quality of learning. The strength of your reply depends on separating a true fact from a sound conclusion.
+استعمل Granted أو Admittedly للإقرار بالنقطة التي تستطيع الدفاع عنها. بعدها حدّد الاستنتاج الذي يحتاج دليلاً إضافياً. عبارة It does not follow that تعترض على الرابط المنطقي بين الفكرتين. == Use Granted or Admittedly to accept the point you can defend. Then name the conclusion that needs more evidence. The phrase It does not follow that questions the logical link between the two ideas.
+صحيح أن عدد المسجّلين زاد هذا الشهر. الإقرار محصور في العدد. == You accept only the number.
+لا يلزم من ذلك أنهم احتفظوا بمفردات أكثر في ذاكرتهم. == -
+اختم بعبارة عملية مثل A delayed recall test would be more informative. اختبار الاسترجاع بعد أسبوع يقيس بقاء الكلمات في الذاكرة بصورة أقرب من عدد المسجّلين. جرّب الأسلوب نفسه مع الفرق بين طول الدراسة وجودتها. == End with a practical sentence such as A delayed recall test would be more informative. A recall test after a week measures how well words stay in memory better than the number of registered users does. Try the same method with the difference between how long people study and how well.
+الجملة الأولى تقرّ بانخفاض الكلفة وتضيف معياراً آخر للحكم. == The first sentence accepts the lower cost and adds another way to judge.
+السؤال عن بقاء المعرفة بمرور الزمن، لذلك نحتاج قياساً مؤجّلاً. == The question is about how knowledge lasts over time, so we need a later measurement.
+
+// lessons/conditionals/index.html
+أنت وأصدقاؤك تخططون لنزهة، لكن احتمال المطر موجود. تحتاج جملة توضّح الشرط والخطة التي ستنفّذها إذا حصل. هذا من أكثر استخدامات الشرط الأول في المحادثة. == You and your friends are planning a picnic, but it might rain. You need a sentence that gives the condition and the plan you will follow if it happens. This is one of the most common uses of the first conditional in conversation.
+بعد if نستخدم المضارع البسيط للشرط المستقبلي المحتمل. في النتيجة نستعمل غالباً will ثم الفعل الأساسي. إذا بدأت بالشرط فاكتب فاصلة قبل النتيجة، وإذا بدأت بالنتيجة فعادةً لا تحتاجها. == After if, use the present simple for a possible future condition. In the result we usually use will and the base form of the verb. If you start with the condition, put a comma before the result. If you start with the result, you usually do not need one.
+إذا أمطرت، سنلتقي في المقهى. == -
+سنأخذ الحافلة إذا تعطّلت السيارة. == -
+يمكن أن تتبع الشرط بأمر مثل If you get lost, call me. قارنها بعبارة If you get lost, I will call you. انتبه لمن سيجري الاتصال في كل حالة، ثم اكتب خطة بديلة لو انقطع الإنترنت أثناء درس. == A command can follow the condition, as in If you get lost, call me. Compare it with If you get lost, I will call you. Notice who makes the call each time, then write a backup plan in case the internet stops during a lesson.
+الشرط يأخذ المضارع البسيط وshop مفرد. == The condition takes the present simple, and shop is singular.
+تبديل ترتيب الجزأين لا يغيّر زمن فعل الشرط. == Changing the order of the two parts does not change the tense in the condition.
+
+// lessons/contrast/index.html
+تريد توضح أن الفريق أكمل مشروعه رغم ضيق الوقت. الفرق بين although وdespite يظهر في شكل العبارة التي تأتي بعد كل واحدة منهما. == You want to show that the team finished its project although time was short. The difference between although and despite is in the shape of the phrase that follows each one.
+بعد although اكتب جملة فيها فاعل وفعل. بعد despite استعمل اسماً أو عبارة اسمية أو فعلاً ينتهي بـ ing. يمكن أيضاً استعمال despite the fact that إذا أردت أن تتبعها بجملة كاملة. == After although, write a clause with a subject and a verb. After despite, use a noun, a noun phrase or an ing form. You can also use despite the fact that when you want a full clause to follow.
+رغم أن وقتنا كان قصيراً، اختبرنا كل ميزة. == -
+رغم ضيق الوقت، اختبرنا كل ميزة. بقي الفاعل المفهوم نفسه. == The meaning is the same, but a noun phrase follows despite.
+لا تضف of مباشرة بعد despite. إذا تريد استخدام of فالتعبير الكامل هو in spite of. جرّب تحويل although the road was crowded إلى عبارة اسمية مثل despite the heavy traffic ثم أكمل النتيجة. == Do not put of right after despite. If you want of, the full expression is in spite of. Try changing although the road was crowded into a noun phrase such as despite the heavy traffic, then finish the result.
+بعد الفراغ عبارة اسمية فقط، لذلك نختار Despite. == Only a noun phrase follows the gap, so choose Despite.
+بعد الفراغ فاعل وفعل، فنحتاج رابطاً يقبل جملة كاملة. == A subject and a verb follow the gap, so we need a linking word that takes a full clause.
+
+// lessons/deduction/index.html
+وصلت للمكتب ولقيت ضوء غرفة الاجتماع مطفأ، لكن أكواب القهوة ما زالت دافئة. عندك دليل جزئي. اختيار الفعل المساعد يبيّن للمستمع مدى ثقتك بالتفسير. == You arrive at the office and the meeting room light is off, but the coffee cups are still warm. You have part of the evidence. The helping verb you choose tells the listener how sure you are of your explanation.
+استعمل must have مع التصريف الثالث لاستنتاج قوي عن الماضي. إذا توجد تفسيرات متعددة فاستخدم might have. أما عندما يتعارض الاحتمال مع دليل واضح فاستخدم cannot have أو الصيغة المختصرة can’t have. == Use must have with the past participle for a strong conclusion about the past. If there are several explanations, use might have. When a possibility goes against clear evidence, use cannot have or its short form can’t have.
+لا بدّ أنهم غادروا قبل دقائق. دفء الأكواب يدعم الاستنتاج. == The warm cups support this conclusion.
+ربّما انتقلوا لغرفة أخرى. هذا تفسير محتمل. == This is only one possible explanation.
+لو كانت الغرفة مقفلة من الخارج وحدها، فهل تعرف وقت المغادرة؟ خفّف الثقة عندما لا يكفي الدليل. لاحظ أن must have left تعبّر عن استنتاج، بينما had to leave تعني أن ظرفاً أجبرهم على المغادرة. == If all you know is that the room was locked from outside, do you know when they left? Lower your certainty when the evidence is not enough. Notice that must have left expresses a conclusion, while had to leave means that something forced them to go.
+صحة التاريخ تستبعد إنشاء الملف في اليوم التالي. == If the date is right, the file cannot have been created the next day.
+أحد التفسيرات المحتملة يأخذ might have مع التصريف الثالث. == One of the possible explanations takes might have with the past participle.
+
+// lessons/directions/index.html
+إذا سألك زائر عن المكتبة، تخيّل الطريق من موقعه هو. ابدأ بمعلم واضح ثم اذكر حركة واحدة في كل خطوة. هذا يقلّل احتمال أن يخلط بين يمينك ويمينه. == If a visitor asks you for the library, imagine the way from where they are standing. Start with a clear landmark, then give one movement in each step. This makes them less likely to mix up your right and theirs.
+استخدم turn مع اتجاه الانعطاف وgo straight مع الاستمرار للأمام. بعدها صف موقع المبنى باستعمال next to للمجاورة أو opposite للجهة المقابلة. كلمة past تعني تجاوز معلم والاستمرار بعده. == Use turn with the direction of a turn and go straight for continuing ahead. Then describe where the building is with next to or opposite. The word past means going beyond a landmark and continuing.
+تجاوز المصرف وانعطف يساراً عند الجسر. == -
+المكتبة بين المخبز والصيدلية. == -
+إذا كنت أنت الزائر ونسيت جزءاً من الطريق، كرّر آخر خطوة كسؤال مثل Do I turn left at the bridge? تدرّب بوصف طريق من بيتك إلى أقرب متجر من دون ذكر عنوانك أو معلومات شخصية. == If you are the visitor and you forgot part of the way, repeat the last step as a question, such as Do I turn left at the bridge? Practise by describing the way from your home to the nearest shop, without giving your address or personal information.
+نقول next to. أمّا opposite فتأتي مباشرة قبل الاسم هنا. == We say next to, but opposite comes right before the noun here.
+لإعطاء تعليمات مباشرة ابدأ بالفعل الأساسي Turn. == To give direct instructions, start with the base form Turn.
+
+// lessons/implication/index.html
+طلبت من زميل تقييم مقترح مفصّل، فأجاب بأن الخط واضح. الجملة تمدح الخط فعلاً، لكن اختيار هذه النقطة وحدها قد يوحي بتحفّظ على مضمون المقترح. يتغيّر هذا المعنى إذا كان السؤال الأصلي عن سهولة القراءة. == You asked a colleague to review a detailed proposal, and the answer was that the font is clear. The sentence does praise the font, but choosing only this point may hint at doubts about the content. The meaning changes if the original question was about how easy it is to read.
+اكتب أولاً ما قيل حرفياً. بعدها اسأل ما الذي كان متوقعاً ولم يُذكر؟ وأخيراً جرّب سياقاً بديلاً يجعل الردّ مباشراً. المعنى الضمني قد يختفي بتغيّر السؤال من دون أن تتغير كلمات الجواب. == First write down what was literally said. Then ask: what was expected but not mentioned? Finally, try another context that makes the reply direct. An implied meaning can disappear when the question changes, even though the words of the answer stay the same.
+الشرائح مصمّمة بإتقان. جواب مناسب إذا كان السؤال عن التصميم. == This is a suitable answer if the question was about the design.
+عندما يكون السؤال عن الإقناع، قد يفهم المستمع أن المتكلم يتجنّب تقييم الحجّة. == When the question is about how convincing it was, the listener may feel that the speaker is avoiding a judgement of the argument.
+بدلاً من افتراض الرفض، جرّب What did you make of the evidence itself? السؤال يعيد الحديث إلى الدليل ويترك مساحة لتصحيح فهمك. تذكّر أن التردّد أو نبرة الصوت أو العلاقة بين الطرفين قد تغيّر القراءة. == Instead of assuming a rejection, try What did you make of the evidence itself? The question brings the talk back to the evidence and leaves room to correct your understanding. Remember that hesitation, tone of voice or the relationship between the two people can change the reading.
+المتاح استنتاج محتمل عن التحفّظ، ولا دليل على كراهية كل صفحة. == What we have is a possible conclusion about doubts, not evidence of disliking every page.
+السؤال المفتوح يتيح رأياً إيجابياً أو سلبياً من دون فرض إجابة. == An open question allows a positive or a negative opinion without forcing an answer.
+
+// lessons/index.html
+اختَر موقفاً تحتاجه، واسمع المثال، ثم جرّب التمرين قبل فتح الحل. إذا محتار من وين تبدأ، افتح اللعبة واختَر «تحديد المستوى». == Choose a situation you need, listen to the example, then try the exercise before opening the answer. If you are not sure where to start, open the game and choose "Placement test".
+تخيّل أول يوم إلك بمعهد لغة. == Imagine your first day at a language school.
+دخلت مقهى وطلبت شطيرة. == You walked into a café and ordered a sandwich.
+فاتتك الحافلة الصبح ووصلت متأخراً. == You missed the bus this morning and arrived late.
+إذا سألك زائر عن المكتبة، تخيّل الطريق من موقعه هو. == If a visitor asks you for the library, imagine the way from where they are standing.
+طالب بدأ يتعلم في آذار وما زال يدرس. == A student started learning in March and is still studying.
+أنت وأصدقاؤك تخططون لنزهة، لكن احتمال المطر موجود. == You and your friends are planning a picnic, but it might rain.
+وصلت للمكتب ولقيت ضوء غرفة الاجتماع مطفأ، لكن أكواب القهوة ما زالت دافئة. == You arrive at the office and the meeting room light is off, but the coffee cups are still warm.
+تريد توضح أن الفريق أكمل مشروعه رغم ضيق الوقت. == You want to show that the team finished its project although time was short.
+في تجربة محاكاة لمدينة رقمية، رفعت سعر النقل فلاحظت انخفاض عدد الرحلات. == In a simulation of a digital city, you raised the price of transport and noticed fewer trips.
+في عرض شفهي تريد أن تعبّر عن ندرة نتيجة غير متوقعة. == In a talk, you want to express how rare an unexpected result is.
+طلبت من زميل تقييم مقترح مفصّل، فأجاب بأن الخط واضح. == You asked a colleague to review a detailed proposal, and the answer was that the font is clear.
+أثناء مناظرة عن تطبيق تعليمي، يعرض الطرف الآخر دليلاً على ارتفاع عدد المستخدمين. == In a debate about a learning app, the other side shows evidence that the number of users has grown.
+
+// lessons/introductions/index.html
+تخيّل أول يوم إلك بمعهد لغة. تريد تقول اسمك، وتعرّف بصديقك، وتخبر المدرّس أنكما من البصرة. بالعربي نقول «أنا طالب» من دون فعل ظاهر. بالإنكليزي تحتاج فعلاً يربط الشخص بالوصف. == Imagine your first day at a language school. You want to say your name, introduce your friend and tell the teacher that you are both from Basra. Arabic can say this without a visible verb, but English needs a verb that joins the person to the description.
+مع I استعمل am، ومع he أو she أو it استعمل is. مع we وyou وthey استعمل are حتى لو كنت تخاطب شخصاً واحداً. الاسم المفرد مثل Noor يعامل معاملة المفرد، واسمان يربطهما and يصبحان جمعاً. == Use am with I, and is with he, she or it. Use are with we, you and they, even when you speak to one person. A singular name such as Noor is treated as singular, and two names joined by and become plural.
+أنا طالب. صديقي مدرّس. == -
+أنا ونور من البصرة. == -
+قدّم الفعل على الشخص. الجملة You are ready تصبح Are you ready? وللنفي ضع not بعد الفعل. جرّب تسجّل ثلاث جمل عن نفسك، ثم حوّل الجملة الثالثة إلى سؤال توجّهه لزميلك. == Put the verb before the person. You are ready becomes Are you ready? For the negative, put not after the verb. Try recording three sentences about yourself, then turn the third one into a question for your classmate.
+كلمة parents تعني الوالدين، لذلك نختار صيغة الجمع. == Parents means your mother and father, so choose the plural form.
+المقصود أخت واحدة. الفعل يأتي أولاً لأنّها صيغة سؤال. == It means one sister. The verb comes first because this is a question.
+
+// lessons/inversion/index.html
+في عرض شفهي تريد أن تعبّر عن ندرة نتيجة غير متوقعة. وضع Rarely في بداية الجملة يبرز الندرة ويغيّر ترتيب الفاعل والفعل المساعد. هذه صيغة شائعة في الأسلوب الرسمي. == In a talk, you want to express how rare an unexpected result is. Putting Rarely at the start of the sentence stresses this and changes the order of the subject and the helping verb. This form is common in formal style.
+في We have rarely seen this، انقل rarely إلى البداية وقدّم have على we. إذا لم تجد فعلاً مساعداً، استعمل do أو does أو did بحسب الزمن، وأعد الفعل الرئيسي إلى صيغته الأساسية. == In We have rarely seen this, move rarely to the start and put have before we. If there is no helping verb, use do, does or did for the right tense, and return the main verb to its base form.
+نادراً ما شهدنا تعافياً بهذه السرعة. == -
+لم نلاحظ الخطأ إلا بعد الاختبار الثاني. did هي التي تحمل الماضي. == Did is the word that carries the past.
+في Only when the lights went out did we stop، يبقى ترتيب جملة when طبيعياً. القلب يخص الجملة الرئيسية. أمّا Only Sara noticed the error فعبارة Only Sara هي الفاعل نفسه، فلا نضيف did لهذا السبب. == In Only when the lights went out did we stop, the when clause keeps its normal order. The change belongs to the main clause. In Only Sara noticed the error, the phrase Only Sara is itself the subject, so we do not add did.
+بعد Never before نقدّم المساعد had على الفاعل. == After Never before, put the helping verb had before the subject.
+القلب في الجملة الرئيسية، وبعد did نستخدم explain. == The change is in the main clause, and after did we use explain.
+
+// lessons/past/index.html
+فاتتك الحافلة الصبح ووصلت متأخراً. حتى تحچي القصة بوضوح، حدّد وقتاً انتهى مثل yesterday ثم رتّب الأحداث بكلمات مثل first وthen وfinally. == You missed the bus this morning and arrived late. To tell the story clearly, give a finished time such as yesterday, then order the events with words such as first, then and finally.
+بالجملة المثبتة يتغيّر الفعل نفسه. نضيف ed لأفعال منتظمة مثل walk، بينما go تصبح went وtake تصبح took. بالنفي والسؤال يحمل did معنى الماضي ويرجع الفعل الرئيسي إلى أصله. == In a positive sentence, the verb itself changes. We add ed to regular verbs such as walk, while go becomes went and take becomes took. In negatives and questions, did carries the past and the main verb goes back to its base form.
+فاتتني الحافلة، لذلك أخذت سيارة أجرة. == -
+هل وصلت بالوقت؟ لا، ما وصلت بالوقت. == -
+إذا كتبت Did you went، ارجع إلى go بعد did. أمّا مع was وwere فنقدّم الفعل نفسه، مثل Were you late? للتدريب اختر حدثين من يوم أمس واكتب سؤالاً عن كل حدث، ثم جاوب بالنفي. == If you wrote Did you went, go back to go after did. With was and were, we move the verb itself, as in Were you late? To practise, choose two events from yesterday, write a question about each one, then answer in the negative.
+did تحمل زمن الماضي، فيبقى الفعل بصيغته الأساسية. == Did carries the past, so the verb stays in its base form.
+الجمعة الماضية وقت منتهٍ، والجملة مثبتة بلا فعل مساعد. == Last Friday is a finished time, and the sentence is positive with no helping verb.
+
+// lessons/since-for/index.html
+طالب بدأ يتعلم في آذار وما زال يدرس. يگدر يصف تجربته بطريقتين، إمّا يذكر متى بدأ، أو يحسب طول الفترة. اختيار الكلمة يعتمد على المعلومة التي يريد نقلها. == A student started learning in March and is still studying. They can describe this in two ways: say when they started, or count how long it has been. The word you choose depends on the information you want to give.
+استعمل since مع لحظة بداية مثل Monday أو 2024 أو جملة تصف حدثاً. استعمل for مع مدة مثل three months. عندما يستمر الوضع إلى الآن نستعمل غالباً have أو has مع التصريف الثالث. == Use since with a starting moment, such as Monday, 2024 or a clause that describes an event. Use for with a length of time, such as three months. When the situation continues until now, we usually use have or has with the past participle.
+أسكن هنا منذ أن بدأت الجامعة. الحدث يحدّد البداية. == The event marks the starting point.
+تعمل هنا منذ ستة أشهر. الرقم يقيس المدة. == The number measures the length of time.
+يمكن استعمال for مع الماضي البسيط عند وصف مدة انتهت. في I lived there for two years ثمّة إشارة إلى فترة سابقة. اسأل نفسك هل ما زلت هناك؟ بعدها اختَر الزمن وقرّر إذا تريد ذكر البداية أو المدة. == You can use for with the past simple to describe a period that ended. I lived there for two years points to an earlier time. Ask yourself: are you still there? Then choose the tense, and decide whether to mention the start or the length.
+الظهر نقطة زمنية محددة. == Noon is an exact point in time.
+عشر سنوات مدة كاملة، لذلك نستخدم for. == Ten years is a full length of time, so we use for.
+
+// privacy/index.html
+لا نطلب اسماً أو بريداً لبدء اللعبة. يخزّن المتصفح على جهازك النقاط والجولات والأخطاء ونتائج اختبار المستوى وأيام التدريب والقصص التي تعلّمها كمكتملة وتفضيلات العرض ومعرّفاً عشوائياً للترتيب، ونتائج القواعد والألعاب والتدريب على الاختبار والمهمّات وقائمة أخطائك مع ما كتبته فيها. ولحماية تقدّمك من الضياع نحتفظ بنسخة ثانية ونسخ يومية لآخر سبعة أيام في قاعدة بيانات المتصفح (IndexedDB) على الجهاز نفسه، وقد نطلب من المتصفح عدم حذفها تلقائياً. نخزّن نسخاً من بعض صفحات الموقع وملفاته لتسريع التحميل والعمل دون اتصال. قد يرى شخص يستخدم ملف المتصفح نفسه تقدّمك. == We do not ask for a name or an email to start the game. The browser keeps these on your device: points, rounds, mistakes, placement results, practice days, stories you marked as finished, display settings and a random ID for the ranking, together with your results in grammar, games and test practice, your missions, and your list of mistakes with what you typed in them. To protect your progress from being lost, we keep a second copy and daily copies of the last seven days in the browser's database (IndexedDB) on the same device, and we may ask the browser not to delete them automatically. We store copies of some pages and files so that the site loads faster and works offline. Anyone who uses the same browser profile may see your progress.
+تبقى هذه البيانات حتى تمسحها أنت أو المتصفح. يمكنك حذفها من إعدادات بيانات المواقع في المتصفح باختيار نطاق WordHop. هذا يمسح تقدّمك المحلّي ولا يحذف رسائل أرسلتها أو نتائج سبق نشرها. اسم الشهادة يُرسم في جهازك ويُحفظ مع تقدّمك لاستخدامه مرة ثانية، ولا يظهر في ملفك العام. أنت تختار مكان حفظ الصورة أو مشاركتها. == This data stays until you or the browser delete it. You can delete it from the site data settings of your browser by choosing the WordHop domain. This erases your local progress but does not delete messages you sent or results you already posted. The name on the certificate is drawn on your device and saved with your progress so that you can use it again, and it does not appear on your public profile. You choose where to save or share the image.
+يمكنك تنزيل ملف نسخة احتياطية من «حفظ البيانات». يحتوي الملف على تقدّمك ومفتاح لاعبك من دون رمز الربط السحابي، وهو غير مشفّر، فاحفظه في مكان خاص. == You can download a backup file from "Saving your data". The file contains your progress and your player key, but not the cloud connection code. It is not encrypted, so keep it somewhere private.
+الحفظ السحابي اختياري. عند تفعيله يشفر المتصفح نسخة من بيانات اللعبة تشمل معرّف اللاعب ومفتاحه واسمه ونجومه وجولاته ومسودّات الكتابة والإحصائيات والشهادات واسم الشهادة ونتائج الاختبارات والقواعد والألعاب وقائمة الأخطاء وعلامات قراءة القصص، ويحفظها على Netlify ويحدّثها عند الاتصال. لا تشمل النسخة صوت المايك. يبقى رمز الربط على الأجهزة المرتبطة، وأي شخص يملكه يقدر يفتح الملف ويغيّره. لا ترسله لأحد. تبقى النسخة حتى تحذفها من «ملفي» ثم «ربط الأجهزة». حذف النسخة لا يحذف التقدّم المحلي أو النتائج المنشورة. مسح بيانات الجهاز لا يحذف النسخة السحابية. == Cloud saving is optional. When you turn it on, the browser encrypts a copy of your game data: your player ID and key, name, stars, rounds, writing drafts, statistics, certificates, certificate name, results in tests, grammar and games, list of mistakes and stories you marked as read. It stores this copy on Netlify and updates it when you are online. The copy does not include microphone audio. The connection code stays on the connected devices, and anyone who has it can open and change the profile. Do not send it to anyone. The copy stays until you delete it from "My profile" and then "Connect devices". Deleting the copy does not delete local progress or posted results. Clearing the data on a device does not delete the cloud copy.
+تستخدم اللعبة خدمة نطق النص المتاحة على جهازك. قد ترسل بعض الأصوات النص إلى مزوّد الصوت عبر الإنترنت. يحفظ المتصفح اختيار الصوت واللهجة والسرعة، وتتزامن الإعدادات مع أجهزتك عند تفعيل الحفظ السحابي. عند اختيار اختبار المايك، قد يرسل المتصفح الصوت إلى مزوّد التعرّف على الكلام لمعالجته وفق سياسته. تظهر الكلمات والنتيجة في الصفحة. لا يرسل WordHop تسجيلك أو النص الناتج إلى خادم الترتيب. التسجيل الذاتي للاستماع يبقى مؤقتاً في الصفحة ويُزال عند مغادرة التمرين. تقدر ترفض الإذن أو تلغيه من إعدادات الموقع وتستمر بباقي الأنشطة. == The game uses the text-to-speech service on your device. Some voices may send the text to the voice provider over the internet. The browser saves your choice of voice, accent and speed, and these settings are synced with your devices when cloud saving is on. When you choose the microphone test, the browser may send the audio to a speech recognition provider, which processes it under its own policy. The words and the result appear on the page. WordHop does not send your recording or the resulting text to the ranking server. A self recording stays on the page for a short time and is removed when you leave the exercise. You can refuse or withdraw the permission in the site settings and continue with the other activities.
+تقدر تختار لقباً وتعدّله من «تغيير الاسم». لحجز لقب فريد يُرسل اللقب ومعرّف عشوائي إلى خادم Netlify حتى لو لم تنشر نتيجتك. يخزّن سجلّ الأسماء اللقب مع معرّف مشتق لمنع التكرار، ويظهر اللقب للآخرين عند المشاركة في الترتيب. يمكنك تحرير اللقب بتغييره أو الرجوع للاسم التلقائي. مسح بيانات المتصفح لا يحرّر اللقب وقد يفقدك إمكانية تغييره. تعديل اللقب يحدّث النتائج المشاركة في الترتيب العام وتحدّيات اليوم الحالي عند الاتصال. قد تبقى الألقاب السابقة في نتائج الأيام الماضية. لا تستخدم معلومات شخصية في اللقب. الاسم وحده لا يعرّف الحساب ولا ينقل تقدّمك إلى جهاز آخر. == You can choose a nickname and change it from "Change name". To reserve a unique nickname, it is sent with a random ID to the Netlify server even if you do not post your result. The name register stores the nickname with a derived ID to prevent duplicates, and others can see the nickname when you join the ranking. You can free the nickname by changing it or by going back to the automatic name. Clearing the browser data does not free the nickname, and you may lose the ability to change it. Changing the nickname updates your shared results in the public ranking and in today's challenges when you are online. Earlier nicknames may stay in the results of past days. Do not use personal information in the nickname. The name alone does not identify an account and does not move your progress to another device.
+مسودات الكتابة والجولات والنجوم تُحفظ محلياً في هذا المتصفح. إذا اخترت الانضمام إلى الترتيب العام يرسل الموقع مجموع النجوم وعدد المحاولات ومعرّفاً عشوائياً لتحديث نتيجتك. يخزّن Netlify معرّفاً مشتقاً ودرجة لأعلى ٥٠ نتيجة، ويظهر اسم مستعار ودرجة للجميع حتى خروج النتيجة من القائمة أو إزالتها. يمكنك إزالتها وإيقاف التحديث من لوحة النجوم في المتصفح نفسه قبل مسح بياناته. مسح بيانات المتصفح وحده لا يحذف النتيجة المنشورة. == Writing drafts, rounds and stars are saved locally in this browser. If you choose to join the public ranking, the site sends your total stars, number of tries and a random ID to update your result. Netlify stores a derived ID and a score for the top 50 results, and everyone can see a nickname and a score until the result leaves the list or is removed. You can remove it and stop updates from the star ranking in the same browser before you clear its data. Clearing the browser data alone does not delete a posted result.
+من يفتح لاعباً في الترتيب العام يرى لقبه ونجومه ومركزه فقط. إذا ضغطت «إظهار ملفي للاعبين» يُرسل الموقع إلى Netlify نجومك وسلسلة أيامك وعدد أيام التدريب ودقّة إجاباتك وجولات كل مستوى والقواعد المتقنة والميداليات وعدد الأخطاء التي تجاوزتها وأعلى تقدير تجريبي وأنواع شهاداتك، وتظهر للجميع مع لقبك وتتحدّث مع لعبك. لا يُنشر نص أخطائك ولا كتاباتك ولا اسم الشهادة. الميزة مغلقة حتى تفعّلها، وزر «إخفاء ملفي» يحذف هذه التفاصيل من الخادم. == Anyone who opens a player in the public ranking sees only the nickname, stars and place. If you press "Show my profile to players", the site sends the following to Netlify: your stars, day streak, number of practice days, accuracy, rounds at each level, topics mastered, medals, number of mistakes mastered, best test estimate and types of certificates. Everyone can see these with your nickname, and they update as you play. The text of your mistakes, your writing and the name on your certificate are never published. This feature is off until you turn it on, and the "Hide my profile" button deletes these details from the server.
+عندما تضغط «انشر نتيجتي» تُرسل اختيارات الجولة والتاريخ والمستوى والمعرّف العشوائي لحساب النتيجة. يحتفظ خادم Netlify بأسماء مستعارة ودرجات لأفضل ٣٠ نتيجة لكل مستوى ويوم. القائمة عامة وتتبدل بتوقيت بغداد، وقد تظل السجلات السابقة مخزّنة بعد تبدّل اليوم. لطلب الإزالة اذكر الاسم المستعار والمستوى وتاريخ التحدّي. == When you press "Post my result", your answers in the round, the date, the level and the random ID are sent to work out the result. The Netlify server keeps nicknames and scores for the top 30 results for each level and day. The list is public and changes at midnight Baghdad time, and earlier records may stay stored after the day changes. To ask for removal, give the nickname, the level and the date of the challenge.
+يستضيف Netlify الموقع وقد يعالج بيانات تقنية مثل عنوان الشبكة ووقت الطلب ونوع المتصفح لتشغيل الخدمة وحمايتها. عند إرسال النموذج تُحفظ الرسالة والموضوع والبريد إن كتبته في Netlify Forms ويطّلع عليها مسؤول الموقع لمتابعة الطلب. قد تُفحص الرسالة لمنع الرسائل المزعجة. لا يوجد موعد حذف تلقائي محدّد للرسائل. لا ترسل معلومات خاصة لا نحتاجها. راجع == Netlify hosts the site and may process technical data such as your network address, the time of the request and the browser type to run and protect the service. When you send the form, your message, the subject and your email, if you wrote it, are stored in Netlify Forms, and the site owner reads them to follow up. Messages may be checked for spam. There is no fixed date for deleting messages automatically. Do not send private information that we do not need. See the
+يحمّل الموقع شفرة Google AdSense للربط والتحقق في صفحات القصص المنفردة فقط. تحتوي الصفحة الرئيسية على معرّف ناشر للتحقق فقط. لا يرسل زر المشاركة شيئاً تلقائياً، ويمكنك اختيار مشاركة رابط التحدّي ونتيجتك. عند تحميل الشفرة قد تتلقّى Google معلومات مثل عنوان IP ونوع المتصفّح وعنوان الصفحة. عند عرض إعلانات، قد تستخدم Google ومورّدو الإعلانات الآخرون ملفات تعريف الارتباط ومعرّفات الأجهزة لقياس الأداء وعرض إعلانات بناءً على زياراتك السابقة لهذا الموقع ومواقع أخرى، وفقاً لإعداداتك والموافقات المعمول بها. يمكنك إدارة تخصيص الإعلانات أو إيقافه في == The site loads Google AdSense code for connection and verification on the single story pages only. The home page contains a publisher ID for verification only. The share button sends nothing automatically, and you can choose to share the challenge link and your result. When the code loads, Google may receive information such as your IP address, browser type and page address. When ads are shown, Google and other ad providers may use cookies and device identifiers to measure performance and show ads based on your earlier visits to this and other sites, according to your settings and the consents that apply. You can manage or turn off personalised ads in
+عند فتح رابط خارجي مثل إنستغرام، تسري سياسة الجهة التي تزورها. لا نطلب من الأطفال إرسال بيانات شخصية. إذا كنت قاصراً، استعن بولي أمرك قبل إرسال معلومات تواصل. == When you open an external link such as Instagram, the policy of the site you visit applies. We do not ask children to send personal data. If you are under age, ask your guardian for help before you send contact information.
+للاستفسار أو طلب تعديل بيانات أو حذفها اختر «طلب خصوصية» عبر == To ask a question or request a change or deletion of data, choose "Privacy request" through
+. اذكر ما يكفي لتحديد السجل فقط. قد نحتاج للتحقّق من صلتك بالطلب قبل تنفيذ التغيير. == . Give only enough to identify the record. We may need to check that the request is yours before making the change.
+
+// reading/blue-bag/index.html
+في نهاية يوم دراسي تختلط حقيبتان. اقرأ القصة وحاول تعرف أي علامة تساعد نور على تمييز حقيبتها. == Two bags get mixed up at the end of a school day. Read the story and try to find the sign that helps Noor recognise her bag.
+dd حقيبة == something you carry things in
+dd نجمة == a shape like the ones that shine at night
+dd زهرة == a plant with colourful petals
+dd في الداخل == in something, not outside
+dd تفاحة == a round fruit that is red or green
+dd باب == you open it to enter a room
+dd كتاب == pages with writing that you read
+dd مدرسة == the place where children learn
+dd صديق == a person you like and know well
+أول مرة فتحت حقيبة من اثنتين بدون ما تعرف صاحبتها. بالمرّة الثانية وصفت النجمة الحمراء، فصار واضح للقارئ أي حقيبة تقصد. انتبه أيضاً إلى an apple لأن أول صوت في apple صوت علّة. == The first time, she opened one of two bags without knowing whose it was. The second time, she described the red star, so the reader knows which bag she means. Notice an apple too, because the first sound in apple is a vowel sound.
+هدى. لون الحقيبة وحده ما يكفي لأن الاثنتين زرقاوان. النجمة الحمراء هي العلامة الحاسمة، ومحتويات الحقيبة الثانية تؤكد الاستنتاج. == Huda. The colour alone is not enough, because both bags are blue. The red star is the sign that decides it, and what is inside the other bag supports the conclusion.
+اختَر غرضين من غرفتك ووصف كل واحد بجملتين. ابدأ بـ I have a ثم أضف اللون أو علامة تميّز الغرض باستعمال It has. خلّي صديقك يخمّن الغرض من الوصف. == Choose two things from your room and describe each in two sentences. Start with I have a, then add a colour or a sign that makes it special, using It has. Let a friend guess the thing from your description.
+
+// Story translations
+اسمي نور. أنا بالمدرسة مع صديقتي هدى. عدنا حقيبتان زرقاوان. حقيبتي صغيرة وعليها نجمة حمراء. حقيبة هدى زرقاء وعليها زهرة بيضاء. == -
+حان وقت الرجوع للبيت. أفتح حقيبة وأجد موزة وكتاباً أخضر. غدائي تفاحة وكتابي أحمر. هذه ليست حقيبتي! == -
+هدى عند الباب ومعها الحقيبة ذات النجمة الحمراء. نبتسم ونتبادل الحقيبتين. الآن عندي تفاحتي وعند هدى موزتها. == -
+عند إعادة افتتاح مسرح محلّي، استقطب العرض الأول جمهوراً كبيراً على نحو غير معتاد. في الصباح التالي وصلت المديرة رسالة من ناقد تقدّر رأيه. كتب «كل مقعد أتاح رؤية ممتازة، وحتى أخفت همسة وصلت إلى الصف الأخير». == -
+شعرت المديرة بالاستياء. طلبت تقييماً للنص، وبدا لها غياب أي إشارة للحوار وكأنه انتقاد مهذّب. لكن زميلها تذكّر أن الناقد دُعي أيضاً لتقديم المشورة للمعماريين بشأن الصوتيات. == -
+صحيح أن الرسالة لم تذكر الكتابة، لكن ذلك لا يستلزم أن الناقد كرهها. وصل ظرف ثانٍ بعد الظهر موجّه هذه المرة إلى الكاتب المسرحي. احتوى ست صفحات من التعليقات المفصّلة، بينها دفاع حماسي عن المشهد الأخير. == -
+رغم الصمت المفاجئ على الراديو، ظلّت أضواء الاستوديو مضاءة. راجع المنتج الساعة. كانت الثامنة وسبع عشرة دقيقة، بعد دقيقة من تقديم مقابلة مسجّلة. سأل مستمع إن كانت الكهرباء قد انقطعت عن المحطة. == -
+المنتجة كانت تسمع الضيف بوضوح عبر السماعات. مع أن الأجهزة بدت سليمة، كان البث عبر الإنترنت صامتاً أيضاً. يستحيل أن تكون المشكلة محصورة بجهاز ذلك المستمع. ربما حدثت بين لوحة المزج ونظام البث. == -
+لاحظ فنّي أن المقابلة تعمل عبر قناة خاصة بفحص التسجيلات. حوّلها إلى القناة العامة. شرحت المنتجة الانقطاع وأعادت تشغيل المقابلة من البداية حتى لا يفوت أحداً السؤال الأول. == -
+مجموعة القراءة تلتقي بالحديقة كل جمعة منذ تشرين الأول. خلال الأسبوعين الماضيين حضّرنا لقاءً خاصاً مع كاتب محلّي. ليلة الخميس حذّرتنا النشرة الجوية من عاصفة. == -
+قلت للمجموعة «إذا أمطرت، راح نستخدم الغرفة فوق محل الكتب». وافق صاحب المحل على إعارتنا اثني عشر كرسياً، لكن بحلول الغداء طلب ثمانية عشر شخصاً المشاركة. احتجنا إلى حلّ ثانٍ. == -
+عرض الكاتب البقاء ساعة إضافية. قسّمنا الحاضرين إلى جلستين من تسعة أشخاص ودعونا كل شخص لاختيار الوقت. أشرقت الشمس يوم الجمعة واحتفظنا بالخطة الجديدة. في المجموعة الأصغر أخذ الجميع فرصة للسؤال. == -
+اعتمدت المكتبة الجامعية نظام حجز إلكترونياً في آذار. خلال شهر انخفض متوسّط الوقت الذي يقضيه الطلاب عند مكتب الخدمة من اثنتي عشرة دقيقة إلى ست. وصف المدير التغيير بأنه تحسّن كبير في الوصول إلى غرف الدراسة. == -
+لم يفحص الفريق ما يحدث قبل وصول الطلاب للمكتب إلا بعدما طلب مجلس الطلبة الأرقام الأصلية. استبعد الحساب الأول وقت انتظار رسالة التأكيد. ذكر عدة طلاب أنهم تفقدوا هواتفهم مراراً وهم واقفون خارج المكتبة. == -
+الأرقام ما زالت تثبت سرعة أكبر في إنجاز المعاملة عند المكتب. أمّا تحسّن كفاءة العملية كاملة فبقي سؤالاً مفتوحاً. يخطط الفريق الآن لقياس الفترة بين محاولة الحجز الأولى ودخول الطالب للغرفة. == -
+السبت الماضي أخذ علي حافلة إلى درس رسم. أرسل له المدرّس خريطة ورسالة قصيرة. «تجاوز السوق، واعبر الجسر وانعطف يميناً. بنايتنا مقابل المكتبة». == -
+نزل علي من الحافلة بالساعة التاسعة. تجاوز السوق وانعطف يميناً قبل الجسر. شاف حديقة صغيرة على يساره وما شاف مكتبة. توقّف ليسأل امرأة ترتدي معطفاً أصفر. == -
+قالت له «ارجع للنهر، أنت تحتاج الضفة الثانية». عبر علي الجسر ووجد المكتبة. وصل قبل الموعد بخمس دقائق. أول رسمة رسمها كانت صورة للجسر. == -
+
+// reading/careful-praise/index.html
+كتب ناقد عن مسرحية جديدة أن توزيع المقاعد ممتاز. هل كان يمدح التجربة أم يتهرّب من تقييم النص؟ اقرأ التبادل قبل الحكم. == A critic wrote that a new play had excellent seating. Was the critic praising the experience or avoiding a judgement of the script? Read the exchange before you decide.
+dd لافت للنظر == so unusual that you notice it
+dd توبيخ == strong criticism for something wrong
+dd صحيح أنّ == used to admit that something is true
+dd تقدير == respect and admiration
+dd استدلال == a conclusion you reach from clues
+dd فرق دقيق == a very small difference in meaning
+dd دلالة إيحائية == an idea a word suggests beyond its main meaning
+dd صوتيات == the way sound behaves in a place
+حين تفترض المديرة أن الناقد يجيب عن سؤال واحد، يبدو التركيز على الرؤية والصوت تجنّباً متعمّداً للنص. المعلومة التي قدّمها الزميل تضيف جمهوراً آخر للرسالة وغاية مهنية مختلفة، فتضعف القراءة الأولى. == While the director assumes that the critic is answering one question, the focus on view and sound looks like a deliberate way to avoid the script. The information from the colleague adds another audience for the letter and a different professional purpose, so the first reading becomes weaker.
+الذي نعرفه أن الناقد دافع عن المشهد الأخير بالتحديد. تعميم هذا الدفاع على كل المشاهد يعيد إنتاج الخطأ الأول، وهو بناء موقف شامل من جزء صغير من الأدلة. == All we know is that the critic defended the last scene. Extending that defence to every scene repeats the first mistake: building a complete opinion from a small part of the evidence.
+اكتب ردّاً يطلب رأي الناقد من دون افتراض رضاه أو انزعاجه. جرّب جملة تبدأ بـ I was particularly interested in your thoughts on ثم حدّد مظهراً واحداً من النص. == Write a reply that asks for the critic's opinion without assuming that they were pleased or annoyed. Try a sentence that starts with I was particularly interested in your thoughts on, then name one feature of the script.
+
+// reading/empty-studio/index.html
+لماذا انقطع البث مع أن أجهزة الاستوديو تعمل؟ فرّق بين الدليل المباشر، وما يمكن أن يكون حدث، وما يستبعده الدليل. == Why did the broadcast stop while the studio equipment was working? Separate direct evidence, what might have happened, and what the evidence rules out.
+dd معدّات == the tools and machines you need for a job
+dd خلل == a problem that stops a machine from working
+dd خاص == for some people only, not for everyone
+dd عام == open to everyone
+dd قناة == a path that carries sound or video
+dd دليل == something that helps show what is true
+dd انقطاع == a stop in something that was continuing
+dd بث == a radio, TV or online programme sent out to people
+عندما انقطع الصوت من الراديو والبث الإلكتروني معاً، صار تفسير «جهاز مستمع واحد» غير كافٍ. استعمل الكاتب could not have لاستبعاده، ثم might have لتحديد مكان محتمل للعطل قبل أن يعرف السبب الفعلي. == When the sound stopped on both the radio and the online stream, the explanation of one listener's device was no longer enough. The writer used could not have to rule it out, then might have to suggest a possible place for the fault before knowing the real cause.
+لا. الإضاءة تشير إلى وجود كهرباء في جزء من الاستوديو. سماع المنتج للصوت داخل السماعة أثبت أن التسجيل يعمل، لكنه لم يثبت وصوله إلى الجمهور. == No. The lights show that part of the studio had power. Hearing the sound in the headphones proved that the recording was playing, but not that it was reaching the audience.
+اكتب تقريراً من سطرين عن المشكلة. ابدأ الأول بـ Despite the silence واستخدم في الثاني Although the recording was playing. انتبه إلى نوع العبارة التي تلي كل رابط. == Write a two-line report about the problem. Start the first line with Despite the silence, and use Although the recording was playing in the second. Pay attention to the kind of phrase that follows each linking word.
+
+// reading/index.html
+اقرأ كل فقرة بالإنكليزي قبل ترجمتها، ثم اختبر فهمك واكتب نهاية أو مثالاً من عندك. تقدر تحفظ القصص المكتملة على جهازك. == Read each paragraph in English first, then check your understanding and write an ending or an example of your own. You can save the stories you finish on your device.
+علي يريد يلحق ورشة رسم. راقب الفرق بين الانعطاف قبل الجسر وبعده، وحدّد متى اكتشف الخطأ. == Ali wants to get to a drawing class. Watch the difference between turning before the bridge and after it, and find when he notices the mistake.
+فريق طلابي يخطّط لجلسة قراءة. المشكلة مو بس بالطقس. ابحث عن الرقم اللي يغيّر الخطة حتى لو توقّف المطر. == A student team is planning a reading session. The weather is not the only problem. Look for the number that changes the plan even if the rain stops.
+أعلنت مكتبة جامعية أن نظام الحجز الجديد وفّر نصف وقت الانتظار. اقرأ كيف غيّر اختيار نقطة القياس معنى النتيجة. == A university library announced that its new booking system had cut waiting time in half. Read how the choice of where to measure changed the meaning of the result.
+
+// reading/rain-plan/index.html
+dd اجتماع == a time when people come together to talk
+dd حلّ == the answer to a problem
+dd محلّي == from the area near you
+dd مجموعة == some people or things together
+dd فرصة == a chance to do something
+dd يوافق == to say yes to a plan or an idea
+dd يستعدّ == to get ready
+dd يحذّر == to tell someone about a danger
+في If it rains نترك احتمال المطر مفتوحاً ونربط به نتيجة مستقبلية. أمّا By lunchtime فتحدّد اللحظة التي أصبح عندنا فيها عدد واضح من الطلبات. استخدم since لنقطة البداية وfor للمدة. == In If it rains, we leave the possibility of rain open and link a future result to it. By lunchtime marks the moment when we had a clear number of requests. Use since for a starting point and for for a length of time.
+ستة أشخاص، لأن ثمانية عشر شخصاً طلبوا المشاركة وعدد الكراسي اثنا عشر. تقسيم المجموعة إلى تسعة وتسعة ترك ثلاثة كراسٍ فارغة في كل جلسة. == Six, because eighteen people asked to join and there were twelve chairs. Splitting the group into nine and nine left three chairs empty in each session.
+اكتب خطتين تبدأ أولاهما بـ If the writer is late وتبدأ الثانية بـ If more people join. اختَر نتيجة مختلفة لكل ظرف وراجع الفعل بعد if. == Write two plans. Start the first with If the writer is late and the second with If more people join. Choose a different result for each case, and check the verb after if.
+
+// reading/shorter-queue/index.html
+dd كبير == large enough to matter
+dd حساب == the working out of a number
+dd فترة فاصلة == the time between two events
+dd يبيّن == to make something easy to see or understand
+dd يستبعد == to leave something out
+dd كفاءة == doing something well without wasting time
+dd افتراض == something you believe without proof
+dd يقيّم == to judge how good something is
+ابدأ بـ Only after ثم اذكر الحدث الذي سبق الاكتشاف. اترك الفاعل والفعل في جملة الزمن بترتيبهما المعتاد، وبعدها قدّم did على الفاعل في الجملة الأساسية. اختيار هذا الترتيب يسلّط الضوء على تأخّر الفحص. == Start with Only after, then name the event that came before the discovery. Keep the subject and verb of the time clause in their normal order, then put did before the subject in the main clause. This order draws attention to how late the check was.
+عنوان Desk service time halves يحدّد موضع القياس. عنوان Students get rooms twice as fast يوسّع الاستنتاج إلى مرحلة لم يقسها الفريق، حتى لو كانت نسبة النصف نفسها صحيحة عند المكتب. == The headline Desk service time halves says where the time was measured. The headline Students get rooms twice as fast extends the conclusion to a stage the team did not measure, even if the half itself is correct at the desk.
+اكتب جملة واحدة تبدأ بـ The figures suggest وأخرى تبدأ بـ We cannot yet conclude. حاول أن تتكلم عن سرعة الخدمة في الأولى وعن التجربة الكاملة في الثانية. == Write one sentence that starts with The figures suggest and another that starts with We cannot yet conclude. Try to talk about the speed of the service in the first and the whole experience in the second.
+
+// reading/wrong-turn/index.html
+dd جسر == something you use to cross a river
+dd حديقة == a place with grass, trees and flowers
+dd مكتبة == a place where you borrow books
+dd معطف == you wear it over your clothes when it is cold
+dd خريطة == a drawing that shows places and roads
+dd مبكراً == before the usual or right time
+dd بناية == a house, school or office, for example
+dd طريق == cars and buses travel on it
+الفعلان يصفان أحداثاً انتهت السبت الماضي. الفعل take له ماضٍ خاص هو took، بينما walk يضيف ed. لو تسأل عن الرحلة تقول Did Ali take a bus? لأن did تحمل زمن الماضي. == Both verbs describe events that ended last Saturday. Take has a special past form, took, while walk adds ed. To ask about the trip, say Did Ali take a bus? because did carries the past.
+نعرف أنه نزل الساعة التاسعة ووصل مبكراً بخمس دقائق، لكن ما نعرف كم استغرق المشي. لذلك ما نقدر نستنتج وقت بداية الدرس بدقّة. == We know that he got off at nine and arrived five minutes early, but we do not know how long the walk took. So we cannot work out the exact start time.
+ارسم نهراً وجسراً ومكتبة على ورقة. اكتب تعليمات من ثلاث خطوات لشخص نزل من الحافلة للتو. بدّل right إلى left وتخيّل أين سيصل. == Draw a river, a bridge and a library on paper. Write three steps for someone who has just got off the bus. Change right to left and imagine where they will end up.
+
+// Sources on the about page
+تضم الإضافة ٣٠٠٠ كلمة مع جمل تدريبية. بعض الجمل من == The update adds 3000 words with practice sentences. Some of the sentences come from
+بترخيص == under
+راجع == See
+أسماء المؤلفين وروابط الجمل == the authors and the links to their sentences
+بقية الأمثلة صيغت للعبة، وبعضها يتدرّب على نفس التركيب بكلمات مختلفة. == The other examples were written for the game, and some practise the same pattern with different words.
+استرشدنا بتصنيفات == We were guided by the word lists of
+CEFR-J وOctanove == CEFR-J and Octanove
+وعدّلنا توزيع الكلمات للتدريب. المستويات تقريبية. == and changed how the words are spread for practice. The levels are approximate.
+المراجع والتراخيص == References and licences

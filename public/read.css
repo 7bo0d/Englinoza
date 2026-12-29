@@ -21,4 +21,5 @@
 .library summary{cursor:pointer}.translation[open]{padding-bottom:14px}
 .library .bottom{margin-top:28px}.library .links{justify-content:flex-start}.small{font-size:15px}
 .library article a:not(.cta){text-decoration:underline;text-underline-offset:4px}
+.library .storycard{display:block;margin:12px 0}
 @media(max-width:700px){.catalog{grid-template-columns:1fr}.library .tile{padding:18px}}

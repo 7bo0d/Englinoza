@@ -1,0 +1,39 @@
+// Explanations. They stay Arabic when the visitor asked for Arabic explanations. A single - hides a translation in English mode.
+// hub.js
+جاوب على سؤال واحد من اللعبة كل يوم بتوقيت بغداد حتى تحافظ على السلسلة. تگدر تربط جهاز ثاني من ملفي ← ربط الأجهزة. == Answer at least one question a day, Baghdad time, to keep your streak. You can connect a second device from My profile → Connect devices.
+
+// lab.js
+١٨ سؤالاً في الكلمات والقواعد وفهم النص، من السهل إلى المتقدّم. إذا ما تعرف الإجابة، اختَر «ما أعرف». == 18 questions on words, grammar and reading, from easy to advanced. If you do not know an answer, choose "I don't know".
+النتيجة تقديرية للتدريب، ولا تقيس المحادثة والاستماع. ينحفظ تقدّمك على هذا المتصفح. == The result is an estimate for practice. It does not measure speaking or listening. Your progress is saved in this browser.
+نختار أعلى مستوى متتالٍ أجبت فيه عن سؤالين من ثلاثة على الأقل، ونبدأ من A1 إذا احتجت مراجعة الأساسيات. هذا تقدير تدريبي فقط. == We pick the highest level in a row where you got at least two of three questions right, and start from A1 if you need to review the basics. This is only a practice estimate.
+التقييم يعتمد على الكلمات التي التقطها المتصفح، وقد يتأثر بالضوضاء. لا يقيس اللهجة أو دقّة مخارج الحروف. == Marking depends on the words the browser picked up and noise can affect it. It does not measure your accent or how exactly you make each sound.
+اسمح بالمايك عند الطلب. قد يرسل المتصفح الصوت لخدمة التعرّف على الكلام. التسجيل الذاتي مؤقت داخل الصفحة وتفقده عند مغادرتها. == Allow the microphone when asked. The browser may send your voice to a speech recognition service. A self recording stays on this page and is lost when you leave it.
+
+// mistakes.js
+كل إجابة خاطئة في الموقع تُحفظ هنا. يخرج الخطأ من القائمة بعد ثلاث إجابات صحيحة في أيام متباعدة، لأن التباعد يثبّت المعلومة. == Every wrong answer on the site is saved here. A mistake leaves the list after three correct answers on separate days, because spacing makes you remember.
+
+// awards.js
+تصدر الشهادة بعد إكمال مستوى أو برنامج كامل واجتياز اختباره النهائي، وليس بعد جولة واحدة. هذه شهادات إتمام تدريب وليست مؤهّلاً لغوياً معتمداً. == You earn a certificate after finishing a whole level or programme and passing its final test, not after a single round. These certificates show that you completed the training. They are not an official language qualification.
+
+// writing.js
+أفضل ٥٠ مجموعاً من اللاعبين المشاركين. الترتيب ترفيهي يعتمد على نتائج المتصفح. المشاركة ترسل مجموعك وعدد المحاولات ومعرّفاً عشوائياً، بدون إرسال نصوص التدريب أو اسم الشهادة. اسم اللاعب المختار علني عند المشاركة. اضغط على أي لاعب لفتح ملفه. == Top 50 totals among the players who joined. The ranking is for fun and relies on results from the browser. Joining sends your total, your number of tries and a random ID, but never your practice texts or the name on your certificate. The nickname you choose is public once you join. Tap any player to open their profile.
+
+// Translations of the suggested replies in the conversations
+اسمي سام. == -
+أنا من العراق. == -
+أحب لعب كرة القدم. == -
+أريد كوباً من الشاي. == -
+القليل فقط، من فضلك. == -
+لا شكراً. كم السعر؟ == -
+طبعاً، تفضّل. == -
+جئت لزيارة عائلتي. == -
+سأبقى لأسبوعين. == -
+أدرس علوم الحاسوب وأستمتع بحلّ المشكلات. == -
+أستطيع تبسيط الأفكار المعقّدة. == -
+أقسّم كل مشروع إلى مهمّات أصغر. == -
+نحاكي استجابة الناس للتغيّرات الاقتصادية. == -
+سنقارن عدة سيناريوهات في ظروف متشابهة. == -
+قد يغفل النموذج فروقاً دقيقة في السلوك. == -
+المقدّمة معقولة لكن الأدلّة غير حاسمة. == -
+نتائج مستقلّة قد تدعم الادّعاء الأصلي. == -
+أنصح بالحذر حتى تُحلّ أوجه التباين. == -

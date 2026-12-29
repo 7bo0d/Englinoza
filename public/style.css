@@ -238,3 +238,23 @@ a.starRow,a.entry{color:var(--ink)}a.entry{display:block}a.starRow:hover,a.entry
 #contextExample [lang=en]{font:600 18px/1.5 Arial;margin-bottom:4px}
 #contextExample button{padding:6px 14px;background:var(--paper);color:var(--brand);margin:8px 0 0;font-size:15px}
 #contextExample mark{padding:1px 3px;border-radius:4px;background:#ffe68c;color:#332746}
+/* Language choice, and the left-to-right page used in English */
+#langOpen{padding:9px;border-radius:50%;background:var(--canvas);border:0}#langOpen:hover{color:var(--brand);background:var(--soft)}
+#langDialog{width:min(94%,430px);padding:22px 25px;text-align:start}#langDialog h2{font-size:23px}#langClose{border-radius:50%;padding:0;width:35px;height:35px;font:24px/1 Arial}
+#langList button{display:block;width:100%;text-align:start;margin:10px 0;padding:13px 17px}#langList b,#langList span{display:block}#langList b{font-size:18px;text-align:start}#langList span{font-size:15px;font-weight:500;color:var(--sub)}
+#langList [aria-pressed=true]{border-color:var(--brand);background:var(--soft)}#langNote{font-size:14px;margin-top:12px}
+#explainIn{margin-left:auto;flex:none;border:0;background:var(--soft);color:var(--brand);font-size:14px;padding:6px 14px;white-space:nowrap}.library>#explainIn{display:block;margin-bottom:12px}
+.noArabic{display:none!important}
+@media(max-width:680px){#langOpen{padding:7px}#langDialog{padding:16px}}
+html[dir=ltr] .lucide-chevron-left{transform:scaleX(-1)}
+html[dir=ltr] .cover img{left:auto;right:0;transform:scaleX(-1)}
+html[dir=ltr] #answers small{right:auto;left:10px}
+html[dir=ltr] .trail{direction:ltr}
+/* Room for the explanations button, so the page does not move when it appears. */
+html[dir=ltr] .crumb{min-height:34px}
+/* The official name of a question type repeats its English title. */
+html[dir=ltr] .official,html[dir=ltr] .official+br{display:none}
+html[dir=ltr] .taskCard .official+span{display:block;font-weight:700;color:var(--brand)}
+html[dir=ltr] .bubble small{text-align:start}
+html[dir=ltr] .choices.one button[dir=auto]{text-align:start}
+@media(max-width:680px){html[dir=ltr] .cover img{right:-5%;width:56%}html[dir=ltr] .modes .lucide-chevron-left{left:auto;right:12px}}

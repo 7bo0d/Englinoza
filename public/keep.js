@@ -2,7 +2,7 @@
 // one snapshot per day, so missing or damaged progress is rebuilt before the page starts.
 const keep=(()=>{
  const core=['wordhop','whLog','whPlus']
- const keys=[...core,'wordhopTest','whRead1','whVoice','whNight','whVault1']
+ const keys=[...core,'wordhopTest','whRead1','whVoice','whNight','whLang','whVault1']
  const table='copies',days=7
  let timer,db,last='',asked=false,at=0
  const parse=text=>{try{return JSON.parse(text)}catch{return undefined}}

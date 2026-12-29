@@ -510,7 +510,7 @@ const tasks=(()=>{
   ask()
  }
  const select=({mock,n=mock?18:15,at,exit,done})=>det.select({n,exit,adapt:true,quiet:mock,start:at,done:(r,of,missed,{p,trail})=>{
-  if(!mock){page(T.select[1],'<div id="missed"></div>');if(missed.length){const host=$('missed');host.className='penList';host.append(node('h3','','راجع هذه الكلمات'));for(const [w,m] of missed){const row=node('p');row.append(mark(node('bdi','',w),w),' — ',node('b','',m));host.append(row)}}}
+  if(!mock){page(T.select[1],'<div id="missed"></div>');if(missed.length){const host=$('missed');host.className='penList';host.append(node('h3','','راجع هذه الكلمات'));for(const [w,m] of missed){const row=node('p');row.append(mark(node('bdi','',w),w),' — ',drill.raw(node('b','',m),m));host.append(row)}}}
   done(p,{raw:r+' من '+of,trail})
  }})
  return {select,blanks,cloze,dictation,reading,listening,photo,writing,talkphoto,speak,talk,wsample,ssample,recorder,say,fresh,timer,frame,damage}

@@ -1,0 +1,411 @@
+// Explanations. They stay Arabic when the visitor asked for Arabic explanations. A single - hides a translation in English mode.
+// exam.js
+تظهر كلمة واحدة كل مرة. قرّر هل هي كلمة إنجليزية حقيقية. == One word appears at a time. Decide whether it is a real English word.
+جملة فيها كلمة حُذف نصفها الثاني. أكملها حرفاً حرفاً. == A sentence has one word with its second half missing. Complete it letter by letter.
+نص حُذف النصف الثاني من بعض كلماته. أكملها كلها. == Some words in a text have lost their second half. Complete them all.
+اسمع الجملة حتى ٣ مرات، واكتبها كما هي مع علامات الترقيم. == Listen to the sentence up to 3 times and type it exactly, with punctuation.
+نص واحد وستّ مهمّات: فراغات، وجملة ناقصة، وتحديد جوابين، وفكرة، وعنوان. == One text and six tasks: gaps, a missing sentence, two answers to highlight, the main idea and a title.
+اسمع موقفاً وأكمل معلوماته، ثم شارك في المحادثة، ثم لخّصها خلال ٧٥ ثانية. == Listen to a situation and complete its details, take part in the conversation, then summarise it in 75 seconds.
+صِف الصورة كتابةً بأدق ما يمكن. == Describe the photo in writing as exactly as you can.
+اكتب رأيك، ثم أجب عن سؤال متابعة عن جانب لم تذكره. == Write your opinion, then answer a follow-up question about a side you did not mention.
+صِف الصورة بصوتك لشخص لا يراها. == Describe the photo out loud to someone who cannot see it.
+اقرأ البطاقة ونقاطها، ثم تكلّم عنها. == Read the card and its points, then talk about it.
+شخصية تسألك عن موضوعين، والسؤال التالي يعتمد على جوابك. == A character asks you about two topics, and each new question depends on your answer.
+اكتب نصاً أطول يُرسل إلى الجامعات مع نتيجتك. == Write a longer text that is sent to universities with your score.
+تكلّم عن موضوع. يُرسل التسجيل إلى الجامعات مع نتيجتك. == Talk about a topic. The recording is sent to universities with your score.
+الدرجات هنا تقدير تدريبي ولا تضمن نتيجة رسمية. WordHop موقع مستقل غير تابع لـ Duolingo، والاسم علامة تجارية لصاحبها، وكل الأسئلة هنا من كتابتنا. == Scores here are practice estimates and do not promise an official result. WordHop is independent and is not connected to Duolingo, whose name is a trademark of its owner. We wrote every question here ourselves.
+واحد وعشرون جزءاً بترتيب الاختبار الحقيقي وأوقاته: لا تلميحات، ولا تصحيح أثناء الحل، والصوت بسرعته الطبيعية. يستغرق ساعة إلى ساعة وربع. == Twenty-one parts in the order and timing of the real test: no hints, no corrections while you work, and sound at normal speed. It takes 60 to 75 minutes.
+ستة أجزاء من المهارات الأربع خلال ١٢ دقيقة تقريباً، من غير تلميحات. مناسب لقياس سريع، لكنه أقل دقة من الاختبار الكامل ولا يُحتسب للشهادة. == Six parts from the four skills in about 12 minutes, without hints. It is good for a quick check, but it is less exact than the full test and does not count towards the certificate.
+يعتمد التقدير على أسئلة محدودة وتصحيح آلي للكتابة والكلام، وقد يختلف عن النتيجة الرسمية بفارق ملحوظ. جرّب أيضاً الاختبار التدريبي الرسمي المجاني. == The estimate uses a limited number of questions and automatic marking of writing and speaking, so it can differ noticeably from the official score. Try the free official practice test as well.
+مدة الاختبار نحو ساعة: ٥ دقائق للإعداد، ثم نحو ٤٥ دقيقة من الأسئلة المتكيّفة والكتابة والكلام، ثم عيّنتان للكتابة والكلام تُرسلان إلى الجامعات. == The test takes about an hour: 5 minutes to set up, then about 45 minutes of adaptive questions, writing and speaking, then a writing sample and a speaking sample that are sent to universities.
+كل جواب صحيح يجلب سؤالاً أصعب، وكل خطأ يجلب أسهل. لذلك لا تقلق إذا صعبت الأسئلة، فهذه علامة جيدة. وتدريباتنا هنا تعمل بالطريقة نفسها. == Every correct answer brings a harder question and every mistake brings an easier one. So do not worry when the questions get hard; it is a good sign. Our practice works in the same way.
+لكل من القراءة والاستماع والكتابة والمحادثة درجة من ١٠ إلى ١٦٠، والدرجة الكلية متوسط الأربع مقرّباً إلى أعلى خمسة. يُصحَّح الكلام والكتابة بمعايير المحتوى والترابط والقواعد والمفردات، ويزيد الكلام بالطلاقة والنطق. == Reading, listening, writing and speaking each get a score from 10 to 160, and the overall score is the average of the four, rounded up to the nearest five. Speaking and writing are marked for content, coherence, grammar and vocabulary, and speaking also for fluency and pronunciation.
+أفكار مطوّرة ومرتبطة بالسؤال، مع أسباب وأمثلة محدّدة. == Developed ideas that answer the question, with clear reasons and examples.
+تسلسل واضح وروابط متنوّعة في مكانها. == A clear order and varied linking words in the right places.
+تراكيب متنوّعة وأخطاء نادرة لا تعيق الفهم. == Varied structures and rare mistakes that never block understanding.
+مفردات دقيقة ومتلازمات طبيعية، من غير تكلّف. == Precise words and natural collocations, without showing off.
+كلام مسموع بوقفات طبيعية عند نهاية العبارات. == Clear speech with natural pauses at the ends of phrases.
+كل يوم: الإحماء، وخطة اليوم، ومراجعة أخطائك. == Every day: the warm-up, today's plan and a review of your mistakes.
+ثلاثة أيام: جولتا مفردات وقاعدة واحدة. == Three days: two vocabulary rounds and one grammar topic.
+يومان: كتابة تفاعلية، ثم أعد كتابة النص نفسه بعد الملاحظات. == Two days: interactive writing, then rewrite the same text after the feedback.
+يومان: عشر دقائق كلام بصوت مسموع، واسمع تسجيلك. == Two days: ten minutes of speaking out loud, then listen to your recording.
+كل أسبوعين: اختبار كامل في وقت اختبارك الحقيقي نفسه. == Every two weeks: a full test at the same time of day as your real test.
+قد يتغيّر عدد الأسئلة وأوقاتها. راجع == The number of questions and their timing may change. Check the
+قبل موعدك، وجرّب == before your test, try the
+، واطلب شروط القبول من جامعتك مباشرة. == and ask your university directly about its requirements.
+عبارات قصيرة تصلح لمواضيع كثيرة. اضغط العبارة لتسمعها، وكرّرها بصوتك، ثم غيّر نهايتها حتى تناسب موضوعك. == Short phrases that work for many topics. Tap a phrase to hear it, repeat it out loud, then change its ending to fit your topic.
+العبارات القصيرة مقبولة. أما حفظ موضوع كامل فيخالف قوانين الاختبار. == Short phrases are fine. Memorising a whole answer breaks the test rules.
+الدرجة الكلية متوسط الدرجات الأربع مقرّباً إلى أعلى خمسة. وتُحسب الدرجات المركّبة من كل مهارتين بالطريقة نفسها. == The overall score is the average of the four scores, rounded up to the nearest five. The combined scores are worked out from two skills each in the same way.
+
+// exam-tasks.js
+هذا الرد لا يجيب عن الكلام. == This reply does not answer what was said.
+هذا الرد يخالف الموقف. == This reply goes against the situation.
+الضمير هنا يعود لشخص آخر. == The pronoun here refers to someone else.
+الأسلوب لا يناسب هذا الشخص. == The tone does not suit this person.
+هذا الرد يضيف معلومة غير صحيحة. == This reply adds information that is not true.
+
+// exam-rate.js
+ابدأ الجملة بحرف كبير. == Start the sentence with a capital letter.
+الجملة سؤال، فاختمها بعلامة استفهام. == The sentence is a question, so end it with a question mark.
+اختم الجملة بنقطة. == End the sentence with a full stop.
+انتبه للفواصل: الوقفة القصيرة داخل الجملة غالباً فاصلة. == Watch the commas: a short pause inside a sentence is usually a comma.
+نقصت كلمات خفيفة مثل {}. تُنطق بسرعة، فاكشفها بالقواعد. == You missed small words such as {}. They are said quickly, so use grammar to find them.
+راجع نهايات الكلمات: s وed وing. == Check the endings of words: s, ed and ing.
+أخطاء إملائية بسيطة. استخدم آخر الوقت لمراجعتها. == Small spelling mistakes. Use the last seconds to check them.
+اكتب الضمير I بحرف كبير دائماً. == Always write the pronoun I with a capital letter.
+مع he وshe وit يحتاج الفعل المضارع s أو es. == With he, she and it, a present verb needs s or es.
+قل I agree من غير am. == Say I agree, without am.
+بعض الأسماء لا تُجمع، مثل information وadvice. == Some nouns have no plural, such as information and advice.
+لا تجمع more مع صيغة er. == Do not use more together with an -er form.
+لا تضع to بعد can أو must أو should. == Do not put to after can, must or should.
+بعد can وshould وwill يأتي الفعل في صيغته الأصلية. == After can, should and will, use the base form of the verb.
+كلمات people وchildren جمع، فاستخدم are وhave. == People and children are plural, so use are and have.
+بعد did أو does يرجع الفعل إلى أصله. == After did or does, the verb goes back to its base form.
+بعد many اسم جمع، وللأسماء غير المعدودة استخدم much. == Use a plural noun after many, and use much with uncountable nouns.
+مع الأسماء المعدودة استخدم many بدل much. == With countable nouns, use many instead of much.
+مع الجمع قل there are. == With a plural noun, say there are.
+بعد every اسم مفرد. == Use a singular noun after every.
+الفعل discuss لا يأخذ about. == The verb discuss does not take about.
+قل depend on. == Say depend on.
+الفعل listen يأخذ to. == The verb listen takes to.
+قل explain … to me. == Say explain … to me.
+قل go home من غير to. == Say go home, without to.
+مع أيام الأسبوع استخدم on. == Use on with days of the week.
+قبل صوت العلة استخدم an. == Use an before a vowel sound.
+قبل الصوت الساكن استخدم a. == Use a before a consonant sound.
+قل suggest that they… أو advise them to…. == Say suggest that they… or advise them to….
+عندك كلمة مكرّرة مرتين متتاليتين. == You have the same word twice in a row.
+تجنّب العامية والاختصارات في الكتابة الرسمية. == Avoid slang and short forms in formal writing.
+ضع المسافة بعد الفاصلة وليس قبلها. == Put the space after the comma, not before it.
+الجواب قصير جداً ولا يمكن تقييمه. == The answer is too short to be marked.
+ابدأ كل جملة بحرف كبير. == Start every sentence with a capital letter.
+اختم الجملة الأخيرة بنقطة. == End the last sentence with a full stop.
+إملاء: {} == Spelling: {}
+زد الطول: الهدف نحو {} كلمة. == Write more: aim for about {} words.
+اذكر تفاصيل أكثر من الموضوع، مثل: {}. == Mention more details of the topic, such as: {}.
+أضف مثالاً محدّداً: For instance, my cousin… == Add a clear example: For instance, my cousin…
+استخدم روابط أكثر مثل however وas a result. == Use more linking words, such as however and as a result.
+اربط الجمل بكلمات مثل while وwhich وafter that. == Link your sentences with words such as while, which and after that.
+ادمج جملتين قصيرتين بـ which أو although أو because. == Join two short sentences with which, although or because.
+استبدل الكلمات العامة بأدق منها من مستويي B2 وC1. == Replace general words with more exact ones from levels B2 and C1.
+عندك {} وقفات طويلة. املأها بعبارة مثل Let me think. == You have {} long pauses. Fill them with a phrase such as Let me think.
+قسّم النص إلى فقرات: رأي، ثم أسباب، ثم خاتمة. == Divide the text into paragraphs: opinion, then reasons, then a conclusion.
+يقيس المتصفح الكلمات التي التقطها والسرعة والوقفات، ولا يقيس النطق نفسه. أعلى تقدير آلي هنا ١٣٥. == The browser measures the words it picked up, your speed and your pauses, but not your pronunciation itself. The highest automatic estimate here is 135.
+التقييم آلي يقيس الطول والتنوّع والروابط وأخطاء شائعة ولا يفهم المعنى، لذلك أعلى تقدير يعطيه ١٣٥. اطلب رأي معلّم في كتابتك. == Marking is automatic. It measures length, variety, linking words and common mistakes and does not understand meaning, so its highest estimate is 135. Ask a teacher for an opinion on your writing.
+
+// exam-coach.js
+الأسلوب لا يناسب الشخص == The tone does not suit the person
+لا يجيب عن الكلام == It does not answer what was said
+يخالف الموقف == It goes against the situation
+الضمير يعود لشخص آخر == The pronoun refers to someone else
+صح أو خطأ. عدم الإجابة قبل انتهاء الوقت يُحسب خطأ، وتزداد الصعوبة كلما أصبت. == Right or wrong. No answer before the time ends counts as wrong, and the words get harder as you get more right.
+انطق الكلمة في ذهنك واسأل: هل رأيتها أو سمعتها من قبل؟ == Say the word in your head and ask: have I seen or heard it before?
+افحص البداية والنهاية: هل الجذر حقيقي؟ وهل تأتي هذه اللاحقة معه فعلاً؟ == Check the start and the end: is the root real, and does this ending really go with it?
+اختر «نعم» إذا تعرفها، و«لا» إذا شكلها فقط مألوف. ثم انتقل فوراً. == Choose "Yes" if you know it and "No" if it only looks familiar. Then move on at once.
+كلمة مألوفة بحرف مبدّل أو زائد، مثل thurty بدل thirty. == A familiar word with a changed or extra letter, such as thurty instead of thirty.
+جذر حقيقي مع لاحقة خاطئة، مثل comfortly بدل comfortably. == A real root with the wrong ending, such as comfortly instead of comfortably.
+التهجئة الأمريكية والبريطانية كلتاهما حقيقية: color وcolour. == American and British spellings are both real: color and colour.
+صح أو خطأ لكل جملة. تُقبل التهجئة الأمريكية والبريطانية. == Right or wrong for each sentence. American and British spellings are accepted.
+اقرأ الجملة كاملة حتى النقطة، ولا تكتب شيئاً بعد. == Read the whole sentence up to the full stop, and do not type yet.
+ابحث عن الدليل: كلمة مرادفة أو معاكسة، أو كلمة تلازمها دائماً مثل pay attention. == Look for the clue: a synonym, an opposite, or a word that always goes with it, such as pay attention.
+حدّد نوع الكلمة: قبل الاسم صفة، وبعد الفعل ظرف، وبعد a أو the اسم. == Decide the type of word: an adjective before a noun, an adverb after a verb, a noun after a or the.
+اكتب وعُدّ الخانات. راجع الجمع وزمن الفعل. == Type and count the spaces. Check the plural and the tense.
+كلمة معناها مناسب لكن عدد حروفها أكثر أو أقل من الخانات. == A word that fits the meaning but has more or fewer letters than the spaces.
+نسيان s للجمع أو ed للماضي. == Forgetting the plural s or the past ed.
+تجاهل but وwhereas وin fact، وهي تكشف أن الكلمة معاكسة. == Ignoring but, whereas and in fact, which tell you the word is an opposite.
+كل كلمة ناقصة تُحسب وحدها، فاملأ كل ما تقدر عليه حتى لو كنت غير متأكد. == Each missing word is marked alone, so fill in all you can, even when you are not sure.
+اقرأ العنوان والجملة الأولى والأخيرة، فهي كاملة وتعطيك الموضوع. == Read the title and the first and last sentences. They are complete and give you the topic.
+املأ الكلمات القصيرة أولاً: the, of, to, and, are, that, with. == Fill in the short words first: the, of, to, and, are, that, with.
+املأ الكلمات الطويلة. إذا علقت، ابحث عن الكلمة نفسها في العنوان أو في جملة أخرى. == Fill in the long words. If you are stuck, look for the same word in the title or in another sentence.
+اقرأ النص كله مرة أخيرة. هل كل جملة سليمة؟ == Read the whole text one last time. Is every sentence correct?
+البقاء دقيقة كاملة على كلمة واحدة. == Spending a whole minute on one word.
+نسيان مطابقة الفعل للفاعل: trees are وtree is. == Forgetting to match the verb and the subject: trees are, tree is.
+ترك خانات فارغة. التخمين لا يخصم منك. == Leaving gaps empty. A guess costs you nothing.
+كلما اقترب نصّك من الأصل ارتفعت الدرجة. تُحسب الكلمات والإملاء وعلامات الترقيم، ونسيان كلمة أسوأ من خطأ إملائي فيها. == The closer your text is to the original, the higher the score. Words, spelling and punctuation all count, and missing a word is worse than misspelling it.
+افهم المعنى أولاً، ثم اكتب كل ما تتذكّره. == Understand the meaning first, then type everything you remember.
+أكمل الناقص، وانتبه للكلمات الخفيفة: a, of, to, have. == Fill in what is missing, and watch for the light words: a, of, to, have.
+تابع بعينك ما كتبته كلمةً كلمة. == Follow what you typed with your eyes, word by word.
+حرف كبير في البداية، ونقطة أو علامة استفهام في النهاية. == A capital letter at the start, and a full stop or question mark at the end.
+نسمع should of ونكتبها should have. == We hear should of but write should have.
+ضياع s وed لأنها تلتصق بالكلمة التالية. == Losing s and ed, because they join the next word.
+ترك كلمة لم تفهمها. اكتب أقرب ما سمعت. == Leaving out a word you did not understand. Write the closest thing you heard.
+لكل جواب نقطة. في تحديد الجواب تأخذ جزءاً من الدرجة كلما اقترب تحديدك من الجواب الصحيح. == One point for each answer. When you highlight, you get part of the points for coming close to the right answer.
+أكمل الجمل: املأ ما تعرفه أولاً، ثم استبعد الكلمة التي لا تناسب ما قبلها وما بعدها. == Complete the sentences: fill in what you know first, then rule out the word that does not fit what comes before and after.
+أكمل النص: جرّب كل جملة في الفراغ، وتأكد من الضمائر مثل he وthis وthey. == Complete the passage: try each sentence in the gap, and check pronouns such as he, this and they.
+حدّد الجواب: خذ من السؤال كلمة مفتاحية وابحث عن معناها لا عن شكلها، ثم حدّد أقصر جزء يكفي. == Highlight the answer: take a key word from the question and look for its meaning, not its shape. Then highlight the shortest part that is enough.
+الفكرة ثم العنوان: يجب أن يغطّي الجواب النص كله، لا تفصيلاً صغيراً. == The idea, then the title: the answer must cover the whole passage, not a small detail.
+تحديد فقرة كاملة في سؤال «حدّد الجواب». == Highlighting a whole paragraph in a "highlight the answer" question.
+عنوان صحيح المعلومة لكنه يخصّ فقرة واحدة. == A title that is true but fits only one paragraph.
+صرف نصف الوقت على الفراغات. == Spending half of the time on the gaps.
+أكمل الموقف: لكل فكرة صحيحة جزء من الدرجة وتُقبل كلماتك الخاصة. الردود: صح أو خطأ. الملخص: يُصحَّح ككتابة ويؤثر أيضاً على درجة الكتابة. == Complete the situation: every right idea earns part of the points, and your own words are accepted. Replies: right or wrong. Summary: marked as writing, and it also affects your writing score.
+اسمعه مرتين: من أنا؟ من الطرف الآخر؟ ماذا أريد؟ ثم أكمل الجمل بكلمات بسيطة. == Listen to it twice: Who am I? Who is the other person? What do I want? Then complete the sentences in simple words.
+المقطع يُسمع مرة واحدة. ركّز على آخر سؤال قيل. == You hear the clip once. Focus on the last question asked.
+استبعد ما يخالف الموقف، ثم ما أسلوبه غير مناسب، ثم ما ضميره خاطئ. == Rule out what goes against the situation, then the wrong tone, then the wrong pronoun.
+أعد قراءة المحادثة، فهي تختفي عند الملخص. == Read the conversation again, because it disappears when the summary starts.
+ثلاث جمل: من ولماذا، ثم أهم فكرة، ثم الاتفاق النهائي. == Three sentences: who and why, then the main idea, then the final agreement.
+رد يكرّر كلمات السؤال لكنه لا يجيب عنه. == A reply that repeats the words of the question but does not answer it.
+كلام عامّي مع الأستاذ، أو رسمي جداً مع الزميل. == Slang with a professor, or very formal language with a classmate.
+ملخص على شكل نقاط بدل جمل كاملة. == A summary in bullet points instead of full sentences.
+المحتوى، والترابط، والقواعد، والمفردات. الفقرات غير مطلوبة هنا. == Content, coherence, grammar and vocabulary. You do not need paragraphs here.
+حدّد: من؟ أين؟ ماذا يفعل؟ == Decide: who, where, and doing what?
+جملة عامة، ثم تفصيلان مع المكان، ثم استنتاج واحد بـ may أو seems. == One general sentence, then two details with their place, then one guess with may or seems.
+راجع الحرف الكبير والنقطة و is/are. == Check the capital letter, the full stop and is/are.
+تكرار There is في كل جملة. == Repeating There is in every sentence.
+مقدّمة طويلة لا تصف شيئاً. == A long introduction that describes nothing.
+ذكر أشياء غير موجودة في الصورة. == Mentioning things that are not in the photo.
+المحتوى، والترابط، والقواعد، والمفردات. يُصحَّح الجزءان معاً، وسؤال المتابعة يأتي عن جانب لم تذكره. == Content, coherence, grammar and vocabulary. Both parts are marked together, and the follow-up asks about a side you did not mention.
+اختر رأياً واحداً، وسببين، ومثالاً. لا تبحث عن الرأي «الصحيح». == Choose one opinion, two reasons and an example. Do not look for the "right" opinion.
+فقرة رأي، ثم فقرة لكل سبب مع مثال، ثم جملة ختام. الهدف نحو ١٢٠ كلمة. == An opinion paragraph, then a paragraph for each reason with an example, then a closing sentence. Aim for about 120 words.
+راجع: s المفرد، وa/the، والنقاط، وتكرار الكلمات. == Check: the singular s, a/the, full stops and repeated words.
+فكرة جديدة لم تذكرها، بنحو ٧٠ كلمة. لا تعد صياغة الجزء الأول. == A new idea you did not mention, in about 70 words. Do not rewrite the first part.
+الكتابة العامة بلا مثال محدّد. == General writing without a clear example.
+رابط في بداية كل جملة من غير حاجة. == A linking word at the start of every sentence when it is not needed.
+اختصارات مثل gonna وwanna. == Short forms such as gonna and wanna.
+المحتوى، والترابط، والقواعد، والمفردات، والطلاقة، والنطق. لديك محاولة واحدة. == Content, coherence, grammar, vocabulary, fluency and pronunciation. You have one try.
+رتّب جولتك: من الأمام إلى الخلف، أو من اليسار إلى اليمين. == Plan your tour: from front to back, or from left to right.
+جملة عامة: This photo shows… == A general sentence: This photo shows…
+الأشخاص وما يفعلون، ثم الأشياء ومكانها، ثم الجو العام. == The people and what they are doing, then the things and where they are, then the mood.
+استنتاج: They may be… because… == A guess: They may be… because…
+التوقّف لأنك نسيت كلمة. صِفها بكلمات أخرى وأكمل. == Stopping because you forgot a word. Describe it in other words and go on.
+تكرار I can see في كل جملة. == Repeating I can see in every sentence.
+الصمت قبل انتهاء الوقت. == Silence before the time ends.
+المحتوى، والترابط، والقواعد، والمفردات، والطلاقة، والنطق. يبقى السؤال أمامك طوال الوقت. == Content, coherence, grammar, vocabulary, fluency and pronunciation. The question stays in front of you the whole time.
+كلمة واحدة لكل نقطة في البطاقة. لا تكتب جملاً في ذهنك. == One word for each point on the card. Do not write sentences in your head.
+افتح بجواب مباشر عن الموضوع. == Open with a direct answer to the topic.
+أجب عن النقاط بالترتيب، وأعطِ كل نقطة نحو ٢٠ ثانية ومثالاً. == Answer the points in order, and give each about 20 seconds and an example.
+جملة ختام تربط بالبداية. == A closing sentence that links back to the start.
+ترك نقطة من البطاقة بلا جواب. == Leaving a point on the card without an answer.
+الكلام بسرعة كبيرة بسبب التوتر. == Speaking too fast because you are nervous.
+استخدام المضارع في قصة حدثت في الماضي. == Using the present in a story that happened in the past.
+المحتوى، والترابط، والقواعد، والمفردات، والطلاقة، والنطق. السؤال التالي يتغيّر حسب جوابك. == Content, coherence, grammar, vocabulary, fluency and pronunciation. The next question changes with your answer.
+التقط كلمة السؤال: What أو Why أو How أو Do. == Catch the question word: What, Why, How or Do.
+اضغط زر التسجيل. العدّ يبدأ مع نهاية السؤال، لا مع ضغطتك. == Press the record button. The clock starts when the question ends, not when you press.
+جواب مباشر، ثم سبب، ثم مثال من حياتك. == A direct answer, then a reason, then an example from your life.
+قل شيئاً عن الموضوع. الجواب القريب أفضل من الصمت. == Say something about the topic. A close answer is better than silence.
+جواب من كلمة واحدة: Yes أو No. == A one-word answer: Yes or No.
+انتظار الجملة المثالية حتى يضيع الوقت. == Waiting for the perfect sentence until the time is gone.
+نسيان الضغط على زر التسجيل. == Forgetting to press the record button.
+تُحتسب في درجة الكتابة، وتُرسل كما هي إلى الجامعات مع نتيجتك. == It counts towards your writing score and is sent as it is to universities with your result.
+اقرأ السؤال مرتين. كم جزءاً فيه؟ خصّص فقرة لكل جزء. == Read the question twice. How many parts does it have? Give each part a paragraph.
+١٢٠ كلمة أو أكثر في فقرات قصيرة، مع مثال شخصي واقعي. == 120 words or more in short paragraphs, with a real personal example.
+اقرأ نصك كأنك موظف القبول: هل هو واضح ومهذّب وبلا أخطاء إملاء؟ == Read your text as if you worked in admissions: is it clear, polite and free of spelling mistakes?
+نص محفوظ لا يجيب عن السؤال. هذا يعرّض النتيجة للإلغاء. == A memorised text that does not answer the question. It can cancel your result.
+كلمات صعبة في غير مكانها. == Difficult words in the wrong place.
+فقرة واحدة طويلة بلا تنظيم. == One long paragraph with no organisation.
+تُحتسب في درجة المحادثة، ويُرسل التسجيل المصوّر إلى الجامعات مع نتيجتك. == It counts towards your speaking score, and the video is sent to universities with your result.
+ثلاث محطات: رأيي أو قصتي، ثم التفصيل، ثم ما تعلّمته. == Three stops: my opinion or story, then the details, then what I learned.
+مقدّمة هادئة وواضحة. انظر إلى الشاشة. == A calm, clear introduction. Look at the screen.
+محطتان أو ثلاث، لكل واحدة مثال. توقّف قليلاً بين الأفكار. == Two or three stops, each with an example. Pause briefly between ideas.
+خلاصة وجملة أخيرة قوية. == A summary and a strong last sentence.
+النظر بعيداً عن الشاشة أثناء التفكير. == Looking away from the screen while thinking.
+التوقّف في منتصف العبارة بدل نهايتها. == Pausing in the middle of a phrase instead of at its end.
+صوت بنبرة واحدة من البداية للنهاية. == One flat tone from start to finish.
+تُظهر الصورة… == -
+أول ما يلفت النظر… == -
+في المقدّمة… == -
+في الخلفية… == -
+على الجهة اليسرى… == -
+ربما… == -
+يبدو أنه… == -
+يبدو كأنه… == -
+على الأغلب، لأن… == -
+في رأيي الفوائد أكثر من العيوب == -
+أنا مقتنع بأن… == -
+أميل إلى الموافقة == -
+يعتمد على الموقف == -
+السبب الرئيسي… == -
+يعود ذلك إلى… == -
+نتيجةً لذلك… == -
+يتيح ذلك… == -
+مثال جيّد على ذلك… == -
+على سبيل المثال… == -
+جرّبت هذا بنفسي == -
+صحيح أن… == -
+من جهة أخرى… == -
+ومع ذلك… == -
+مع أن هذا قد يكون صحيحاً… == -
+سؤال مثير، دعني أفكّر == -
+لم أفكّر فيه من قبل، لكن… == -
+ما أقصده هو… == -
+دعني أقولها بطريقة أخرى == -
+نوع من الأدوات تستخدمه لـ… == -
+لا أتذكّر الكلمة لكنها تُستخدم لـ… == -
+عكس… == -
+يشبه… لكنه… == -
+تحدّثت مع أستاذي عن… == -
+أوضحت الطالبة أنها… == -
+اقترح الأستاذ… == -
+في النهاية اتفقا على… == -
+بعد أخذ كل شيء بالحسبان… == -
+لهذه الأسباب… == -
+عندما أنظر إلى الماضي… == -
+مسموح == Allowed
+ممنوع == Not allowed
+نمت جيداً، وأخذت استراحة ٢٠ إلى ٣٠ دقيقة قبل البدء == I slept well and took a break of 20 to 30 minutes before starting
+غرفة هادئة ومضاءة، والأبواب والشبابيك مغلقة == A quiet, bright room with the doors and windows closed
+أنا وحدي في الغرفة لمدة ساعة ونصف == I am alone in the room for an hour and a half
+حاسوب موصول بالشاحن، بكاميرا أمامية وميكروفون وسمّاعة == A computer that is plugged in, with a front camera, a microphone and a speaker
+إنترنت مستقر: ٢ ميغابت تنزيل و١ ميغابت رفع على الأقل == Steady internet: at least 2 Mbps down and 1 Mbps up
+الهاتف مشحون ومثبّت على جانب الحاسوب، وعلى وضع عدم الإزعاج == The phone is charged, fixed beside the computer and on Do Not Disturb
+الهوية الأصلية السارية بيدي == My original, valid ID is in my hand
+أغلقت كل البرامج والإضافات والمدقّق الإملائي == I closed all programs, extensions and the spell checker
+ذهبت إلى الحمّام، وكأس الماء قريب == I went to the bathroom, and a glass of water is near me
+أجب عن كل أجزاء السؤال، ثم أضف سبباً ومثالاً محدّداً. == Answer every part of the question, then add a reason and a clear example.
+الفكرة واضحة. طوّرها بتفاصيل: من؟ متى؟ وما النتيجة؟ == The idea is clear. Develop it with details: who, when, and what was the result?
+محتوى كافٍ ومطوّر. حافظ على مثال واقعي واحد على الأقل. == Enough well-developed content. Keep at least one real example.
+اربط الجمل: First, However, As a result. ورتّبها من العام إلى الخاص. == Link your sentences: First, However, As a result. Go from general to specific.
+ترتيب مقبول. نوّع الروابط، ولا تبدأ كل جملة بها. == The order is acceptable. Vary your linking words, and do not start every sentence with one.
+تسلسل جيّد. راجع أن كل فقرة تحمل فكرة واحدة. == A good flow. Check that each paragraph has one idea.
+ابدأ بجمل قصيرة سليمة، ثم اربط اثنتين بـ because أو which. == Start with short, correct sentences, then join two with because or which.
+أضف تراكيب متنوّعة: although وif والمبني للمجهول. == Add varied structures: although, if and the passive.
+تنوّع جيّد في التراكيب. اقرأ النص مرة أخيرة بحثاً عن الأخطاء الصغيرة. == Good variety of structures. Read the text one last time for small mistakes.
+استبدل good وbad وthing بكلمات أدق. == Replace good, bad and thing with more exact words.
+استخدم متلازمات مثل play a role وpose a risk. == Use collocations such as play a role and pose a risk.
+مفردات متنوّعة. تأكد من أن كل كلمة في مكانها الطبيعي. == Varied vocabulary. Make sure each word is in its natural place.
+تكلّم وقتاً أطول وبلا توقّف طويل. استخدم عبارات كسب الوقت. == Speak for longer and without long stops. Use phrases that gain you time.
+سرعة مقبولة. اجعل الوقفات عند نهاية العبارات. == An acceptable speed. Make your pauses at the ends of phrases.
+سرعة طبيعية. أضف تنويعاً في النبرة. == A natural speed. Add some variety to your tone.
+
+// Strategy exercises
+غير صبور == not patient
+قبل p نستخدم غالباً im- == Before p we usually use im-
+غير قانوني == against the law
+قبل l نستخدم غالباً il- == Before l we usually use il-
+غير منتظم == not regular
+قبل r نستخدم غالباً ir- == Before r we usually use ir-
+يسيء الفهم == to understand something wrongly
+البادئة mis- بحرف s واحد == The prefix mis- has one s
+صداقة == the relationship between friends
+اللاحقة -ship للعلاقات == The ending -ship is for relationships
+حزن == the feeling of being sad
+الصفة القصيرة + -ness = اسم == Short adjective + -ness = noun
+إنجاز == something you succeed in doing
+الفعل achieve يأخذ -ment == Achieve takes -ment
+موثوق == that you can trust
+حرف y يتحوّل إلى i == The y changes to i
+فضول == the wish to know more
+تسقط u من curious == Curious loses its u
+يقوّي == to make stronger
+الاسم strength + en == The noun strength + en
+الجواب light، والدليل عكسه dark == The answer is light, and the clue is its opposite, dark
+الجواب active عكس lazy == The answer is active, the opposite of lazy
+تلازم ثابت: pay attention == A fixed pair: pay attention
+الجواب fell عكس rose، والرابط but يؤكّد == The answer is fell, the opposite of rose, and but confirms it
+الجواب light، والرابط whereas يعني المقارنة == The answer is light, and whereas shows a comparison
+فعل مركّب: give up == A phrasal verb: give up
+الجواب experiment == The answer is experiment
+الماضي visited بسبب Yesterday == The past form visited, because of Yesterday
+بعد الفعل يأتي ظرف: quietly == An adverb comes after the verb: quietly
+الجواب huge عكس small == The answer is huge, the opposite of small
+حرف الجر بعد move == The preposition after move
+ضمير وصل لغير العاقل بعد فاصلة == A relative pronoun for things, after a comma
+one of the + جمع == one of the + plural
+حتى == up to the moment when
+جمع في الماضي المبني للمجهول == Plural in the past passive
+بينما == at the same time, or in contrast
+بعد المقارنة == After a comparison
+مضارع تام مع since == Present perfect with since
+النبرة في fifteen على المقطع الأخير == The stress in fifteen is on the last syllable
+نسمع of لكنها have == We hear of, but it is have
+Their للملكية وthere للمكان == Their is for owning and there is for a place
+سؤال ينتهي بعلامة استفهام == A question ends with a question mark
+It's = It is، وits للملكية == It's = It is, and its is for owning
+two رقم وtoo تعني أيضاً == Two is a number and too means also
+leave حرف علّة طويل == Leave has a long vowel
+would have + تصريف ثالث == would have + past participle
+السبب فقط، من غير باقي الجملة == Only the reason, without the rest of the sentence
+How تطلب الطريقة == How asks for the way it was done
+الضمير يعود إلى فاعل الجملة السابقة == The pronoun refers to the subject of the sentence before
+This تعود إلى الحدث كله == This refers to the whole event
+However تطلب عكساً قبلها == However needs an opposite idea before it
+العنوان يغطّي كل النقاط == The title covers every point
+yet تعني مع ذلك == Yet means in spite of that
+When تطلب الوقت == When asks for the time
+مع الأستاذ قل: I can hand it in by Monday. == With a professor, say: I can hand it in by Monday.
+السؤال عن المكان == The question is about the place
+المعلومة تناقض الموقف == The information goes against the situation
+sister تحتاج she == Sister needs she
+مع الزميل: Six is fine for me. == With a classmate: Six is fine for me.
+التكرار الشكلي لكلمة going فخ معروف == Repeating the word going is a well-known trap
+عندك امتحان غداً == You have an exam tomorrow
+المقصود أنت: I have it here. == It means you: I have it here.
+الفاعل + is + فعل ing + المكان == Subject + is + ing verb + place
+in + الملابس == in + clothes
+مضارع مستمر لوصف الصورة == The present continuous describes the photo
+next to تحدّد المكان == Next to gives the place
+صفة + ملابس + فعل + مكان == Adjective + clothes + verb + place
+seem to be + الدليل == seem to be + the clue
+who تربط الجملتين == Who joins the two sentences
+إضافة فكرة في الاتجاه نفسه == Adding an idea in the same direction
+مقارنة == A comparison
+بعد Despite اسم == A noun comes after Despite
+بعد Although جملة كاملة == A full sentence comes after Although
+نتيجة == A result
+رأي واضح + سبب == A clear opinion + a reason
+تلخيص الموقف من غير تكرار == It sums up the opinion without repeating it
+شخص وحدث محدّدان == A specific person and event
+الوظيفة + الموقف == Use + situation
+الوظيفة أهم من الشكل == What it does matters more than its shape
+المكان + الوظيفة == Place + use
+المادة + المكان == Material + place
+نوع أعم + استخدام == A general type + use
+who + الدور == who + role
+who + المهنة == who + job
+structure that + الوظيفة == structure that + use
+جواب مباشر بالماضي == A direct answer in the past
+قصة حدثت وانتهت == A story that happened and ended
+عبارة قصيرة بدل الصمت == A short phrase instead of silence
+سبب ثم مثال == A reason, then an example
+انتقال واضح == A clear move to the next point
+التصحيح السريع لا يضرّ == A quick correction does no harm
+استغل الوقت بفكرة جديدة == Use the time for a new idea
+ختام يربط بالموضوع == An ending that links back to the topic
+اختيار + سبب == A choice + a reason
+has + تصريف ثالث == has + past participle
+عادة = مضارع بسيط == A habit = present simple
+would في الافتراض == Would is for imagining
+لا يمكن إعادة السؤال == The question cannot be repeated
+Why = سبب == Why = a reason
+شخص محدّد + دليل == A specific person + proof
+موقف + سبب == An opinion + a reason
+فعل أقوى واسم أدق == A stronger verb and a more exact noun
+من يقول؟ وماذا بالضبط؟ == Who says so? And what exactly?
+اقتراح محدّد == A specific suggestion
+although + فعل أدق == although + a more exact verb
+تجنّب العامية == Avoid slang
+تعبير أدق للشعور == A more exact way to describe the feeling
+من يستفيد تحديداً؟ == Who exactly benefits?
+مفردات أكاديمية من غير مبالغة == Academic words without overdoing it
+توقّف بعد نهاية العبارة == Pause after the end of the phrase
+وقفة بعد الرابط == A pause after the linking word
+جملة الوصل بين وقفتين == The relative clause sits between two pauses
+النبرة قبل -graphy بمقطع == The stress is one syllable before -graphy
+قبل -ics مباشرة == Right before -ics
+قبل -tion مباشرة == Right before -tion
+المقطع الأول == The first syllable
+قبل -ity بمقطع == One syllable before -ity
+المعلومة الجديدة تأخذ النبرة == New information takes the stress
+النظر إلى لوحة المفاتيح أثناء الكتابة == Looking at the keyboard while typing
+لكن أبقِ نظرك على الشاشة عندما تفكّر. == But keep your eyes on the screen while you think.
+النظر من النافذة لتجمع أفكارك == Looking out of the window to collect your thoughts
+إبعاد النظر عن الشاشة من أكثر المخالفات شيوعاً. == Looking away from the screen is one of the most common violations.
+لبس سمّاعات الرأس حتى تسمع أوضح == Wearing headphones to hear better
+الأذنان يجب أن تكونا ظاهرتين، والصوت من سمّاعة الحاسوب. == Your ears must be visible, and the sound comes from the computer's speaker.
+كتابة ملاحظات على ورقة == Taking notes on paper
+لا ورقة ولا قلم. == No paper and no pen.
+وضع الهاتف كاميرا ثانية تصوّر الشاشة ولوحة المفاتيح == Placing the phone as a second camera that films the screen and keyboard
+هذا جزء مطلوب من الإعداد، ولا تلمسه بعد البدء. == This is a required part of the setup. Do not touch it after you start.
+دخول أحد أفراد العائلة إلى الغرفة لثوانٍ == A family member coming into the room for a few seconds
+أخبرهم مسبقاً، وعلّق ورقة على الباب. == Tell them in advance and put a note on the door.
+قراءة السؤال بصوت مسموع قبل بدء التسجيل == Reading the question aloud before the recording starts
+لا تتكلّم إلا عندما يُطلب منك. == Do not speak unless you are asked to.
+تشغيل مدقّق إملائي في الخلفية == Running a spell checker in the background
+أغلق كل البرامج والإضافات. == Close all programs and extensions.
+حفظ عبارات ربط عامة واستخدامها == Memorising general linking phrases and using them
+العبارات مقبولة، أما النصوص الكاملة فلا. == Phrases are fine, but whole texts are not.
+كتابة موضوع حفظته كاملاً == Writing a topic you memorised in full
+قد تُلغى النتيجة. == Your result may be cancelled.
+تحريك مؤشر الفأرة خارج نافذة الاختبار == Moving the mouse pointer out of the test window
+قد ينتهي الاختبار تلقائياً. == The test may end by itself.
+إبراز صورة للهوية بدل الأصل == Showing a picture of your ID instead of the original
+تحتاج الوثيقة الأصلية بيدك. == You need the original document in your hand.

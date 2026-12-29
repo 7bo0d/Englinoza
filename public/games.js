@@ -134,7 +134,7 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
   page(g.icon+' '+g.title,'<div class="medal">'+(medals[now]||'🎯')+'</div><div class="grade">'+score+' '+g.unit+'</div><p>'+(score>before&&before?'رقم قياسي جديد! السابق '+before+'. ':'أفضل نتيجة '+Math.max(before,score)+'. ')+(next?'الميدالية '+medalNames[now+1]+' من '+next+'.':'وصلت إلى الذهبية.')+'</p><div id="missed"></div>')
   if(missed.length){
    const box=$('missed');box.className='penList'
-   for(const [a,b] of missed.slice(0,8)){const row=drill.node('p');row.append(drill.mark(drill.node('bdi','',a),a),' — ',drill.mark(drill.node('b','',b),b));box.append(row)}
+   for(const [a,b] of missed.slice(0,8)){const row=drill.node('p');row.append(drill.raw(drill.node('bdi','',a),a),' — ',drill.raw(drill.node('b','',b),b));box.append(row)}
   }
   if(now>was)plus.gain((now-was)*15,'ميدالية '+medalNames[now]);else if(score>=g.goals[0])plus.gain(5)
   plus.event('game')
@@ -274,7 +274,7 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
    if(!decks[l]?.length)decks[l]=deck(l)
    const it=mistakes.word(l,decks[l].pop(),Math.random()<.65?0:1),box=$('gBtns');box.replaceChildren()
    $('gLevel').textContent=codes[l-3]+' • '+secs+'s'
-   drill.mark($('gWord'),it.q).textContent=it.q
+   drill.raw($('gWord'),it.q).textContent=it.q
    let over=false
    const pick=(o,b)=>{
     if(over)return;over=true;stop()
@@ -284,7 +284,7 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
     else{b&&(b.className='no');left--;lives(left);missed.push([it.q,it.a]);flash(false,it.q+' = '+it.a)}
     setTimeout(()=>{if(box.isConnected)show()},ok?350:1700)
    }
-   for(const o of shuffle(it.opts)){const b=action(o,()=>pick(o,b),'',box);drill.mark(b,o)}
+   for(const o of shuffle(it.opts)){const b=action(o,()=>pick(o,b),'',box);drill.raw(b,o)}
    stop=drill.countdown(Date.now()+secs*1000,tick,()=>pick(null))
    drill.setKeys(e=>{if(/^[1-4]$/.test(e.key))box.children[e.key-1]?.click()})
   }

@@ -16,6 +16,7 @@ writeFileSync('public/ads.txt','google.com, '+publisher.slice(3)+', DIRECT, f08c
 import {cpSync,rmSync,readdirSync,unlinkSync} from 'node:fs'
 import {transformSync} from 'esbuild'
 import obfuscator from 'javascript-obfuscator'
+import {pack,engine} from './lang/pack.mjs'
 const out='dist'
 rmSync(out,{force:true,recursive:true})
 cpSync('public',out,{recursive:true})
@@ -34,7 +35,7 @@ const sizes=vocab.split(String.fromCharCode(96))[1].trim().split(/^[ABC][12]\n/m
 if(sizes.length!==6||sizes.some(n=>n%10||n>990)||sizes.reduce((a,b)=>a+b,0)!==5000)throw Error('Invalid bank')
 put('words.js',transformSync(vocab.replace('const bank=','window.whBank='),{minify:true,charset:'utf8'}).code)
 const parts=['examples.js','hub.js','game.js','lab.js','writing.js','profile.js','plus.js','drill.js','grammar-data.js','grammar.js','det-data.js','det.js','games.js','mistakes.js','awards.js','players.js','backup.js','route.js']
-const linked=body=>read('keep.js')+'\n;'+read('cloud.js')+'\n;keep.ready(()=>cloud.boot(()=>{\n'+read('voice.js')+'\n;'+body+'\n}))'
+const linked=body=>read('keep.js')+'\n;'+read('cloud.js')+'\n;keep.ready(()=>cloud.boot(()=>{\n'+read('voice.js')+'\n;'+read('lang.js')+'\n;'+body+'\n}))'
 put('play.js',compile(linked('const bank=window.whBank||'+JSON.stringify(sizes)+'.map(length=>({length}));'+parts.map(read).join('\n;\n')),5281))
 for(const f of parts)unlinkSync(out+'/'+f)
 // The exam section has its own bundle, so its question bank never slows down the other pages.
@@ -46,20 +47,29 @@ put('read.js',compile(linked(read('read.js')),5062))
 unlinkSync(out+'/keep.js')
 unlinkSync(out+'/cloud.js')
 unlinkSync(out+'/voice.js')
+unlinkSync(out+'/lang.js')
+// The English texts are a separate file that only visitors who chose English download.
+const {data,faults}=pack()
+if(faults.length)throw Error('Check the dictionaries:\n'+faults.join('\n'))
+put('en.js',transformSync('(()=>{const DATA='+JSON.stringify(data)+'\n'+engine()+'\n})()',{minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code)
 let sw=read('sw.js').replace('2026-12-r5','2026-12-r17').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js','/words.js','/exam.js'")
 put('sw.js',transformSync(sw,{minify:true,target:'es2020'}).code)
 const css=str=>transformSync(str,{loader:'css',minify:true,legalComments:'none'}).code
 for(const f of ['read.css','style.css'])put(f,css(read(f)))
 const hide='iframe#nl-badge-frame,iframe[title="Powered by Netlify"]{display:none!important}'
+// Loaded before the page is drawn, so an English visitor never sees the Arabic text first.
+const english='<script>try{if(/^[12]$/.test(localStorage.whLang))document.write(\'<script src="/en.js"><\\/script>\')}catch{}</script>'
+const languageButton='<button id="langOpen" data-lang-open translate="no" aria-label="اللغة Language" title="اللغة Language"><svg aria-hidden="true" class="lucide" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg></button>'
 for(const file of readdirSync(out,{recursive:true}).filter(f=>f.endsWith('.html'))){
  let html=read(file)
+ if(!html.includes('<meta charset="utf-8">')||!html.includes('<button id="night"'))throw Error('No place for the language button in '+file)
  const theme=`<script>try{if(localStorage.whNight==='1')document.documentElement.classList.add('dark')}catch{}</script><style>html{background:#f5f7fc}html.dark{background:#10172b;color-scheme:dark}</style>`
  html=html.replace(/<head>/i,'<head>'+theme)
  if(/^(play|games|writing|mistakes|certificates|det)\//.test(file)){
   html=html.replace(/<script src="\/(?:exam|play)\.js">/,'<script src="/words.js"></script>$&')
  }
  html=html.replace(/<script src="\/(words|exam|play)\.js"><\/script>/g,'').replace('</head>',(html.match(/<script src="\/(words|exam|play)\.js"><\/script>/g)||[]).join('').replaceAll('<script src=', '<script defer src=')+'</head>')
-
+ html=html.replace('<meta charset="utf-8">','<meta charset="utf-8">'+english).replace('<button id="night"',languageButton+'<button id="night"')
  put(file,html.replace('</head>','<style>'+hide+'</style></head>'))
 }
 // Refresh the offline cache whenever published assets change.

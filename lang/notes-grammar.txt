@@ -1,0 +1,463 @@
+// Explanations. They stay Arabic when the visitor asked for Arabic explanations. A single - hides a translation in English mode.
+// game.js
+نستخدم is مع She في المضارع. == Use is with She in the present.
+مع They نستخدم الفعل بصيغته الأساسية للمضارع البسيط. == With They, use the base form of the verb in the present simple.
+كلمة yesterday تدل على الماضي، وماضي go هو went. == Yesterday tells you it is the past, and the past of go is went.
+نستخدم an قبل الاسم المفرد الذي يبدأ بصوت علّة. == Use an before a singular noun that starts with a vowel sound.
+المضارع المستمر مع We يحتاج are ثم فعل ينتهي بـ ing. == The present continuous with We needs are and a verb that ends in ing.
+نستخدم than عند المقارنة بين شيئين. == Use than when you compare two things.
+نبدأ سؤال المضارع البسيط مع she بالفعل المساعد Does. == Start a present simple question about she with the helping verb Does.
+نستخدم since مع نقطة بداية محددة وfor مع مدة زمنية. == Use since with a clear starting point and for with a length of time.
+بعد should نستخدم الفعل بصيغته الأساسية. == After should, use the base form of the verb.
+في الشرط الأول نستخدم will مع الفعل للتعبير عن نتيجة مستقبلية محتملة. == In the first conditional, use will with the verb for a possible future result.
+
+// lab.js, placement test
+اسم واحد يأخذ is. == One name takes is.
+Green تعني أخضر. == Green is the colour of grass and leaves.
+السؤال عن المكان. == The question is about the place.
+نتحدث عن الماضي. == We are talking about the past.
+المستعير يأخذ الشيء مؤقتاً. == A person who borrows takes something for a short time and gives it back.
+نستخدم than للمقارنة. == Use than to compare.
+نستخدم for مع مدة زمنية. == Use for with a length of time.
+وصلت بعد مغادرة القطار بعشر دقائق. == You arrived ten minutes after the train left.
+نستخدم الماضي في شرط افتراضي عن الحاضر. == Use the past in an imaginary condition about the present.
+الماضي التام يصف ما سبق وصولنا. == The past perfect describes what happened before we arrived.
+الأرقام موثوقة. == You can trust the numbers.
+بعد despite يمكن استخدام صيغة ing. == After despite you can use the ing form.
+تقديم Rarely يستدعي قلب ترتيب الفاعل والفعل المساعد. == Starting with Rarely puts the helping verb before the subject.
+الدليل لا يحسم المسألة. == The evidence does not settle the question.
+شرط ماضٍ لم يتحقق. == A past condition that did not happen.
+المديح كان محدوداً جداً. == The praise was very limited.
+قدّم دليلاً يدعم الرواية. == It gave evidence that supports the account.
+الحكم فاقم الخلاف بدل أن يحسمه. == The ruling made the dispute worse instead of settling it.
+
+// mistakes.js, common mistakes
+الفعل agree لا يحتاج am، فهو فعل وليس صفة. == Agree does not need am, because it is a verb and not an adjective.
+بعد explain نذكر الشيء أولاً ثم to والشخص. == After explain, say the thing first, then to and the person.
+العمر بالإنجليزية يأتي مع be وليس have. == In English, age goes with be, not have.
+نستخدم turn on وturn off للأجهزة، وopen للباب والكتاب. == Use turn on and turn off for devices, and open for doors and books.
+نفي المصدر يكون بـ not to. == The negative of an infinitive is not to.
+الصفة married تأخذ to. == Married takes to.
+كلمة information لا تُجمع ولا تُعدّ. == Information has no plural and cannot be counted.
+كلمة to هنا حرف جر، فيأتي بعدها ing. == To is a preposition here, so an ing form follows.
+بعد make نستخدم أصل الفعل بلا to. == After make, use the base form without to.
+بعد want نضع الشخص ثم to مع الفعل. == After want, put the person, then to and the verb.
+لا نجمع in my opinion مع I think. == Do not use in my opinion together with I think.
+نستخدم although أو but، وليس الاثنين معاً. == Use although or but, not both.
+لا نكرّر الفاعل بضمير بعده. == Do not repeat the subject with a pronoun.
+مع since نستخدم المضارع التام. == With since, use the present perfect.
+السؤال المنقول يأخذ ترتيب الجملة العادية. == A reported question keeps the word order of a normal sentence.
+صفة ed للشعور، وing لما يسبّب الشعور. == An ed adjective is for the feeling, and ing is for what causes it.
+كلمة everyone تُعامل معاملة المفرد. == Everyone is treated as singular.
+تعبير be used to يأتي بعده ing. == Be used to is followed by an ing form.
+بعد one of نستخدم الجمع. == After one of, use a plural noun.
+الفعل depend يأخذ on. == Depend takes on.
+كلمة home لا تحتاج to بعد go. == Home does not need to after go.
+كلمة advice لا تُعدّ، فلا نستخدم a. == Advice cannot be counted, so do not use a.
+لا نستخدم the مع الأسماء العامة المجرّدة. == Do not use the with general, abstract nouns.
+
+// Translations of the example sentences
+هم في البيت. == -
+هل هي مستعدة؟ == -
+عندي تفاحة وموزة. == -
+الباب مفتوح. == -
+هو يعمل ليلاً. == -
+هل تحب القهوة؟ == -
+يوجد كتابان على المكتب. == -
+يبدأ الصف عند التاسعة. == -
+زرنا أربيل الصيف الماضي. == -
+هل شاهدت الفيلم؟ == -
+أنا أطبخ العشاء الآن. == -
+عادةً تمشي لكنها اليوم تقود. == -
+هذا الطريق أطول من ذاك. == -
+إنه أغلى فندق هنا. == -
+سأزور خالتي يوم الجمعة، وهذا مخطّط له. == -
+انتظر، سأساعدك. == -
+أسكن هنا منذ عام 2019. == -
+لقد انتهت بالفعل. == -
+إذا درست ستنجح. == -
+لو كانت عندي سيارة لذهبت بها إلى العمل. == -
+بُني هذا الجسر عام 1950. == -
+يُتحدّث بالإنجليزية هنا. == -
+ينبغي أن تراجع طبيباً. == -
+لست مضطراً للدفع، فهو مجاني. == -
+المرأة التي تسكن بجوارنا قاضية. == -
+سيارتي، وعمرها عشر سنوات، ما زالت تعمل جيداً. == -
+قالت إنها مشغولة. == -
+سألني أين أسكن. == -
+الأرض مبللة، فلا بد أنها أمطرت. == -
+كان عليك أن تخبرني. == -
+تجنّبت الإجابة عن السؤال. == -
+وافقوا على المساعدة. == -
+لو غادرنا أبكر للحقنا بالرحلة. == -
+لو درست الطب لكنت طبيباً الآن. == -
+لم أشعر بمثل هذا الفخر قط. == -
+لم يتوقفوا حتى منتصف الليل. == -
+لأنها شعرت بالتعب ذهبت إلى النوم. == -
+المحطة التي بُنيت عام 1890 ما زالت مستخدمة. == -
+استمرت المباراة رغم المطر. == -
+تشير البيانات إلى أن النوم قد يحسّن الذاكرة. == -
+الضوضاء هي التي أيقظتني. == -
+ما نحتاجه هو المزيد من الوقت. == -
+أصرّوا على أن يدفع فوراً. == -
+حان وقت مغادرتنا. == -
+هي تتحدث الفرنسية وكذلك ابنها. == -
+المناخ هنا يشبه مناخ إسبانيا. == -
+توصّل الطرفان إلى اتفاق. == -
+كان للقانون أثر على الشركات الصغيرة. == -
+
+// be
+الفعل be يصف الاسم والعمر والمكان والحالة، ولا نحذفه مثل العربية. == The verb be describes a name, age, place or state, and English never leaves it out.
+مع I نستخدم am، ومع he وshe وit نستخدم is، ومع you وwe وthey نستخدم are. == Use am with I, is with he, she and it, and are with you, we and they.
+للنفي أضف not بعده، وللسؤال قدّمه على الفاعل. == For the negative, add not after it. For a question, put it before the subject.
+الوالدان جمع، والجمع يأخذ are. == Parents are plural, and a plural takes are.
+الفاعل your brother مفرد، فنبدأ السؤال بـ Is. == The subject your brother is singular, so the question starts with Is.
+مع I نستخدم am دائماً. == With I, always use am.
+الطقس مفرد، فنستخدم is. == Weather is singular, so use is.
+كلمة keys جمع، فنستخدم are. == Keys is plural, so use are.
+مع you نستخدم are للمفرد والجمع. == With you, use are for one person or many.
+نضع not بعد are مباشرة. == Put not right after are.
+في السؤال نقدّم is على الفاعل. == In a question, put is before the subject.
+كلمة friends جمع وتحتاج are. == Friends is plural and needs are.
+مع she نستخدم is. == With she, use is.
+
+// articles
+نستخدم a قبل صوت ساكن وan قبل صوت علّة، والعبرة بالنطق لا بالحرف. == Use a before a consonant sound and an before a vowel sound. The sound matters, not the letter.
+نستخدم the عندما يعرف السامع أي شيء نقصد. == Use the when the listener knows which thing you mean.
+لا نستخدم a أو an مع الجمع أو مع ما لا يُعدّ مثل water. == Do not use a or an with plurals or with things you cannot count, such as water.
+حرف h في hour صامت، فتبدأ الكلمة بصوت علّة. == The h in hour is silent, so the word starts with a vowel sound.
+تبدأ university بصوت y الساكن، فنستخدم a. == University starts with the consonant sound y, so use a.
+السامع يعرف أي نافذة نقصد. == The listener knows which window you mean.
+تبدأ engineer بصوت علّة. == Engineer starts with a vowel sound.
+ذُكر القميص قبل قليل فصار معروفاً. == The shirt was mentioned a moment ago, so it is now known.
+نذكر القطة لأول مرة وتبدأ بصوت ساكن. == We mention the cat for the first time, and it starts with a consonant sound.
+المعدود هو الكوب cup وليس الشاي. == You count the cup, not the tea.
+يوجد قمر واحد معروف للجميع، فنستخدم the. == There is one moon that everyone knows, so use the.
+كلمة advice لا تُعدّ، فنقول some advice. == Advice cannot be counted, so say some advice.
+حرف h في honest صامت، فنستخدم an. == The h in honest is silent, so use an.
+
+// present
+نستخدم المضارع البسيط للعادات والحقائق الثابتة. == Use the present simple for habits and facts that stay true.
+مع he وshe وit نضيف s أو es للفعل. == With he, she and it, add s or es to the verb.
+للنفي والسؤال نستخدم do أو does ويرجع الفعل إلى أصله. == For negatives and questions, use do or does, and the verb goes back to its base form.
+الفاعل my sister يساوي she، فنضيف es. == The subject my sister is the same as she, so add es.
+مع we ننفي بـ don't. == With we, the negative is don't.
+المحل مفرد، فنستخدم does. == The shop is singular, so use does.
+الأفعال المنتهية بـ ch تأخذ es. == Verbs that end in ch take es.
+حقيقة ثابتة والفاعل مفرد. == A fact that is always true, with a singular subject.
+مع they يبقى الفعل على أصله. == With they, the verb stays in its base form.
+بعد does not يرجع الفعل إلى أصله. == After does not, the verb goes back to its base form.
+أداة السؤال ثم does ثم الفاعل ثم الفعل. == The question word, then does, then the subject, then the verb.
+بعد doesn't نستخدم الفعل بدون s. == After doesn't, use the verb without s.
+الفاعل my father مفرد غائب، فنضيف s. == The subject my father is third person singular, so add s.
+
+// place
+نستخدم there is للمفرد وthere are للجمع لنقول إن شيئاً موجود. == Use there is for one thing and there are for many to say that something exists.
+in للداخل، on للسطح، at لنقطة محددة. == In is for inside, on is for a surface, and at is for an exact point.
+في الوقت نقول in July، وon Monday، وat seven. == For time, say in July, on Monday and at seven.
+ثلاثة كراسي جمع، فنستخدم are. == Three chairs is plural, so use are.
+المفاتيح على سطح الطاولة. == The keys are on the surface of the table.
+مع الأشهر نستخدم in. == Use in with months.
+مع أيام الأسبوع نستخدم on. == Use on with days of the week.
+مع الساعة نستخدم at. == Use at with clock times.
+البنك مفرد، فنستخدم is. == The bank is singular, so use is.
+في السؤال نقدّم is على there. == In a question, put is before there.
+حرف المكان under يأتي قبل السرير. == The place word under comes before the bed.
+كلمة people جمع، فنستخدم are. == People is plural, so use are.
+مع السنوات نستخدم in. == Use in with years.
+
+// past
+نستخدم الماضي البسيط لحدث انتهى في وقت محدد. == Use the past simple for an event that ended at a specific time.
+نضيف ed للفعل المنتظم، ونحفظ صيغة الفعل الشاذ مثل go وwent. == Add ed to regular verbs, and learn the form of irregular ones, such as go and went.
+بعد did في النفي والسؤال يرجع الفعل إلى أصله. == After did in negatives and questions, the verb goes back to its base form.
+ماضي write هو wrote. == The past of write is wrote.
+بعد did نستخدم أصل الفعل. == After did, use the base form of the verb.
+مع I في الماضي نستخدم was. == With I in the past, use was.
+ماضي buy هو bought. == The past of buy is bought.
+نضاعف حرف p قبل ed. == Double the p before ed.
+نفي be في الماضي مع they هو were not. == The negative of be in the past with they is were not.
+بعد did not نستخدم أصل الفعل. == After did not, use the base form of the verb.
+بعد did يأتي الفاعل ثم أصل الفعل. == After did comes the subject, then the base form of the verb.
+كلمة did تحمل الماضي، فيرجع الفعل إلى go. == Did carries the past, so the verb goes back to go.
+الماضي البسيط من see هو saw. == The past simple of see is saw.
+
+// now
+نستخدم am أو is أو are مع فعل ينتهي بـ ing لما يحدث الآن أو لخطة قريبة. == Use am, is or are with a verb that ends in ing for what is happening now or for a near plan.
+المضارع البسيط للعادات، وتساعدك كلمات مثل usually وevery day. == The present simple is for habits. Words such as usually and every day help you.
+أفعال الحالة مثل know وwant وlike لا تأخذ ing غالباً. == State verbs such as know, want and like do not usually take ing.
+الطلب الآن يدل على حدث مستمر. == The request is about now, so the action is in progress.
+كلمة every morning تدل على عادة. == Every morning tells you it is a habit.
+الفعل understand يصف حالة ولا يأخذ ing. == Understand describes a state and does not take ing.
+كلمة Look تدل على ما يحدث الآن. == Look tells you it is happening now.
+عبارة at the moment تعني الآن. == At the moment means now.
+خطة مرتّبة في المستقبل القريب. == An arranged plan in the near future.
+نقدّم are على الفاعل في السؤال. == In a question, put are before the subject.
+نضع not بين is والفعل. == Put not between is and the verb.
+نقول I know، فالفعل know لا يأتي مستمراً. == Say I know, because know is not used in the continuous.
+بعد is في المضارع المستمر نضيف ing. == After is in the present continuous, add ing.
+
+// compare
+للصفة القصيرة نضيف er للمقارنة وest للتفضيل. == For a short adjective, add er to compare and est for the top of a group.
+للصفة الطويلة نستخدم more وthe most. == For a long adjective, use more and the most.
+صيغ شاذة تُحفظ: good ثم better ثم the best، وbad ثم worse ثم the worst. == Irregular forms to learn: good, better, the best, and bad, worse, the worst.
+صفة قصيرة، نضاعف t ونضيف er. == A short adjective: double the t and add er.
+التفضيل من good هو best. == The superlative of good is best.
+صفة طويلة تحتاج more. == A long adjective needs more.
+نضيف er لأنها صفة قصيرة. == Add er because it is a short adjective.
+التفضيل من bad هو worst. == The superlative of bad is worst.
+التساوي يأتي بصيغة as … as. == Equal things use as … as.
+تتحوّل y إلى i قبل er. == The y changes to i before er.
+قبل صيغة التفضيل نضع the. == Put the before a superlative.
+لا نجمع more مع er، ونقول much bigger للتأكيد. == Do not use more with er. Say much bigger to make it stronger.
+نقارن واحداً بالصف كله، فنستخدم التفضيل. == We compare one person with the whole class, so use the superlative.
+
+// future
+نستخدم going to لخطة قرّرناها من قبل أو لدليل نراه الآن. == Use going to for a plan we made before, or for evidence we can see now.
+نستخدم will لقرار لحظي أو وعد أو توقّع. == Use will for a sudden decision, a promise or a prediction.
+بعد will وto نستخدم أصل الفعل. == After will and to, use the base form of the verb.
+الغيوم دليل نراه الآن. == The clouds are evidence we can see now.
+قرار اتُّخذ في هذه اللحظة. == A decision made at this moment.
+بعد to نستخدم أصل الفعل. == After to, use the base form of the verb.
+الوعد يأتي مع will. == A promise goes with will.
+خطة سابقة بصيغة going to. == An earlier plan with going to.
+نفي will هو will not أو won't. == The negative of will is will not or won't.
+بعد will not نستخدم أصل الفعل. == After will not, use the base form of the verb.
+نقدّم are على you في السؤال. == In a question, put are before you.
+بعد will لا نضيف s. == After will, do not add s.
+تنقص to بعد going. == To is missing after going.
+
+// perfect
+نستخدم have أو has مع التصريف الثالث لتجربة أو حدث أثره موجود الآن. == Use have or has with the past participle for an experience or for an event whose result matters now.
+for مع المدة وsince مع نقطة البداية. == Use for with a length of time and since with a starting point.
+إذا ذكرنا وقتاً منتهياً مثل yesterday نرجع إلى الماضي البسيط. == When you mention a finished time such as yesterday, go back to the past simple.
+عشر سنوات مدة، فنستخدم for. == Ten years is a length of time, so use for.
+كلمة yesterday وقت منتهٍ، فنستخدم الماضي البسيط. == Yesterday is a finished time, so use the past simple.
+بعد have نستخدم التصريف الثالث. == After have, use the past participle.
+آذار نقطة بداية. == March is a starting point.
+التصريف الثالث من leave هو left. == The past participle of leave is left.
+أثر الفقدان موجود الآن. == The result of losing them is still there now.
+تأتي never بين have والفعل. == Never comes between have and the verb.
+نسأل عن المدة بـ How long ثم have. == Ask about a length of time with How long, then have.
+التصريف الثالث من see هو seen. == The past participle of see is seen.
+بعد has نستخدم التصريف الثالث gone. == After has, use the past participle gone.
+
+// conditions
+شرط ممكن: if مع المضارع، والنتيجة مع will. == A possible condition: if with the present, and the result with will.
+شرط خيالي الآن: if مع الماضي، والنتيجة مع would. == An imaginary condition now: if with the past, and the result with would.
+لا نضع will أو would بعد if مباشرة في هذه الجمل. == Do not put will or would right after if in these sentences.
+بعد if في الشرط الأول نستخدم المضارع. == After if in the first conditional, use the present.
+شرط خيالي، ونستخدم were مع كل الضمائر في الأسلوب الرسمي. == An imaginary condition. In formal style, use were with every subject.
+كلمة unless تعني إلا إذا. == Unless means except if.
+شرط خيالي، ونتيجته مع would. == An imaginary condition, and its result takes would.
+شرط ممكن، ونتيجته مع will. == A possible condition, and its result takes will.
+الشرط الثاني يحتاج الماضي بعد if. == The second conditional needs the past after if.
+بعد if مضارع، وفي النتيجة will. == The present after if, and will in the result.
+تعبير ثابت لتقديم النصيحة. == A fixed expression for giving advice.
+بعد unless نستخدم المضارع بدون will. == After unless, use the present without will.
+الشرط بالماضي، فتأتي النتيجة مع would. == The condition is in the past, so the result takes would.
+
+// passive
+نبني المجهول من be مع التصريف الثالث. == Build the passive with be and the past participle.
+نستخدمه عندما لا نعرف الفاعل أو لا يهمّنا. == Use it when you do not know who did the action or it does not matter.
+يتغيّر زمن be فقط: is made، was made، will be made. == Only the tense of be changes: is made, was made, will be made.
+الرسائل لا توصل نفسها، والعادة في المضارع. == Letters do not deliver themselves, and a habit is in the present.
+بعد was نستخدم التصريف الثالث. == After was, use the past participle.
+بعد will نستخدم be ثم التصريف الثالث. == After will, use be, then the past participle.
+التصريف الثالث من make هو made. == The past participle of make is made.
+مجهول في المضارع البسيط. == The passive in the present simple.
+نذكر الفاعل بعد by. == Name the person who did it after by.
+الماضي المجهول يبدأ بـ was. == The past passive starts with was.
+نقدّم is على cheese في السؤال. == In a question, put is before cheese.
+التصريف الثالث من write هو written. == The past participle of write is written.
+المجهول مع has يحتاج been. == The passive with has needs been.
+
+// modals
+must وhave to للإلزام، وshould للنصيحة. == Must and have to are for duty, and should is for advice.
+mustn't تعني ممنوع، أما don't have to فتعني ليس ضرورياً. == Mustn't means it is not allowed, but don't have to means it is not necessary.
+بعد must وshould وcan نستخدم أصل الفعل بلا to. == After must, should and can, use the base form without to.
+ممنوع تعني mustn't. == Not allowed is mustn't.
+لا توجد ضرورة، لكنه ليس ممنوعاً. == It is not necessary, but it is not forbidden either.
+ماضي must للإلزام هو had to. == The past of must for duty is had to.
+نصيحة مناسبة للحالة. == Advice that suits the situation.
+كلمة to بعد الفراغ تدل على have to. == The word to after the gap tells you it is have to.
+نطلب الإذن بـ May أو Can أو Could. == Ask for permission with May, Can or Could.
+بعد should not نستخدم أصل الفعل. == After should not, use the base form of the verb.
+نكوّن سؤال have to بـ do. == Make a question with have to by using do.
+لا نضع to بعد must. == Do not put to after must.
+بعد should نستخدم أصل الفعل. == After should, use the base form of the verb.
+
+// relative
+who للأشخاص، وwhich للأشياء، وthat لكليهما في الوصف الضروري. == Who is for people, which is for things, and that is for both in a necessary description.
+whose للملكية، وwhere للمكان. == Whose is for owning, and where is for a place.
+المعلومة الإضافية توضع بين فاصلتين ولا نستخدم معها that. == Extra information goes between commas, and that is not used with it.
+الكتاب ملك للكاتب، فنستخدم whose. == The book belongs to the writer, so use whose.
+نصف مكاناً حدث فيه شيء. == We describe a place where something happened.
+معلومة إضافية عن شخص بين فاصلتين، فلا نستخدم that. == Extra information about a person between commas, so do not use that.
+نصف شيئاً، فنستخدم that أو which. == We describe a thing, so use that or which.
+نصف يوماً، فنستخدم when. == We describe a day, so use when.
+كلمة which هنا تعود على الجملة كلها. == Which here refers to the whole sentence.
+جملة الوصف تأتي بعد الاسم مباشرة. == The describing clause comes right after the noun.
+نستخدم where لوصف المكان. == Use where to describe a place.
+كلمة people للأشخاص، فنستخدم who. == People are persons, so use who.
+كلمة that تحلّ محل المفعول، فلا نكرّره. == That replaces the object, so do not repeat it.
+
+// reported
+عند نقل كلام قيل في الماضي نرجع بالزمن خطوة: am تصبح was، وwill تصبح would. == When you report words from the past, move the tense one step back: am becomes was, and will becomes would.
+تتغيّر الضمائر وكلمات الوقت: tomorrow تصبح the next day. == Pronouns and time words change: tomorrow becomes the next day.
+السؤال المنقول يأخذ ترتيب الجملة العادية ولا يحتاج do. == A reported question has the order of a normal sentence and does not need do.
+كلمة will تصبح would بعد said. == Will becomes would after said.
+سؤال جوابه نعم أو لا يُنقل بـ if أو whether. == A yes or no question is reported with if or whether.
+بعد told يأتي المفعول مباشرة بلا to. == After told, the object comes right away, without to.
+كلمة am تصبح was. == Am becomes was.
+ترتيب جملة عادية والفعل في الماضي. == Normal sentence order, with the verb in the past.
+ننقل النهي بـ not to ثم أصل الفعل. == Report a negative order with not to, then the base form.
+في السؤال المنقول يأتي الفاعل قبل الفعل. == In a reported question, the subject comes before the verb.
+نرجع بالماضي خطوة إلى had seen. == Move the past one step back to had seen.
+نقول what I wanted بلا فعل مساعد. == Say what I wanted, without a helping verb.
+كلمة said لا تأخذ شخصاً مباشرة، فنستخدم told. == Said does not take a person directly, so use told.
+
+// deduction
+must have مع التصريف الثالث لاستنتاج شبه مؤكد عن الماضي. == Must have with the past participle is for an almost certain conclusion about the past.
+might have أو could have لاحتمال غير مؤكد. == Might have or could have is for something possible but not certain.
+can't have لاستبعاد أمر، وshould have لندم أو لوم. == Can't have rules something out, and should have shows regret or blame.
+احتمال وليس يقيناً. == It is possible, not certain.
+المفاتيح هنا، فالأمر مستبعد. == The keys are here, so it is very unlikely.
+بعد should have نستخدم التصريف الثالث. == After should have, use the past participle.
+بعد must نستخدم have ثم التصريف الثالث. == After must, use have, then the past participle.
+لوم على شيء لم يحدث في الماضي. == Blame for something that did not happen in the past.
+استنتاج قوي عن حدث ماضٍ. == A strong conclusion about a past event.
+احتمال عن الماضي. == A possibility about the past.
+بعد must نستخدم have مع كل الضمائر. == After must, use have with every subject.
+بعد should نستخدم have. == After should, use have.
+
+// verbing
+بعد enjoy وavoid وsuggest وfinish نستخدم ing. == After enjoy, avoid, suggest and finish, use ing.
+بعد decide وhope وagree وrefuse نستخدم to مع أصل الفعل. == After decide, hope, agree and refuse, use to with the base form.
+بعد حرف الجر نستخدم ing دائماً، ومنه look forward to. == After a preposition, always use ing, and that includes look forward to.
+بعد suggest نستخدم ing. == After suggest, use ing.
+بعد decide نستخدم to. == After decide, use to.
+كلمة to هنا حرف جر، فنستخدم ing. == To is a preposition here, so use ing.
+بعد حرف الجر at نستخدم ing. == After the preposition at, use ing.
+بعد refuse نستخدم to. == After refuse, use to.
+بعد mind نستخدم ing. == After mind, use ing.
+كلمة stop مع ing تعني الإقلاع عن الشيء. == Stop with ing means to give something up.
+كلمة remember مع to لأمر لم يحدث بعد. == Remember with to is for something not done yet.
+بعد enjoy نستخدم ing. == After enjoy, use ing.
+بعد without نستخدم ing. == After without, use ing.
+
+// unreal
+شرط ماضٍ لم يتحقق: if مع had والتصريف الثالث، والنتيجة would have. == A past condition that did not happen: if with had and the past participle, and the result with would have.
+شرط مختلط: سبب في الماضي ونتيجته الآن، فنستخدم would مع أصل الفعل. == A mixed condition: a cause in the past with a result now, so use would with the base form.
+يمكن حذف if وتقديم had في الأسلوب الرسمي. == In formal style you can drop if and put had first.
+سبب ونتيجة كلاهما في الماضي. == Both the cause and the result are in the past.
+كلمة now تجعل النتيجة في الحاضر. == The word now puts the result in the present.
+حذفنا if وقدّمنا had. == We dropped if and put had first.
+بعد if نستخدم had مع التصريف الثالث. == After if, use had with the past participle.
+بعد would نستخدم have في نتيجة الماضي. == After would, use have for a past result.
+الندم على الماضي يأتي بـ wish مع had. == Regret about the past uses wish with had.
+بعد wish نستخدم had not للندم على الماضي. == After wish, use had not for regret about the past.
+بعد had نستخدم التصريف الثالث. == After had, use the past participle.
+
+// inversion
+إذا بدأت الجملة بتعبير نفي مثل never أو rarely أو hardly نقدّم الفعل المساعد على الفاعل. == When a sentence starts with a negative expression such as never, rarely or hardly, put the helping verb before the subject.
+إذا لم يوجد مساعد نضيف do أو does أو did. == If there is no helping verb, add do, does or did.
+مع only when وnot until يقع القلب في الجملة الرئيسية. == With only when and not until, the change happens in the main clause.
+بعد rarely نقدّم do على الفاعل. == After rarely, put do before the subject.
+بعد not only نقدّم was. == After not only, put was before the subject.
+التعبير هو hardly … when. == The expression is hardly … when.
+نقدّم الفعل المساعد على you. == Put the helping verb before you.
+نضيف does لأن الجملة بلا فعل مساعد. == Add does, because the sentence has no helping verb.
+التعبير هو no sooner … than. == The expression is no sooner … than.
+نقدّم have بعد never. == Put have after never.
+بعد only then نضيف did. == After only then, add did.
+مع he نستخدم does في القلب. == With he, use does in the changed order.
+
+// participle
+نستخدم ing لاختصار جملة فاعلها فعل الحدث، والتصريف الثالث إذا وقع عليه الحدث. == Use ing to shorten a clause whose subject did the action, and the past participle when the action was done to it.
+having مع التصريف الثالث لحدث انتهى قبل الآخر. == Use having with the past participle for an event that ended before the other.
+يجب أن يكون فاعل الجملتين واحداً. == Both clauses must have the same subject.
+أنهى التقرير أولاً ثم أرسله. == He finished the report first, then sent it.
+النتائج هي التي شجّعت الفريق، فنستخدم التصريف الثالث. == The results encouraged the team, so use the past participle.
+تأتي not قبل صيغة ing. == Not comes before the ing form.
+الفاعل I هو من يمشي. == The subject I is the one walking.
+الكتاب مكتوب، فنستخدم التصريف الثالث. == The book is written, so use the past participle.
+التصريف الثالث من read يُكتب read. == The past participle of read is spelled read.
+تأتي not في أول الجملة المختصرة. == Not comes at the start of the shortened clause.
+الخسارة سبقت المغادرة. == The loss came before they left.
+الجبال تحيط بالقرية، فنستخدم التصريف الثالث. == Mountains surround the village, so use the past participle.
+بعد having نستخدم التصريف الثالث. == After having, use the past participle.
+
+// linking
+although تتبعها جملة، وdespite يتبعها اسم أو ing. == A full clause follows although, and a noun or an ing form follows despite.
+however تفصل بين جملتين كاملتين بنقطة أو فاصلة منقوطة. == However separates two full sentences with a full stop or a semicolon.
+لتجنّب المبالغة نستخدم may وtend to وit appears that. == To avoid overstating, use may, tend to and it appears that.
+بعد الفراغ اسم وليس جملة. == A noun follows the gap, not a clause.
+نربط بين جملتين كاملتين. == We link two full sentences.
+انخفاض الطلب نتيجة لارتفاع الأسعار. == Lower demand is the result of higher prices.
+بعد الفراغ جملة كاملة فيها تناقض. == A full clause with a contrast follows the gap.
+التعبير هو tend to. == The expression is tend to.
+نقارن بين حالتين متقابلتين. == We compare two opposite cases.
+صيغة حذرة مناسبة للكتابة الأكاديمية. == A careful form that suits academic writing.
+بعد despite نستخدم ing. == After despite, use ing.
+بعد الكلمة جملة كاملة، فنستخدم although. == A full clause follows, so use although.
+بعد may نستخدم أصل الفعل. == After may, use the base form of the verb.
+
+// cleft
+نستخدم It is … that أو It was … who لإبراز جزء واحد من الجملة. == Use It is … that or It was … who to highlight one part of the sentence.
+نبدأ بـ What … is لإبراز الفعل أو الحاجة. == Start with What … is to highlight the action or the need.
+يبقى زمن الجملة الأصلية كما هو. == The tense of the original sentence stays the same.
+نستخدم that بعد الجزء المُبرَز. == Use that after the highlighted part.
+كلمة What تعني الشيء الذي. == What means the thing that.
+الفعل يتبع teachers وهو جمع. == The verb follows teachers, which is plural.
+نبدأ بـ It لإبراز الفاعل. == Start with It to highlight the subject.
+بعد all I want نستخدم is. == After all I want, use is.
+الجملة في الماضي، فنستخدم was. == The sentence is in the past, so use was.
+نبدأ بـ What لإبراز السبب. == Start with What to highlight the reason.
+نُبرز وقت الفهم بـ It was only when. == Highlight the moment of understanding with It was only when.
+المقصود شيء واحد، فنستخدم is. == It means one thing, so use is.
+كلمة Sara لشخص، فنستخدم who أو that. == Sara is a person, so use who or that.
+
+// subjunctive
+بعد suggest وinsist وrecommend وit is vital that نستخدم أصل الفعل مع كل الضمائر. == After suggest, insist, recommend and it is vital that, use the base form with every subject.
+للنفي نضع not قبل الفعل بلا do. == For the negative, put not before the verb, without do.
+تعبيرات مثل it's time وwould rather تأخذ الماضي عن الحاضر. == Expressions such as it's time and would rather take the past to talk about the present.
+بعد recommend that نستخدم أصل الفعل بلا s. == After recommend that, use the base form without s.
+بعد it is essential that نستخدم be. == After it is essential that, use be.
+بعد would rather مع فاعل آخر نستخدم الماضي. == After would rather with a different subject, use the past.
+أصل الفعل مع he بلا s. == The base form with he, without s.
+بعد it's high time نستخدم الماضي. == After it's high time, use the past.
+مجهول بصيغة be مع التصريف الثالث. == The passive with be and the past participle.
+نضع not قبل be مباشرة. == Put not right before be.
+بعد suggested that نستخدم أصل الفعل. == After suggested that, use the base form of the verb.
+بعد requested that لا نضيف s. == After requested that, do not add s.
+التعبير الثابت هو if need be. == The fixed expression is if need be.
+
+// ellipsis
+نستخدم so وnor وneither مع قلب الترتيب لتجنّب التكرار. == Use so, nor and neither with a changed word order to avoid repeating.
+do so تحلّ محل فعل سبق ذكره في الأسلوب الرسمي. == Do so replaces a verb already mentioned, in formal style.
+that وthose وone تحلّ محل اسم سبق ذكره. == That, those and one replace a noun already mentioned.
+الجملة منفية، فنستخدم neither أو nor. == The sentence is negative, so use neither or nor.
+كلمة those تحلّ محل results وهي جمع. == Those replaces results, which is plural.
+تعبير do so يغني عن تكرار resign. == Do so saves you from repeating resign.
+نقول I hope so أو I hope not. == Say I hope so or I hope not.
+نكرّر الفعل المساعد نفسه. == Repeat the same helping verb.
+كلمة one تحلّ محل car. == One replaces car.
+بعد nor نقدّم did. == After nor, put did before the subject.
+حذفنا it is بعد if. == We dropped it is after if.
+الفعل like في المضارع، فالمساعد هو does. == Like is in the present, so the helping verb is does.
+كلمة population مفرد، فنستخدم that. == Population is singular, so use that.
+
+// precise
+بعض الكلمات تتلازم: reach a conclusion، وraise a question. == Some words go together: reach a conclusion, raise a question.
+حروف الجر بعد الصفات والأسماء تُحفظ مع الكلمة. == Learn the preposition that follows an adjective or noun together with the word.
+في الاختبارات ترفع المتلازمات الصحيحة درجة الكتابة أكثر من الكلمات النادرة. == In tests, correct collocations raise your writing score more than rare words do.
+المتلازمة هي raise a question. == The collocation is raise a question.
+الصفة consistent تأخذ with. == Consistent takes with.
+المتلازمة هي cause damage. == The collocation is cause damage.
+المتلازمة هي make a decision. == The collocation is make a decision.
+الصفة prone تأخذ to. == Prone takes to.
+الاسم rise يأخذ in. == The noun rise takes in.
+المتلازمة هي play a role. == The collocation is play a role.
+تعبير رسمي للتأكيد على الأهمية. == A formal expression that stresses importance.
+المتلازمة هي make a mistake. == The collocation is make a mistake.
+الفعل result يأخذ in للنتيجة. == The verb result takes in for the outcome.

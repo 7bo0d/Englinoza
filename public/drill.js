@@ -5,6 +5,8 @@ const drill=(()=>{
  const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!=null)el.textContent=text;return el}
  const latin=t=>!/[\u0600-\u06ff]/.test(t)
  const mark=(el,t)=>{if(latin(t)){el.dir='ltr';el.lang='en'}else el.dir='rtl';return el}
+ // Words and exercises are never translated, whatever the language of the site.
+ const raw=(el,t)=>{mark(el,t).translate=false;return el}
  let press=null
  document.addEventListener('keydown',e=>{
   if(!press||e.repeat||!lab.open||$('voiceDialog').open||!document.querySelector('.drill'))return
@@ -32,11 +34,11 @@ const drill=(()=>{
   const show=()=>{
    press=null
    if(i>=items.length||until&&Date.now()>=until)return done(marks,items)
-   const it=items[i]
+   const it=items[i],own=it.key?raw:mark
    page(title,'<div class="drill"><div class="drillHead"><bdi>'+(i+1)+' / '+items.length+'</bdi><progress max="'+items.length+'" value="'+i+'"></progress><b id="drillClock" dir="ltr"></b></div><p class="ask"></p><div class="drillQ"></div><div class="drillBox"></div><div id="drillMsg" role="status"></div></div>')
    const root=lab.querySelector('.drill'),box=root.querySelector('.drillBox'),q=root.querySelector('.drillQ'),msg=$('drillMsg')
    root.querySelector('.ask').textContent=it.ask||''
-   if(it.q&&it.kind!=='spot')mark(q,it.q).textContent=it.q
+   if(it.q&&it.kind!=='spot')own(q,it.q).textContent=it.q
    if(it.speak){const b=speaker(it.speak,'اسمع مرّة ثانية');root.insertBefore(b,box);narrator.speak(it.speak,()=>{b.textContent='الصوت غير متاح. اضغط «تخطّي».'})}
    let over=false,stop=()=>{}
    function settle(ok,given,after){
@@ -53,7 +55,7 @@ const drill=(()=>{
     box.querySelectorAll('button,input').forEach(b=>b.disabled=true)
     msg.className=ok?'good':'bad'
     msg.append(node('b','',ok?(it.cleared?'أتقنته! خرج من قائمة أخطائك':'إجابة صحيحة'):given===undefined?'انتهى الوقت':ok===null?'تم التخطّي':'ليست صحيحة'))
-    if(!ok){const p=node('p','','الجواب ');p.append(mark(node('bdi','',it.show||it.a),it.show||it.a));msg.append(p)}
+    if(!ok){const p=node('p','','الجواب ');p.append(own(node('bdi','',it.show||it.a),it.show||it.a));msg.append(p)}
     if(it.note)msg.append(node('p','',it.note))
     const next=action(i+1===items.length?'النتيجة':'التالي',()=>{i++;show()},'primary',msg)
     next.focus({preventScroll:true})
@@ -62,7 +64,7 @@ const drill=(()=>{
    if(it.kind==='choice'){
     const opts=it.fixed?it.opts:shuffle(it.opts)
     box.classList.add('choices')
-    opts.forEach(o=>{const b=mark(node('button','',o),o);b.onclick=()=>settle(o===it.a,o,()=>{for(const x of box.children){if(x.textContent===it.a)x.className='yes';else if(x===b)x.className='no'}});box.append(b)})
+    opts.forEach(o=>{const b=own(node('button','',o),o);b.onclick=()=>settle(o===it.a,o,()=>[...box.children].forEach((x,k)=>{if(opts[k]===it.a)x.className='yes';else if(x===b)x.className='no'}));box.append(b)})
     press=e=>{if(/^[1-4]$/.test(e.key))box.children[e.key-1]?.click()}
    }
    if(it.kind==='type'){
@@ -121,9 +123,9 @@ const drill=(()=>{
   const wrong=items.filter((it,k)=>!marks[k])
   if(wrong.length){
    const list=$('missed');list.className='penList';list.append(node('h3','','راجع هذه الإجابات'))
-   for(const it of wrong){const row=node('p');row.append(mark(node('bdi','',it.q||it.speak||''),it.q||it.speak||''),' ← ',mark(node('b','',it.show||it.a),it.show||it.a));list.append(row)}
+   for(const it of wrong){const own=it.key?raw:mark,row=node('p');row.append(own(node('bdi','',it.q||it.speak||''),it.q||it.speak||''),' ← ',own(node('b','',it.show||it.a),it.show||it.a));list.append(row)}
   }
   return right
  }
- return {run,result,canon,node,mark,countdown,clock,speaker,setKeys:fn=>{press=fn}}
+ return {run,result,canon,node,mark,raw,countdown,clock,speaker,setKeys:fn=>{press=fn}}
 })()

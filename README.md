@@ -17,6 +17,20 @@ WordHop is a free website for Arabic speakers who are learning English. It runs 
 
 The site also works offline after the first visit, and has a dark mode.
 
+## Site language
+
+The language button in the header offers three choices:
+
+| Choice | Buttons and instructions | Explanations |
+| --- | --- | --- |
+| العربية (default) | Arabic | Arabic |
+| English + شرح عربي | English | Arabic |
+| English only | English | English |
+
+In both English choices, pages with explanations also have a button that switches those explanations between Arabic and English on the spot.
+
+Word meanings and the questions in games and tests are the same in every language. Changing the language does not affect saved progress.
+
 ## Test preparation
 
 The `/det/` section follows the order, timing and scoring scale of the real test.
@@ -59,6 +73,7 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 | Path | Purpose |
 | --- | --- |
 | `public/` | Pages, styles, fonts, images and all browser code |
+| `lang/` | English texts of the site, and the code that shows them |
 | `netlify/functions/`, `netlify/shared/` | Server code |
 | `build.mjs` | Build script |
 | `netlify.toml` | Build, headers and functions settings |
@@ -77,6 +92,7 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 | `mistakes.js`, `awards.js`, `players.js` | Mistakes, certificates and public profiles |
 | `plus.js`, `keep.js`, `backup.js` | Progress records, the second copy in IndexedDB, and backup files |
 | `cloud.js`, `profile.js` | Device linking and player names |
+| `lang.js` | Language button and its dialog |
 | `sw.js` | Offline support |
 
 ### Test preparation files
@@ -95,6 +111,23 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 ## Adding content
 
 **Add new words and exercises at the end of their lists only.** Saved rounds and mistakes refer to items by position, so inserting, removing or reordering items would change what players have already saved.
+
+## Translating the site
+
+The pages and scripts in `public/` are written in Arabic. Their English is kept in `lang/`, one text per line, as `Arabic == English`:
+
+- `ui*.txt` holds buttons, titles and instructions, which are English in both English choices.
+- `notes*.txt` holds explanations, which stay Arabic in "English + شرح عربي".
+
+In a line, `{}` stands for a part that changes, `[day|days]` picks the singular or plural for the number before it, and `-` hides a text that English readers do not need, such as the translation of an English sentence.
+
+After you add or change an Arabic text, add its English and run:
+
+```sh
+npm run check:lang
+```
+
+It lists every text that has no English yet. A missing text does not break the site: it is shown in Arabic. The build puts all the texts in `dist/en.js`, which only visitors who chose English download.
 
 ## How progress is saved
 

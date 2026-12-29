@@ -67,10 +67,10 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
   if(list.length>ready.length)action('تدرّب على كل الأخطاء',()=>review(list,filter),'',$('acts'))
   const host=$('missList')
   for(const r of list.sort((a,b)=>b.at-a.at).slice(0,60)){
-   const el=drill.node('div','missRow'),q=drill.mark(drill.node('b','',r.it.q),r.it.q)
+   const el=drill.node('div','missRow'),q=drill.raw(drill.node('b','',r.it.q),r.it.q)
    el.append(q)
-   const a=drill.node('p','','الصحيح ');a.append(drill.mark(drill.node('bdi','ok',r.it.show||r.it.a),r.it.show||r.it.a));el.append(a)
-   if(r.g){const g=drill.node('p','','إجابتك ');g.append(drill.mark(drill.node('bdi','bad',r.g),r.g));el.append(g)}
+   const a=drill.node('p','','الصحيح ');a.append(drill.raw(drill.node('bdi','ok',r.it.show||r.it.a),r.it.show||r.it.a));el.append(a)
+   if(r.g){const g=drill.node('p','','إجابتك ');g.append(drill.raw(drill.node('bdi','bad',r.g),r.g));el.append(g)}
    const wait=r.due-day()
    el.append(drill.node('span','note',kinds[r.key[0]]+' • أخطأت '+r.n+(r.n===1?' مرّة':' مرّات')+' • أتقنت '+r.ok+'/3 • '+(wait<=0?'اليوم':wait===1?'غداً':'بعد '+wait+' أيام')))
    host.append(el)

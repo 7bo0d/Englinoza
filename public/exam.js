@@ -68,14 +68,14 @@ const exam=(()=>{
   for(const x of plan){const [t,sub,to]=planRow(x),ok=doneToday(x),a=button($('plan'),to,'planRow'+(ok?' done':''));a.append(node('i','',ok?'✓':''),node('b','',t),node('span','',sub))}
   for(const k in skillNames){
    const grid=node('div','grid');$('tasks').append(node('h3','',skillNames[k]),grid)
-   for(const id of ids.filter(id=>T[id][2]===k)){const r=stats(id),m=tier(id),b=button(grid,link(id),'taskCard t'+m),en=node('b','',T[id][0]);en.dir='ltr';b.append(node('i','',medal[m]),en,node('span','',T[id][1]),node('small','',r.n?'تقديرك '+scale(recent(id))+' • '+ar(r.n)+' تدريب':facts[id][0]))}
+   for(const id of ids.filter(id=>T[id][2]===k)){const r=stats(id),m=tier(id),b=button(grid,link(id),'taskCard t'+m),en=node('b','official',T[id][0]);en.dir='ltr';b.append(node('i','',medal[m]),en,node('span','',T[id][1]),node('small','',r.n?'تقديرك '+scale(recent(id))+' • '+ar(r.n)+' تدريب':facts[id][0]))}
   }
   for(const [icon,t,to] of [['📘','دليل الاختبار والدرجات','guide'],['💬','بنك العبارات','kit'],['🚦','مسموح أم ممنوع؟','rules'],['🧮','حاسبة الدرجة','calc'],['🎧','فحص الصوت والمايك','check'],['📊','تقرير آخر اختبار','result']]){if(to==='result'&&!me.lastExam)continue;const a=button($('tools'),link(to),'taskCard');a.append(node('i','',icon),node('b','',t))}
   for(const [t,n,g,to] of roadmap()){const a=button($('road'),to,n>=g?'step done':'step'),bar=node('progress');bar.max=g;bar.value=n;a.append(node('span','',(n>=g?'✓ ':'')+t),node('bdi','',n+' / '+g),bar)}
  }
  function intro(id){
   const [time,amount,adaptive,score,what]=facts[id],c=coach.types[id],r=stats(id),m=tier(id)
-  page(T[id][1],'<div class="tag" dir="ltr">'+T[id][0]+'</div><p>'+what+'</p><div class="facts"><span>⏱ '+time+'</span><span>'+amount+'</span><span>'+(adaptive?'يتكيّف مع مستواك':'غير متكيّف')+'</span><span>يؤثر على '+score+'</span></div><div id="acts"></div><h3>خطة الحل خطوة بخطوة</h3><ol class="plan"></ol><h3>أخطاء تخسّرك الدرجات</h3><ul class="rules traps"></ul><p class="note"><b>كيف يُصحَّح؟</b> '+c.graded+'</p>')
+  page(T[id][1],'<div class="tag official" dir="ltr">'+T[id][0]+'</div><p>'+what+'</p><div class="facts"><span>⏱ '+time+'</span><span>'+amount+'</span><span>'+(adaptive?'يتكيّف مع مستواك':'غير متكيّف')+'</span><span>يؤثر على '+score+'</span></div><div id="acts"></div><h3>خطة الحل خطوة بخطوة</h3><ol class="plan"></ol><h3>أخطاء تخسّرك الدرجات</h3><ul class="rules traps"></ul><p class="note"><b>كيف يُصحَّح؟</b> '+c.graded+'</p>')
   for(const [when,text] of c.steps){const li=node('li');li.append(node('b','',when),node('span','',text));lab.querySelector('.plan').append(li)}
   for(const t of c.traps)lab.querySelector('.traps').append(node('li','',t))
   action('ابدأ التدريب',()=>practice(id),'primary',$('acts'))
@@ -175,7 +175,7 @@ const exam=(()=>{
   // Tasks of one group follow each other without a pause, as in the real test.
   if(last&&phase(last)===phase(t)&&(last===t||['dictation','cloze'].includes(t)))return begin()
   const [time,,,,what]=facts[t]
-  page(kind==='exam'?'الاختبار الكامل':'الاختبار السريع','<div class="stages"></div><div class="tag" dir="ltr">'+T[t][0]+'</div><h3>'+T[t][1]+'</h3><p>'+what+'</p><p class="note">⏱ '+time+' • الجزء '+ar(i+1)+' من '+ar(plan.length)+'</p>')
+  page(kind==='exam'?'الاختبار الكامل':'الاختبار السريع','<div class="stages"></div><div class="tag official" dir="ltr">'+T[t][0]+'</div><h3>'+T[t][1]+'</h3><p>'+what+'</p><p class="note">⏱ '+time+' • الجزء '+ar(i+1)+' من '+ar(plan.length)+'</p>')
   phases.forEach(([n,types],x)=>{if(plan.some(y=>types.includes(y.t)))lab.querySelector('.stages').append(node('span',x<phase(t)?'past':x===phase(t)?'now':'',n))})
   action('ابدأ',begin,'primary').focus({preventScroll:true})
   if(T[t][2]==='speaking')action('تخطّي هذا الجزء',()=>{plus.edit(p=>{(p.runs[kind]??=st).parts[k]=null});next(kind,t)})
@@ -223,7 +223,7 @@ const exam=(()=>{
 
  // ---- tools ----
  function guide(){
-  page('دليل الاختبار','<p>مدة الاختبار نحو ساعة: ٥ دقائق للإعداد، ثم نحو ٤٥ دقيقة من الأسئلة المتكيّفة والكتابة والكلام، ثم عيّنتان للكتابة والكلام تُرسلان إلى الجامعات.</p><div class="stages">'+phases.map(([t])=>'<span class="past">'+t+'</span>').join('')+'</div><div class="table"><table><tr><th>النوع</th><th>العدد</th><th>الوقت</th></tr>'+ids.map(id=>'<tr><td><bdi>'+T[id][0]+'</bdi><br>'+T[id][1]+'</td><td>'+facts[id][1]+'</td><td>'+facts[id][0]+'</td></tr>').join('')+'</table></div>'
+  page('دليل الاختبار','<p>مدة الاختبار نحو ساعة: ٥ دقائق للإعداد، ثم نحو ٤٥ دقيقة من الأسئلة المتكيّفة والكتابة والكلام، ثم عيّنتان للكتابة والكلام تُرسلان إلى الجامعات.</p><div class="stages">'+phases.map(([t])=>'<span class="past">'+t+'</span>').join('')+'</div><div class="table"><table><tr><th>النوع</th><th>العدد</th><th>الوقت</th></tr>'+ids.map(id=>'<tr><td><bdi class="official">'+T[id][0]+'</bdi><br>'+T[id][1]+'</td><td>'+facts[id][1]+'</td><td>'+facts[id][0]+'</td></tr>').join('')+'</table></div>'
   +'<h3>كيف يتكيّف الاختبار؟</h3><p>كل جواب صحيح يجلب سؤالاً أصعب، وكل خطأ يجلب أسهل. لذلك لا تقلق إذا صعبت الأسئلة، فهذه علامة جيدة. وتدريباتنا هنا تعمل بالطريقة نفسها.</p>'
   +'<h3>كيف تُحسب الدرجة؟</h3><p>لكل من القراءة والاستماع والكتابة والمحادثة درجة من ١٠ إلى ١٦٠، والدرجة الكلية متوسط الأربع مقرّباً إلى أعلى خمسة. يُصحَّح الكلام والكتابة بمعايير المحتوى والترابط والقواعد والمفردات، ويزيد الكلام بالطلاقة والنطق.</p><div class="table"><table><tr><th>الدرجة</th><th>المستوى</th><th>يقابل IELTS تقريباً</th></tr><tr><td>١٥٥–١٦٠</td><td>C2</td><td>—</td></tr><tr><td>١٤٠</td><td>C1</td><td>٧٫٥</td></tr><tr><td><b>١٣٠</b></td><td><b>بداية C1</b></td><td><b>٧</b></td></tr><tr><td>١٢٠</td><td>B2</td><td>٦٫٥</td></tr><tr><td>١٠٠</td><td>بداية B2</td><td>٥٫٥</td></tr><tr><td>٦٠</td><td>بداية B1</td><td>—</td></tr></table></div>'
   +'<h3>ماذا يعني مستوى ١٣٠؟</h3><ul class="rules"><li>أفكار مطوّرة ومرتبطة بالسؤال، مع أسباب وأمثلة محدّدة.</li><li>تسلسل واضح وروابط متنوّعة في مكانها.</li><li>تراكيب متنوّعة وأخطاء نادرة لا تعيق الفهم.</li><li>مفردات دقيقة ومتلازمات طبيعية، من غير تكلّف.</li><li>كلام مسموع بوقفات طبيعية عند نهاية العبارات.</li></ul>'
