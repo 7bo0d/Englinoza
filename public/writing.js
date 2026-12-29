@@ -58,14 +58,15 @@ The proposal was rejected on purely pragmatic grounds.|رُفض المقترح �
 His remarks were deliberately ambiguous.|كانت ملاحظاته ملتبسة عن قصد.
 The findings challenge a deeply entrenched assumption.|تتحدى النتائج افتراضاً راسخاً بعمق.
 The implications extend far beyond the initial dispute.|تتجاوز التبعات حدود الخلاف الأول بكثير.`.split('\n').map(x=>x.split('|'))
-const lessonsFor=(type,l)=>type==='words'?bank[l]:phrases.slice(l*10,l*10+10)
+const lessonsFor=(type,l)=>type==='examples'?exampleLists[l]:type==='words'?bank[l]:phrases.slice(l*10,l*10+10)
 const normalizeTyped=t=>t.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?،؟؛:…"“”]/g,' ').trim().replace(/\s+/g,' ')
 s.pen??={slots:{},last:null}
 function penHome(){
  page('تدريب الكتابة','<p>اسمع أو اقرأ المعنى، واكتب الجواب بالإنكليزي حتى تنتقل للسؤال التالي. نغضّ النظر عن حالة الأحرف وعلامات الترقيم.</p><p class="note">١٠ نجوم للكلمة و٢٠ للجملة. إعادة المحاولة بعد الخطأ بنصف النجوم، ونسخ الجواب بعد إظهاره للتدريب فقط.</p>')
  const w=s.pen.slots[s.pen.last]
  if(w&&w.i<10)action('تابع '+codes[w.l]+' • '+(w.type==='words'?'كلمات':'جمل')+' • '+(w.i+1)+'/10',penShow,'primary')
- action('كتابة الكلمات • ٢٠٠٠ كلمة',()=>penLevels('words'))
+ action('كتابة الكلمات • ٥٠٠٠ كلمة',()=>penLevels('words'))
+ action('جمل الكلمات الجديدة • ٣٠٠٠ جملة',()=>penLevels('examples'))
  action('كتابة الجمل • ٦٠ جملة',()=>penLevels('sentences'))
  action('ترتيب النجوم',()=>go('/leaderboard/'),'muted')
 }
@@ -74,7 +75,7 @@ function penLevels(type){
  const box=document.createElement('div');box.className='grid';lab.append(box)
  codes.forEach((code,l)=>{
   const key=type+l,prior=s.pen.slots[key]
-  const count=lessonsFor(type,l).length
+  const count=type==='examples'?bank[l].length-originalSizes[l]:lessonsFor(type,l).length
   action(code+' • '+(prior?.i<10?'تابع '+(prior.i+1)+'/10':prior?'جولات مكتملة '+prior.rounds:'ابدأ '+count),()=>{
    let w=prior
    if(!w||w.i===10){
@@ -88,6 +89,18 @@ function penLevels(type){
  action('رجوع',penHome,'muted')
 }
 function penShow(){
+ const item=s.pen.slots[s.pen.last]
+ if(item.type==='examples'&&!exampleLists[item.l]){
+  page('كتابة الجمل','<p id="loadingLines">جارٍ تحميل جمل المستوى…</p>')
+  const node=$('loadingLines')
+  examplesFor(item.l).then(()=>{if(node.isConnected)penShow()}).catch(()=>{
+   if(!node.isConnected)return
+   node.textContent='تحتاج اتصالاً بالإنترنت لتحميل هذا المستوى أول مرة.'
+   action('حاول مرّة ثانية',penShow,'primary')
+  })
+  action('رجوع',penHome)
+  return
+ }
  const w=s.pen.slots[s.pen.last],rows=lessonsFor(w.type,w.l),isWord=w.type==='words'
  if(w.i>=10){
   page('أنهيت جولة الكتابة','<div class="grade">★ '+w.earned+'</div><p>صحيحة من أول محاولة • '+w.perfect+' من 10</p>')
@@ -103,8 +116,13 @@ function penShow(){
  page('كتابة '+(isWord?'الكلمات':'الجمل')+' • '+codes[w.l]+' • '+(w.i+1)+'/10',
  '<progress max="10" value="'+(w.i+Number(!!w.solved))+'"></progress><h3 id="meaning"></h3><div class="pair" id="penActions"></div><div id="model" dir="ltr"></div><form id="writeForm"><label for="typed">اكتب '+(isWord?'الكلمة':'الجملة')+' بالإنكليزي</label><input id="typed" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" maxlength="180" dir="ltr" lang="en" enterkeyhint="done" required><div id="feedback" role="status"></div><button id="checkText" class="primary">تحقّق</button></form><div id="saveNote" class="note"></div>')
  $('meaning').textContent=arabic
+ if(w.type==='examples'){
+  const word=bank[w.l][originalSizes[w.l]+id][0]
+  $('meaning').textContent+=' • '+word
+ }
+ const reviewKey=w.type==='examples'?'w:'+(w.l+3)+':'+(originalSizes[w.l]+id):(isWord?'w:'+(w.l+3):'p:'+w.l)+':'+id
  const input=$('typed'),msg=$('feedback'),btn=$('checkText')
- const showAnswer=()=>{$('model').textContent=answer}
+ const showAnswer=()=>{$('model').textContent=answer;if(isWord)sample(w.l,id,$('writeForm'),true)}
  const saveDraft=()=>{save();$('saveNote').textContent=storageOK?'محفوظ على هذا المتصفح • ★ '+s.score:'الحفظ غير متاح في هذا المتصفح'}
  input.value=w.draft||''
  input.oninput=()=>{w.draft=input.value;msg.textContent='';saveDraft()}
@@ -132,7 +150,7 @@ function penShow(){
  const actual=normalizeTyped(input.value),target=normalizeTyped(answer)
  if(!actual){msg.textContent='اكتب جوابك أولاً.';return}
  if(actual!==target){
-  if(!w.failed)plus.miss((isWord?'w:'+(w.l+3):'p:'+w.l)+':'+id,input.value)
+  if(!w.failed)plus.miss(reviewKey,input.value)
   w.failed=true
   const tokens=actual.split(' '),words=target.split(' ')
   const index=words.findIndex((x,i)=>tokens[i]!==x)
@@ -144,7 +162,7 @@ function penShow(){
  const first=!w.failed&&!w.shown
  if(first)w.perfect++;else w.missed.push(id)
  w.earned+=w.gain;s.score+=w.gain;s.run=first?s.run+1:0
- if(first)plus.hit((isWord?'w:'+(w.l+3):'p:'+w.l)+':'+id)
+ if(first)plus.hit(reviewKey)
  if(!w.shown)plus.event('write')
  logPlay(first);$('points').textContent=s.score
  saveDraft();solved();queueStars()

@@ -38,7 +38,7 @@ let s
 try{s=JSON.parse(localStorage.wordhop)}catch{}
 s??={score:0,run:0,best:[0,0,0]}
 const codes=['A1','A2','B1','B2','C1','C2'],titles=['مبتدئ','أساسي','متوسط','فوق المتوسط','متقدّم','إتقان']
-for(const group of bank)data.push(group.map(([en,ar],i)=>[en,ar,...[3,6,8].map(offset=>group[i-i%10+(i+offset)%10][1])]))
+for(const group of bank)data.push(Array.isArray(group)?group.map(([en,ar],i)=>[en,ar,...[3,6,8].map(offset=>group[i-i%10+(i+offset)%10][1])]):group)
 const day=(time=Date.now())=>Date.parse(new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Baghdad'}).format(time))/86400000
 s.record??={}
 s.slots??={}
@@ -91,6 +91,7 @@ document.querySelector('.track').innerHTML=s.ids.map((id,i)=>'<i class="'+(i>s.i
 $('ask').textContent=['ما معنى هذه الكلمة؟','ما معنى هذه الجملة؟','اختر الكلمة المناسبة'][s.l]||'ما معنى هذه الكلمة؟'
 $('term').textContent=g&&done?row[0].replace('___',row[1]):row[0]
 $('term').parentElement.classList.toggle('long',row[0].length>11)
+sample(s.l-3,s.ids[s.i],$('answers'),done)
 $('answers').innerHTML=''
 s.options.forEach((v,i)=>{
 let b=document.createElement('button')
@@ -154,7 +155,7 @@ function tile(el,html,fn,cls=''){
 let b=document.createElement('button');b.innerHTML=html;b.onclick=fn;b.className=cls;el.append(b)
 }
 function menu(daily=false){
-dialog(daily?'تحدّي اليوم':'مستويات المفردات',daily?'اختَر مستواك لتبدأ تحدّي اليوم. يتجدّد عند منتصف الليل بتوقيت بغداد.':'ألفا كلمة في ٢٠٠ جولة. اختَر مستوى حتى تشوف الجولات.',daily?[['ترتيب اليوم',()=>go('/today/')]]:[])
+dialog(daily?'تحدّي اليوم':'مستويات المفردات',daily?'اختَر مستواك لتبدأ تحدّي اليوم. يتجدّد عند منتصف الليل بتوقيت بغداد.':'٥٠٠٠ كلمة في ٥٠٠ جولة. اختَر مستوى حتى تشوف الجولات.',daily?[['ترتيب اليوم',()=>go('/today/')]]:[])
 let el=grid()
 bank.forEach((g,i)=>{
 let l=i+3,slot=s.slots['daily'+l],count=g.length/10,total=Array.from({length:count},(_,r)=>roundKey(l,r)).filter(k=>k in s.record).length

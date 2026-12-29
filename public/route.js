@@ -66,7 +66,30 @@ function visit(){
   }break
  }
 }
-cloud.listen((remote,here)=>{
+cloud.listen((remote,here,first)=>{
+ // A slow initial pull can finish after the player has opened a question.
+ if(first){
+  const incoming=remote.wordhop
+  if(screenName==='play'){
+   for(const [key,slot] of Object.entries(incoming.slots))if(key!==s.key)s.slots[key]=slot
+   Object.assign(s,{best:incoming.best,record:incoming.record,pen:incoming.pen})
+  }else{
+   const pen=s.pen
+   Object.assign(s,incoming)
+   if(screenName==='writing'){
+    for(const [key,slot] of Object.entries(incoming.pen.slots))if(key!==pen.last)pen.slots[key]=slot
+    s.pen=pen
+   }
+  }
+  here.wordhop=structuredClone(s)
+  here.whRead1=remote.whRead1
+  here.wordhopTest=remote.wordhopTest
+  if(screenName==='home'){
+   $('homeQuests').replaceChildren()
+   $('resume').href='/play/'
+   visit()
+  }
+ }
  here.whVoice=remote.whVoice??null
  s.score=here.wordhop.score=remote.wordhop.score
  here.whPlus=remote.whPlus

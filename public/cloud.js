@@ -138,15 +138,16 @@ const cloud=(()=>{
    }
    const now=snapshot()
    if(!eq(now,local)){m.base=local;localStorage.setItem(meta,json(m));again=true;return}
-   if(first||!live){
+   if((first&&!started)||!live){
     m.base=merged
     install(merged,m)
    }else{
     // Keep an in-progress question intact. Other slots are pulled at the next navigation.
-    live(merged,local)
+    live(merged,local,first)
     m.base=local
     install(local,m)
    }
+   if(first)try{sessionStorage.whPull=String(Date.now())}catch{}
    info('تمت المزامنة • '+new Date().toLocaleTimeString('ar-IQ',{hour:'2-digit',minute:'2-digit'}))
    return
   }
@@ -174,17 +175,20 @@ const cloud=(()=>{
    setInterval(()=>{if(!document.hidden)run()},35000)
    window.addEventListener('storage',e=>{if(e.key===meta&&(!e.newValue||e.oldValue&&JSON.parse(e.oldValue).code!==JSON.parse(e.newValue).code))location.reload()})
  }
+ let started=false
  function boot(start){
   try{active=!!get(meta)}catch{}
   const begin=()=>{
-   start()
+   started=true;start()
    if(!active||paused)return
    watch()
   }
   if(active){
-   const el=document.createElement('div')
-   el.className='syncBanner';el.textContent='جارٍ تحميل تقدّمك…';document.body.append(el)
-   run(true).finally(()=>{el.remove();begin()})
+   // Reuse a recent successful pull while switching pages. Never hold the UI for a slow server.
+   let fresh=false
+   try{fresh=Date.now()-Number(sessionStorage.whPull||0)<12000}catch{}
+   if(fresh){begin();dirty();return}
+   Promise.race([run(true),new Promise(done=>setTimeout(done,250))]).then(begin)
   }else begin()
  }
  function panel(game,log,name){

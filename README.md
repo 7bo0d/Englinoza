@@ -6,7 +6,7 @@ WordHop is a free website for Arabic speakers who are learning English. It runs 
 
 ## What is inside
 
-- **Vocabulary**: 2,000 words from A1 to C2, played in rounds of ten.
+- **Vocabulary**: 5,000 words from A1 to C2, played in rounds of ten.
 - **Grammar**: 24 topics with 240 exercises.
 - **Challenge games**: 8 games with medals.
 - **Duolingo English Test preparation**: practice for 13 task types, plus full and quick practice tests.
@@ -113,3 +113,7 @@ If you publish your own copy, change the site address, page links, `sitemap.xml`
 ## Credits
 
 Designed by Abdallah Alobaidy · [@7bo0d](https://www.instagram.com/7bo0d/)
+
+## Vocabulary update
+
+The existing 2,000 entries remain in place. Each of the 3,000 additional entries has a bilingual example in public/examples. The practice levels are approximate. See [vocabulary sources and licensing](public/examples/sources.txt) and [Tatoeba sentence credits](public/examples/credits.txt).

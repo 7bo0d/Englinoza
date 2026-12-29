@@ -1,7 +1,7 @@
 @font-face{font-family:Tajawal;font-weight:500;src:url('/fonts/tajawal-arabic-500-normal.woff2') format('woff2');font-display:swap}
 @font-face{font-family:Tajawal;font-weight:700;src:url('/fonts/tajawal-arabic-700-normal.woff2') format('woff2');font-display:swap}
 @font-face{font-family:Tajawal;font-weight:800;src:url('/fonts/tajawal-arabic-800-normal.woff2') format('woff2');font-display:swap}
-*{box-sizing:border-box}
+html{background:var(--canvas)}*{box-sizing:border-box}
 :root{--paper:white;--canvas:#f5f7fc;--ink:#182344;--sub:#65708b;--line:#e3e7f1;--brand:#504bda;--soft:#eeedff;--shadow:0 4px 14px #25387d06}
 .dark{color-scheme:dark;--paper:#1c2540;--canvas:#10172b;--ink:#f5f7ff;--sub:#b5c2dd;--line:#313d5a;--brand:#b4afff;--soft:#333461}
 body{margin:0;background:var(--canvas);color:var(--ink);font:500 17px/1.55 Tajawal,Arial,sans-serif}
@@ -234,3 +234,7 @@ a.starRow,a.entry{color:var(--ink)}a.entry{display:block}a.starRow:hover,a.entry
 .passage p{color:var(--ink)}.stack{display:block!important}.split>.choices{margin-top:0;align-content:start}.det .ask[dir=ltr]{font:700 18px/1.5 Arial;color:var(--ink)}
 .talked{text-align:left}.talked small{color:var(--sub)}
 #lab .self input,#lab .self label>input{display:inline-block;width:18px;height:18px;margin:0;margin-inline-end:10px;vertical-align:middle;transform:none}.stack>button{width:100%}.split:has(>.choices:empty){display:block}
+#contextExample:not(:empty){margin:12px auto 18px;background:var(--soft);padding:14px;border-radius:15px;font-size:16px}
+#contextExample [lang=en]{font:600 18px/1.5 Arial;margin-bottom:4px}
+#contextExample button{padding:6px 14px;background:var(--paper);color:var(--brand);margin:8px 0 0;font-size:15px}
+#contextExample mark{padding:1px 3px;border-radius:4px;background:#ffe68c;color:#332746}

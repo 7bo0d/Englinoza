@@ -46,7 +46,7 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
   if(type==='y')return games.item(key)
  }
  const rows=()=>Object.entries(plus.read().miss).map(([key,m])=>({key,...m,it:item(key,m.ok)})).filter(r=>r.it)
- const due=()=>rows().filter(r=>r.due<=day()).length
+ const due=()=>Object.values(plus.read().miss).filter(r=>r.due<=day()).length
  function tabs(now){
   const box=drill.node('div');box.id='tabs'
   lab.querySelector('nav').after(box)

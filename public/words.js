@@ -38,6 +38,33 @@ jump يقفز|dance يرقص|sing يغنّي|draw يرسم|wash يغسل|push ي
 laugh يضحك|cry يبكي|talk يتحدّث|tell يخبر|say يقول|call يتصل|show يُري|find يجد|lose يفقد|put يضع
 live يعيش|like يُعجَب بـ|think يفكّر|look ينظر|watch يشاهد|wait ينتظر|start يبدأ|stop يتوقّف|finish ينهي|turn ينعطف
 here هنا|there هناك|near قريب|far بعيد|under تحت|behind خلف|between بين|above فوق|up إلى الأعلى|down إلى الأسفل
+life حياة|real حقيقي|hole حفرة|not لا|set مجموعة|bath حمّام|reading قراءة|place مكان|time وقت|very جداً
+yet حتى الآن|greet يحيّي|truck شاحنة|sailor بحّار|painting لوحة فنية|album ألبوم|top قمّة|card بطاقة|spy جاسوس|discuss يناقش
+baseball بيسبول|end نهاية|best الأفضل|still ما زال|how كيف|study يدرس|out خارجاً|notebook دفتر|true صحيح|fairy جنية
+get يحصل على|world عالم|away بعيداً|spell يتهجّى|exciting مثير|ruler مسطرة|both كلاهما|age عمر|favorite مفضّل|cookie بسكويت
+correct صحيح|thanks شكراً|cute لطيف|section قسم|try يحاول|cap قبعة|culture ثقافة|glad مسرور|too أيضاً|excellent ممتاز
+much كثير|excuse عذر|below أسفل|kid طفل|grammar قواعد اللغة|camp مخيّم|reporter مراسل|telephone هاتف|video فيديو|concert حفلة موسيقية
+once مرة|role دور|ideal مثالي|moment لحظة|copy نسخة|spot بقعة|rule قاعدة|contest مسابقة|couch أريكة|fight شجار
+mean يعني|idea فكرة|bookstore مكتبة لبيع الكتب|introduce يعرّف|pool مسبح|note ملاحظة|interested مهتم|prince أمير|math رياضيات|ago منذ
+broken مكسور|case حالة|pick يختار|cloudy غائم|sunny مشمس|activity نشاط|shake يهزّ|post بريد|difference فرق|luck حظ
+foreigner شخص أجنبي|use يستخدم|present هدية|off إطفاء|following التالي|everyday يومي|false خاطئ|pants بنطال|become يصبح|science علم
+kick يركل|sir سيدي|handsome وسيم|problem مشكلة|also أيضاً|piano بيانو|pretty جميل|rat جرذ|ship سفينة|home منزل
+important مهم|lady سيدة|yes نعم|vase مزهرية|breathe يتنفس|drama دراما|topic موضوع|garbage قمامة|guitar غيتار|tonight الليلة
+paint طلاء|writer كاتب|action فعل|cartoon رسوم متحركة|code رمز|board لوحة|cover غطاء|airplane طائرة|vacation عطلة|college كلية
+straight مستقيم|guy شاب|princess أميرة|self الذات|ghost شبح|fair عادل|point نقطة|bell جرس|seat مقعد|article مقال
+when متى|better أفضل|shopping تسوّق|job وظيفة|sight بصر|pray يصلّي|volleyball كرة الطائرة|matter أمر|little قليل|flag علم
+awake مستيقظ|feeling شعور|stay يبقى|where أين|sport رياضة|personal شخصي|sale بيع|taxi سيارة أجرة|event حدث|leader قائد
+party حفلة|news أخبار|fun مرح|side جانب|wake يستيقظ|gold ذهب|saw منشار|type نوع|clothes ملابس|collection مجموعة
+large كبير|let يسمح|birth ولادة|period فترة|classroom صف دراسي|subway مترو الأنفاق|super رائع|interesting مثير للاهتمام|bat خفّاش|temple معبد
+store متجر|about حول|ground أرض|football كرة القدم|along بمحاذاة|grow ينمو|shower استحمام|just فقط|owner مالك|fishing صيد السمك
+magazine مجلة|closed مغلق|officer ضابط|movie فيلم|either أحد الاثنين|sure متأكد|living عيش|vote يصوّت|bucket دلو|opera أوبرا
+hall قاعة|site موقع|smart ذكي|reader قارئ|difficult صعب|dig يحفر|celebration احتفال|lucky محظوظ|mind عقل|feed يطعم
+sign إشارة|then ثمّ|trousers سروال|sorry آسف|email بريد إلكتروني|step خطوة|future مستقبل|well جيداً|cut يقطع|pop بوب
+wish يتمنّى|cream كريمة|dollar دولار|welcome أهلاً|wonderful رائع|middle وسط|way طريق|dictionary قاموس|doll دمية|wear يرتدي
+mobile متنقل|please من فضلك|front أمام|picnic نزهة|program برنامج|toilet مرحاض|dear عزيز|why لماذا|rose وردة|bottom قاع
+technology تقنية|lot الكثير|suggestion اقتراح|art فن|care عناية|past الماضي|rainy ممطر|sentence جملة|homework واجب منزلي|glasses نظارات
+pleasure متعة|partner شريك|gray رمادي|thing شيء|dancing رقص|band فرقة|enjoy يستمتع|file ملف|mail بريد|speech خطاب
+peace سلام|add يضيف|focus تركيز|thank يشكر|history تاريخ|hurry يسرع|soccer كرة القدم|really حقاً|begin يبدأ|strange غريب
 A2
 shirt قميص|jacket سترة|skirt تنّورة|dress فستان|coat معطف|sock جورب|shoe حذاء|hat قبعة|belt حزام|scarf وشاح
 pocket جيب|glove قفّاز|umbrella مظلة|suitcase حقيبة سفر|wallet محفظة نقود|ticket تذكرة|passport جواز سفر|map خريطة|journey رحلة|flight رحلة جوية
@@ -75,6 +102,59 @@ bring يجلب|keep يُبقي|break يكسر|build يبني|teach يعلّم|ho
 follow يتبع|lead يقود مجموعة|travel يسافر|pack يحزم الأمتعة|rent يستأجر|order يطلب|taste يتذوّق|smell يشمّ|touch يلمس|feel يشعر
 win يفوز|hurt يؤلم|enter يدخل|check يتفقّد|change يغيّر|share يشارك غيره|join ينضمّ|dream يحلم|hate يكره|guess يخمّن
 already بالفعل سابقاً|almost تقريباً|maybe ربما|only فقط|even حتى|enough كافٍ|else آخر غيره|abroad خارج البلد|upstairs في الطابق العلوي|everywhere في كل مكان
+bush شجيرة|shock صدمة|trouble مشكلة|simple بسيط|all كلّ|thought فكرة|base قاعدة|click ينقر|mosque مسجد|being كائن
+twice مرتين|ever في أي وقت|rumor إشاعة|advanced متقدّم|rather بالأحرى|elsewhere في مكان آخر|chance فرصة|original أصلي|magic سحر|sweetheart حبيب
+vocabulary مفردات|widely على نطاق واسع|calendar تقويم|refrigerator ثلاجة|skate يتزلّج|around حول|armed مسلّح|pour يصبّ|paragraph فقرة|human إنسان
+writing كتابة|scientific علمي|double ضعف|trick خدعة|center مركز|uncertain غير متأكّد|dizzy مصاب بالدوار|fighter مقاتل|angrily بغضب|heating تدفئة
+cigarette سيجارة|mystery لغز|regularly بانتظام|competition منافسة|can يستطيع|weight وزن|annoying مزعج|used مستعمل|convenience راحة|across عبر
+divide يقسّم|hockey هوكي|grace رقيّ|expression تعبير|mysterious غامض|curse لعنة|painter رسّام|century قرن|logical منطقي|oak بلوط
+strength قوة|cooking طبخ|bookshop محل كتب|physically جسدياً|brain دماغ|fully بالكامل|grilled مشوي|professional محترف|cheer يشجّع|bit جزء صغير
+hiking مشي في الطبيعة|strongly بقوة|air هواء|perfect مثالي|appointment موعد|importance أهمية|slide ينزلق|playground ملعب|alarm إنذار|position موضع
+apart متباعد|clear واضح|direction اتجاه|harm ضرر|racket مضرب|fried مقلي|shut يغلق|speed سرعة|unhappy تعيس|treasure كنز
+system نظام|recent حديث|response استجابة|control تحكّم|amused مستمتع|wool صوف|situation موقف|remote بعيد|golden ذهبي|regret يندم
+aisle ممر|youth شباب|track مسار|cheque شيك|usual معتاد|request طلب|wooden خشبي|next التالي|common شائع|float يطفو
+target هدف|tone نبرة|fortune ثروة|snack وجبة خفيفة|deal صفقة|quietly بهدوء|slim نحيف|fascinating فاتن|mostly غالباً|act يتصرف
+creative مبدع|chat دردشة|superstar نجم شهير|flour دقيق|principal مدير مدرسة|skating تزلّج|seem يبدو|timetable جدول زمني|mall مركز تسوّق|operate يشغّل
+greatly كثير|spread ينشر|anxious قلق|elderly مسنّ|climbing تسلّق|campus حرم جامعي|angel ملاك|simply ببساطة|friendship صداقة|will إرادة
+disturb يزعج|pleased مسرور|tune لحن|favor معروف|image صورة|regular منتظم|plenty وفرة|burn يحرق|rush يندفع|unfortunately للأسف
+fisherman صياد سمك|camping تخييم|alive حيّ|brand علامة تجارية|cause سبب|extra إضافي|zone منطقة|harmony انسجام|unknown مجهول|sew يخيط
+rate معدّل|count يعدّ|specific محدّد|brilliant لامع|fit مناسب|beginner مبتدئ|spaghetti سباغيتي|quick سريع|episode حلقة|cost تكلفة
+deeply بعمق|semester فصل دراسي|hit يضرب|summary ملخّص|harvest حصاد|apartment شقة|verb فعل|toothache ألم الأسنان|explanation تفسير|exhibition معرض
+unpleasant مزعج|knock يطرق|frightened خائف|script نصّ|highway طريق سريع|fantastic مذهل|scissors مقصّ|gas غاز|somewhere في مكان ما|product منتج
+fairly إلى حدّ ما|sauce صلصة|classic كلاسيكي|bury يدفن|besides بالإضافة إلى|intelligence ذكاء|violin كمان|silently بصمت|adventure مغامرة|horror رعب
+complaint شكوى|rope حبل|runner عدّاء|surprising مفاجئ|unlike بخلاف|plastic بلاستيك|official رسمي|bake يخبز|gentle لطيف|chess شطرنج
+member عضو|level مستوى|indeed بالفعل|search يبحث|grandson حفيد|mood مزاج|release يطلق|impossible مستحيل|heavily بشدّة|supper عشاء
+land أرض|relax يسترخي|harmful ضارّ|gallery معرض فني|correctly بشكل صحيح|sweat عرق|romantic رومانسي|roll يتدحرج|area منطقة|truly حقاً
+hug عناق|contact اتصال|appearance مظهر|argument جدال|possibly ربما|creativity إبداع|drawing رسم|planet كوكب|textbook كتاب مدرسي|maker صانع
+whole كامل|childhood طفولة|director مدير|slowly ببطء|wild بريّ|space فضاء|cheek خدّ|offer عرض|communication تواصل|appropriate مناسب
+bra حمّالة صدر|anyway على أي حال|value قيمة|energetic نشيط|download ينزّل|worse أسوأ|couple زوجان|policewoman شرطية|forward إلى الأمام|pasta معكرونة
+international دولي|captain قبطان|seriously بجدية|admire يعجب بـ|barbecue شواء|receptionist موظف استقبال|fashion موضة|ahead إلى الأمام|dressed مرتدٍ ملابسه|third ثالث
+balloon بالون|silence صمت|truth حقيقة|lock قفل|fault خطأ|strike إضراب|crown تاج|embarrassing محرج|native أصلي|sense إحساس
+helpful مفيد|brake مكبح|chili فلفل حار|web شبكة|kindly بلطف|jewelry مجوهرات|force قوة|countryside الريف|interest اهتمام|badly بشكل سيئ
+bench مقعد طويل|singing غناء|danger خطر|folder مجلد|printer طابعة|beauty جمال|single مفرد|lost ضائع|slice شريحة|clearly بوضوح
+sake لأجل|pity شفقة|curry كاري|condition حالة|unfair غير عادل|given مُعطى|hunter صياد|forever إلى الأبد|net شبكة|description وصف
+cricket كريكت|heat حرارة|symbol رمز|running جري|alright بخير|silver فضة|sunlight ضوء الشمس|fog ضباب|essay مقال|junior أصغر سناً
+loose فضفاض|stranger غريب|pronunciation نطق|latest الأحدث|missing مفقود|certain متأكّد|golf غولف|happiness سعادة|differently بشكل مختلف|notice يلاحظ
+medical طبي|award جائزة|junk خردة|uneasy غير مرتاح|bulb مصباح|fry يقلي|over فوق|sausage نقانق|dust غبار|cab سيارة أجرة
+daily يومي|skiing التزلّج على الثلج|state ولاية|rap راب|fee رسوم|raise يرفع|less أقل|envy يحسد|most معظم|honor شرف
+difficulty صعوبة|rhythm إيقاع|university جامعة|direct مباشر|text نصّ|downtown وسط المدينة|committee لجنة|developed متطوّر|negative سلبي|unnecessary غير ضروري
+musical موسيقي|serve يخدم|tape شريط|consider يأخذ بالحسبان|comic هزلي|attractive جذّاب|bite يعضّ|endangered مهدّد بالانقراض|fancy فاخر|annoy يزعج
+agent وكيل|mark علامة|association جمعية|realize يدرك|license رخصة|happily بسعادة|affair شأن|quality جودة|bug حشرة|automatically تلقائياً
+ruin يفسد|ambition طموح|stomachache ألم المعدة|style أسلوب|error خطأ|chef طاهٍ|independence استقلال|frame إطار|tie ربطة عنق|frightening مخيف
+attention انتباه|doubt شكّ|statement بيان|crowded مزدحم|shot تسديدة|asleep نائم|diary يوميات|freeze يتجمّد|businessman رجل أعمال|powerful قوي
+romance رومانسية|fare أجرة|bay خليج|lover محبّ|wisdom حكمة|astronaut رائد فضاء|peaceful مسالم|agency وكالة|source مصدر|graduate يتخرّج
+liberty حرية|quit يترك|lie يكذب|weekly أسبوعي|policeman شرطي|jam مربّى|final نهائي|hero بطل|drill مثقاب|sunglasses نظارة شمسية
+nation أمّة|load حمولة|intelligent ذكي|seafood مأكولات بحرية|fall يسقط|weigh يزن|scene مشهد|senior أكبر سناً|insect حشرة|quite تماماً
+stuff أشياء|report تقرير|shadow خيال|effect تأثير|chin ذقن|downstairs في الطابق السفلي|actually في الواقع|major رئيسي|speaker متحدث|lifestyle نمط حياة
+belly بطن|upset منزعج|reply يجيب|secretary سكرتير|uncomfortable غير مريح|laziness كسل|someday يوماً ما|trap فخّ|loudly بصوت عالٍ|plural جمع
+retired متقاعد|perfectly بإتقان|blackboard سبورة|statue تمثال|windy عاصف|impress يبهر|inner داخلي|assistant مساعد|south جنوب|ski يتزلّج على الثلج
+pressure ضغط|guard حارس|view منظر|nowadays هذه الأيام|overseas في الخارج|toothbrush فرشاة أسنان|boil يغلي|walking مشي|panic ذعر|credit ائتمان
+bride عروس|editor محرّر|female أنثى|advertising إعلان|dinosaur ديناصور|comb مشط|orphan يتيم|melon شمّام|secret سرّ|tip نصيحة
+beginning بداية|north شمال|roast يشوي|power قوة|ending نهاية|hardly بالكاد|east شرق|easily بسهولة|pile كومة|electric كهربائي
+organized منظّم|perfume عطر|mix يخلط|handbag حقيبة يد|part جزء|production إنتاج|frank صريح|acceptable مقبول|furniture أثاث|anywhere في أي مكان
+confused مرتبك|champagne شمبانيا|anymore بعد الآن|sudden مفاجئ|boiled مسلوق|sleepy نعسان|rob يسرق|chairman رئيس مجلس|suit بدلة|swallow يبتلع
+worst الأسوأ|scream يصرخ|feather ريشة|shampoo شامبو|trade تجارة|dislike لا يحب|violent عنيف|west غرب|diamond ألماس|record سجلّ
+enormous هائل|unhealthy غير صحي|petrol بنزين|national وطني|split يقسّم|shade ظلّ واقٍ|chain سلسلة|kilo كيلوغرام|online عبر الإنترنت|frighten يخيف
 B1
 achieve يحقّق|improve يحسّن|develop يطوّر|increase يزيد|reduce يقلّل|provide يوفّر|require يتطلّب|allow يسمح|avoid يتجنّب|suggest يقترح
 accept يقبل|refuse يرفض|agree يوافق|disagree يختلف بالرأي|promise يَعِد|prefer يفضّل|expect يتوقّع|imagine يتخيّل|believe يعتقد|wonder يتساءل
@@ -112,6 +192,69 @@ educate يثقّف|enable يمكّن|entertain يُسلّي|exchange يتباد�
 obey يطيع|own يمتلك|perform يؤدّي عرضاً|pretend يتظاهر|publish ينشر|reach يبلغ|recognize يتعرّف على|reject يرفض رسمياً|rely يعوّل على|reserve يحجز
 ancient عتيق|average متوسّط|brief وجيز|convenient ملائم|delicious لذيذ|familiar مألوف|fragile سهل الكسر|huge ضخم|impressive مثير للإعجاب|likely مرجّح
 lively مفعم بالحيوية|mild معتدل|miserable بائس|opposite معاكس|plain بسيط|pleasant ممتع|precious نفيس|proper لائق|severe شديد|sharp حادّ
+twin توأم|sunrise شروق|rotten فاسد|athletic رياضي|element عنصر|intend ينوي|guilty مذنب|pump مضخة|architect مهندس معماري|confusing محيّر
+secure آمن|more أكثر|gym صالة رياضة|proposal اقتراح|disappointment خيبة أمل|gorgeous فاتن|strip شريط|encounter يواجه|assignment واجب|absent غائب
+teaching تدريس|reservation حجز|joint مفصل|feast وليمة|comfort راحة|economics علم الاقتصاد|defeat هزيمة|crush يسحق|merchant تاجر|owe يدين لـ
+stuck عالق|amount كمية|tightly بإحكام|monk راهب|battle معركة|attraction جاذبية|minor ثانوي|through عبر|amazing مذهل|safely بأمان
+press يضغط|pure نقيّ|professor أستاذ جامعي|bent منحنٍ|critic ناقد|relative قريب|ridiculous سخيف|inject يحقن|aloud بصوت مسموع|hearing سمع
+grave قبر|scared خائف|emotional عاطفي|beard لحية|rough خشن|nonsense هراء|spiritual روحي|pit حفرة|sickness مرض|silent صامت
+district منطقة|paradise فردوس|stick عصا|construction بناء|bet يراهن|liar كاذب|luxury رفاهية|damaged متضرر|sacred مقدّس|delicate رقيق
+mental عقلي|memorize يحفظ عن ظهر قلب|bravely بشجاعة|exit مخرج|constantly باستمرار|equal متساوٍ|logic منطق|visa تأشيرة|imaginary خيالي|alternative بديل
+desperate يائس|lift يرفع|painful مؤلم|nowhere لا مكان|sympathy تعاطف|interrupt يقاطع|pie فطيرة|countless لا يحصى|physics فيزياء|vehicle مركبة
+fur فراء|household أسرة|priest كاهن|protection حماية|superior متفوّق|mile ميل|poetry شِعر|forehead جبين|pace وتيرة|pattern نمط
+gain يكسب|length طول|buddy رفيق|object شيء|aid مساعدة|shallow ضحل|bull ثور|extinct منقرض|introduction مقدمة|totally تماماً
+fond مولع|actress ممثلة|scratch يخدش|forbidden ممنوع|monster وحش|incredibly بشكل مذهل|rage غضب شديد|spoil يفسد|nearby بالقرب|rubber مطّاط
+miracle معجزة|written مكتوب|diligence اجتهاد|bleed ينزف|ink حبر|tale حكاية|sour حامض|firefighter رجل إطفاء|proof دليل|oxygen أكسجين
+wardrobe خزانة ملابس|sweatshirt كنزة رياضية|silk حرير|series سلسلة|tongue لسان|firmly بثبات|worn بالٍ|phrase عبارة|scholar عالِم|relatively نسبياً
+boxing ملاكمة|link رابط|suppose يفترض|extraordinary استثنائي|rapidly بسرعة|poisonous سامّ|atomic ذري|nuclear نووي|eternal أبدي|pale شاحب
+detective محقّق|regional إقليمي|lay يضع|trail مسار|cabbage ملفوف|nephew ابن الأخ أو الأخت|mineral معدن|mailbox صندوق بريد|oppression قمع|counter منضدة
+talkative ثرثار|disappoint يخيّب الأمل|appreciation تقدير|maintenance صيانة|defend يدافع|cage قفص|haven ملاذ|pond بركة|lab مختبر|surface سطح
+contrary عكس|bare عارٍ|accountant محاسب|vice رذيلة|persuasive مقنع|explosion انفجار|status وضع|innocent بريء|profession مهنة|cliff جرف
+risk مخاطرة|setting إعداد|filter مرشّح|suspect يشتبه|limited محدود|massive ضخم|alphabet أبجدية|dolphin دلفين|giant عملاق|jungle أدغال
+emperor إمبراطور|aside جانباً|comparison مقارنة|damp رطب|fallen ساقط|service خدمة|resort منتجع|herd قطيع|organization منظّمة|working يعمل
+queue طابور|normally عادةً|blog مدوّنة|excitement إثارة|aggressive عدواني|annual سنوي|puppy جرو|basement قبْو|politely بأدب|reception استقبال
+renew يجدّد|barely بالكاد|occasion مناسبة|steel فولاذ|yell يصرخ|intentionally عمداً|wire سلك|excitedly بحماس|curly مجعّد|stuffed محشو
+creator خالق|abundant وفير|surely بالتأكيد|ant نملة|fellow زميل|upper علوي|treat يعامل|classical كلاسيكي|disk قرص|historic تاريخي بارز
+trace أثر|eyesight بصر|handwriting خط اليد|lecture محاضرة|burst ينفجر|option خيار|dating مواعدة|closely عن كثب|fifth خامس|penny بنس
+fetch يجلب|ashamed خجلان|settle يستقر|comment تعليق|hatch يفقس|honesty صدق|crossing عبور|victory انتصار|paid مدفوع|ache وجع
+trash قمامة|balance توازن|entire كامل|nap قيلولة|homeless بلا مأوى|personally شخصياً|tank خزّان|development تطوّر|chemist كيميائي|freezing شديد البرودة
+mud طين|messy فوضوي|apology اعتذار|loud صاخب|collar ياقة|defense دفاع|selfish أناني|currently حالياً|pause توقّف قصير|praise مديح
+unable عاجز|hesitate يتردد|bang دويّ|referee حَكَم|mess فوضى|obviously بوضوح|academy أكاديمية|hang يعلّق|celebrity شخص مشهور|crop محصول
+purse محفظة|bubble فقاعة|impression انطباع|pupil تلميذ|opening افتتاح|admission قبول|hunger جوع|ladder سلّم|stretch يتمدّد|tragic مأساوي
+dirt تراب|sports رياضات|liquid سائل|worth يستحقّ|expense نفقة|turning انعطاف|reduction تخفيض|yoga يوغا|prominent بارز|prosperous مزدهر
+rid يخلّص|careless مهمل|shortage نقص|cell خليّة|shave يحلق|conclusion استنتاج|nationalist قومي|extreme شديد|heal يشفى|philosopher فيلسوف
+allergic لديه حساسية|sneeze يعطس|dare يجرؤ|farther أبعد|whenever كلما|damage ضرر|swollen متورّم|tissue منديل ورقي|remarkable لافت|talented موهوب
+engaged مخطوب|riddle لغز|illegally بشكل غير قانوني|chaos فوضى|sunset غروب|accidentally بالخطأ|recovery تعافٍ|underage قاصر|unite يتّحد|civil مدني
+edge حافة|broad واسع|satisfied راضٍ|mathematics رياضيات|lately مؤخراً|qualified مؤهّل|definitely بالتأكيد|packing حزم الأمتعة|thunder رعد|magical سحري
+various متنوّع|insane مجنون|lorry شاحنة|port ميناء|deaf أصمّ|possibility احتمال|tent خيمة|registration تسجيل رسمي|reward مكافأة|courageous شجاع
+drag يجرّ|properly بشكل صحيح|conservative محافظ|fantasy خيال|useless عديم الفائدة|hanging معلّق|regain يستعيد|term مصطلح|tire إطار عجلة|wax شمع
+volume حجم|flock قطيع|depressed مكتئب|confidence ثقة|bald أصلع|fake مزيّف|absolute مطلق|stunning مذهل|stressed متوتّر|prepared مستعدّ
+terribly للغاية|vegetarian نباتي|housework أعمال منزلية|warning تحذير|shocked مصدوم|universe الكون|biology أحياء|property ملكية|motor محرّك|blind أعمى
+producer منتج|repay يسدّد|crash اصطدام|vacancy شاغر|instructor مدرّب|jar مرطبان|annoyed منزعج|goods بضائع|humor فكاهة|nutritious مغذٍّ
+acquaintance معرفة|straw قشّ|groom عريس|bacon لحم مقدد|surgeon جرّاح|unemployed عاطل عن العمل|scare يخيف|vain مغرور|distant بعيد|unlucky سيئ الحظ
+violently بعنف|butcher جزّار|encyclopedia موسوعة|knit يحبك|mere مجرّد|niece بنت الأخ أو الأخت|examination امتحان|campsite موقع تخييم|update تحديث|dozen دزينة
+trustworthy جدير بالثقة|pub حانة|prove يثبت|incredible لا يصدّق|partial جزئي|intense شديد|traditionally تقليدياً|active نشيط|suspicion شكّ|leading رائد
+assistance مساعدة|sadness حزن|positive إيجابي|empire إمبراطورية|eastern شرقي|graduation تخرّج|fluently بطلاقة|dull مملّ|absolutely تماماً|needle إبرة
+existence وجود|telegram برقية|hut كوخ|astronomer عالم فلك|pot قدر|theft سرقة|designer مصمّم|heater مدفأة|exhausted مرهق|slip ينزلق
+glance لمحة|gratitude امتنان|illness مرض|fluent طليق|jogging هرولة|fountain نافورة|firm شركة|limit حدّ|bracelet سوار|van شاحنة صغيرة
+backpack حقيبة ظهر|cabin كوخ|tropical استوائي|depression اكتئاب|highly للغاية|palm راحة اليد|threatening مهدّد|demonstration مظاهرة|laughter ضحك|parcel طرد
+thankful ممتنّ|flute ناي|switch مفتاح تشغيل|warrior محارب|sorrow أسى|exact دقيق|awesome رائع|forecast توقّع|jazz جاز|investigation تحقيق
+experienced خبير|shocking صادم|academic أكاديمي|directly مباشرة|respect احترام|diaper حفّاضة|valuable ثمين|main رئيسي|safety سلامة|score نتيجة
+bitter مرّ|technique أسلوب|darkness ظلام|concerned معنيّ|anxiety قلق|guilt ذنب|strengthen يقوّي|bunch عنقود|mayor عمدة|location موقع
+volunteer متطوّع|southern جنوبي|educational تعليمي|imitate يقلّد|sleeve كمّ|jealous غيور|weakness ضعف|casual غير رسمي|lottery يانصيب|disgusting مقزّز
+invitation دعوة|formal رسمي|able قادر|definite محدّد|scary مخيف|incident حادثة|cattle ماشية|destination وجهة|least الأقل|loyal وفيّ
+movement حركة|republic جمهورية|pipe أنبوب|terrific رائع|lamb حَمَل|sword سيف|humanity إنسانية|transport نقل|electronic إلكتروني|isolation عزلة
+former سابق|giraffe زرافة|rise يرتفع|rolling متدحرج|advance يتقدم|chief رئيس|adorable محبوب|charm سحر|customs جمارك|iron حديد
+presentation عرض تقديمي|beloved محبوب|residential سكني|tasty لذيذ|soul روح|imagination خيال|discovery اكتشاف|transfer ينقل|hunt يصطاد|ripe ناضج
+documentary فيلم وثائقي|severely بشدّة|blessing نعمة|threat تهديد|total مجموع|admiration إعجاب|leadership قيادة|filling حشوة|tuna تونة|involved مشارك
+handkerchief منديل|union اتحاد|champion بطل|historical متعلق بالتاريخ|diver غوّاص|aim هدف|faithful مخلص|parrot ببغاء|industrial صناعي|assume يفترض
+completely تماماً|presence حضور|poet شاعر|complicated معقّد|fortunate محظوظ|turtle سلحفاة|desire رغبة|spectacular مذهل|breeding تربية|soil تربة
+salesman بائع|growth نموّ|steady ثابت|terrified مذعور|heel كعب|bark ينبح|recording تسجيل|respectable محترم|overnight طوال الليل|hammer مطرقة
+institute معهد|whale حوت|curiosity فضول|swimmer سبّاح|pineapple أناناس|shift وردية|congratulate يهنئ|whistle صفّارة|council مجلس|channel قناة
+concentration تركيز|shortly قريباً|holy مقدّس|literary أدبي|sponsor راعٍ رسمي|ambulance إسعاف|repeatedly مراراً|prayer صلاة|benefit فائدة|photography تصوير
+content محتوى|uncover يكشف|northern شمالي|percent بالمئة|cushion وسادة|logo شعار|entirely كلياً|beast وحش|breath نفَس|healing شفاء
+specialist اختصاصي|mission مهمة|anti مناهض|unexpected غير متوقّع|delighted مسرور|visible مرئي|motorcycle درّاجة نارية|cheerful مبتهج|dishwasher غسالة صحون|numerous عديد
+studio استوديو|parking ركن السيارة|hidden مخفي|strangely بغرابة|basis أساس|worthwhile يستحقّ العناء|burning محترق|tragedy مأساة|stare يحدّق|worthy جدير
 B2
 analyze يحلّل|assess يقيّم|investigate يحقّق في|identify يحدّد الهوية|interpret يفسّر|estimate يقدّر تقريبياً|predict يتنبّأ|conclude يستنتج|justify يبرّر|demonstrate يبيّن عملياً
 establish يؤسّس|maintain يحافظ على|expand يوسّع|adapt يتكيّف|adjust يضبط|transform يحوّل جذرياً|combine يدمج|separate يفصل|remove يزيل|restore يعيد إلى حالته السابقة
@@ -148,6 +291,68 @@ obligation إلزام|organ عضو في الجسم|origin أصل|participant م�
 reputation سمعة|residence مسكن|revolution ثورة|routine روتين يومي|sample عيّنة|sequence تسلسل|species نوع حيّ|statistic إحصائية|survey استبيان|trend اتجاه سائد
 abstract مجرّد غير ملموس|apparent ظاهر|artificial اصطناعي|automatic تلقائي|beneficial نافع|chronic مزمن|commercial تجاري|considerable لا يُستهان به|controversial مثير للجدل|critical بالغ الأهمية
 domestic منزلي|dramatic هائل ومفاجئ|economic اقتصادي|evident جليّ|excessive مفرط|external خارجي|genuine أصيل|harsh قاسٍ|hostile عدائي|internal داخلي
+vague غامض|brass نحاس الأصفر|affect تأثير على|found يؤسّس|backup نسخة احتياطية|betray يخون|improved محسّن|plumber سبّاك|formerly سابقاً|packed مكتظ
+convinced مقتنع|involve إشراك|impolite غير مهذب|bronze برونز|muddy موحل|darling عزيز|deck سطح السفينة|lifeless هامد|privately على انفراد|waterfall شلال
+bikini لباس سباحة من قطعتين|favorable إيجابي|preservation حفظ|wrongly خطأً|furious غاضب جداً|obedience طاعة|fiber ألياف|marble رخام|odd غريب|outskirts أطراف المدينة
+tobacco تبغ|literally حرفياً|settlement تسوية|slope ميل|shed سقيفة|astonishing مذهل|psychological نفسي|attached مرفق|occasionally أحيان|pursuit سعي
+ignorant جاهل|attendance حضور|arithmetic حساب|geography جغرافيا|conscience ضمير|digest يهضم|villa فيلا|biological بيولوجي|annually سنوي|translator مترجم
+dip يغمس|warmth دفء|devoted متفانٍ|arrangement ترتيب|pointless بلا جدوى|unexpectedly بشكل غير متوقّع|depth عمق|planning تخطيط|rainfall هطول الأمطار|radiation إشعاع
+database قاعدة بيانات|pitch طبقة الصوت|engagement خطوبة|emotionally بانفعال|consumption استهلاك|unemployment بطالة|deer أيل|fixed ثابت|sincere مخلص|retail بيع بالتجزئة
+stew يخنة|barley شعير|affordable ميسور التكلفة|elite نخبة|accusation اتهام|sue يقاضي|prescription وصفة الطبية|lengthy طويل|calmly بهدوء|despair يأس
+scan تصوير|minimize تقليل حدّة|servant خادم|fate قدر|prime رئيسي|divided منقسم|jaw فكّ|leisurely على مهل|coma غيبوبة|canal قناة
+representative ممثّل|inhabit يسكن|ultimate نهائي|medication دواء|tourism سياحة|stain بقعة|kangaroo كنغر|testimony شهادة شاهد|magnificent مهيب|cocktail مزيج مشروبات
+coward جبان|faulty معيب|impressed معجب|bully متنمّر|boiling مغلي|management إدارة|tattoo وشم|fireplace موقد|proven مُثبت|loyalty ولاء
+means وسيلة|gambling قمار|foul كريه|shield درع|saving توفير|nuisance مصدر إزعاج|birthplace مسقط الرأس|gaze نظرة|discrimination تمييز|privilege امتياز
+globally عالمياً|terrifying مرعب|desktop سطح المكتب|copper نحاس|browser متصفّح|leopard نمر مرقّط|resume يستأنف|programmer مبرمج|hunting صيد|addict مدمن
+stake حصة|lawn عشب الحديقة|cast طاقم التمثيل|massage تدليك|motivated متحمّس|lung رئة|workshop ورشة|modest متواضع|aircraft طائرة|distribution توزيع
+confusion ارتباك|corridor ممرّ|fierce شرس|lid غطاء|alliance تحالف|flee يفرّ|demanding متطلّب|fabric قماش|constant ثابت|spite حقد
+traitor خائن|irritated متضايق|remains بقايا|federal اتحادي|ecology علم البيئة|console يواسي|relieved مرتاح|naughty مشاغب|determination عزيمة|eyebrow حاجب
+mask قناع|immigration هجرة الوافدة|soaked مبتلّ|worm دودة|continuous متواصلة|workaholic مدمن عمل|briefly بإيجاز|frost صقيع|neither لا هذا ولا ذاك|craftsman حرفيّ
+salon صالون|embassy سفارة|transition انتقال|motivation دافع|internationally دولياً|verse بيت شعري|mine منجم|tolerant متسامح|genius عبقري|humorous فكاهي
+lap حِجر|sail يبحر|stubborn عنيد|suffering معاناة|critically بشكل حرج|route مسار|metric متري|inaccurate غير دقيق|microphone ميكروفون|delete يمسح
+injured مصاب|known معروف|infected مصاب بعدوى|minister وزير|client عميل|soaking غارق بالماء|compassion تعاطف|diarrhea إسهال|media إعلام|boost يعزّز
+wreck حطام|soar يحلّق|invisible غير مرئي|nightclub نادٍ ليلي|positively بإيجابية|crocodile تمساح|that ذلك|haste عجلة|instantly فوراً|genuinely بصدق
+tunnel نفق|reasonable منطقي|assembly تجمّع|windshield زجاج أمامي|frequency تردّد|ballet باليه|judo جودو|drain مصرف مياه|landing هبوط|willing مستعدّ
+statistics إحصائيات|dye صبغة|vast شاسع|grasp يستوعب|loneliness وحدة|anguish كرب|encouragement تشجيع|fiscal مالي|guidance توجيه|hesitation تردّد
+rug بساط|medieval من العصور الوسطى|dense كثيف|sharply بحدّة|stylist خبير تصفيف|scheme خطّة|assemble يجمع|widow أرملة|therapy علاج|toxic سامّ
+dependable موثوق|creek جدول ماء|slam يصفق بقوة|needy محتاج|exaggerate يبالغ|technological تكنولوجي|mercy رحمة|server خادم|barn حظيرة|nerves أعصاب
+weave ينسج|willingly طوعاً|imitation تقليد|ponder يتأمّل|salty مالح|fascinated مفتون|stink رائحة كريهة|inscription نقش|beak منقار|supplier مورّد
+ritual طقس|seldom نادراً|thoroughly تماماً|furiously بغضب شديد|tender رقيق|keen حريص|allowance مخصّص المالي|genetics علم الوراثة|negotiation تفاوض|reckon يظنّ
+nursery حضانة|truthful صادق|mustache شارب|supervisor مشرف|drinkable صالح للشرب|thrilled مسرور جداً|outlive يعيش أطول من|neat مرتّب|chemistry كيمياء|approval موافقة
+unclear غير واضحة|deposit وديعة|elegant أنيق|roommate شريك الغرفة|rewrite يعيد كتابة|discomfort انزعاج|vacant شاغر|fluency طلاقة|tough صعب|rocket صاروخ
+testify يدلي بشهادة|kneel يجثو|decay تسوّس|harmless غير ضار|rival منافس|jury هيئة محلفين|scarcely بالكاد|vanish يختفي|pine صنوبر|backyard فناء خلفي
+revolve يدور|papaya بابايا|physician طبيب|bartender ساقي المشروبات|pad دفتر صغير|overly بإفراط|urgent عاجل|united متّحد|technical تقني|boredom ملل
+civilization حضارة|rearrange يعيد ترتيب|infant رضيع|consent موافقة|motorbike دراجة نارية|tricky صعب ومخادع|parade موكب|vitamin فيتامين|payment دفعة مالية|skip يتخطّى
+accuracy دقة|rebellious متمرّد|relief ارتياح|mama ماما|gap فرق|outback مناطق نائية|shatter يحطّم|arrogant متعجرف|scheduled مقرّر|scent رائحة عطرة
+philosophy فلسفة|outrageous شائن|pottery فخار|hood غطاء رأس|acquisition اكتساب|grip قبضة|lawsuit دعوى قضائية|posh فاخر|lifetime مدى الحياة|hollow أجوف
+geology جيولوجيا|bankruptcy إفلاس|detailed مفصّل|worship عبادة|separately بشكل منفصل|analysis تحليل|trunk جذع|modernize يحدّث|belongings ممتلكات|rack رفّ
+listener مستمع|storage تخزين|inspection معاينة|tense متوتّر|bossy متسلط|specialty تخصص|bitterly بمرارة|hint تلميح|evacuate يخلي|addicted مولع بشدّة
+olive زيتون|adopted متبنّى|identical متطابق|rainbow قوس قزح|wheat قمح|profile ملف شخصي|preparation تحضير|sculpture نحت|diagram رسم التوضيحي|frankly بصراحة
+whiskey ويسكي|penguin بطريق|stepfather زوج الأم|mutton لحم ضأن|tumor ورم|crack شقّ|stepmother زوجة الأب|conference مؤتمر|respected محترم|trial محاكمة
+spare احتياطي|blossom زهر|overlook يطلّ على|passive سلبي|pee يتبوّل|marathon ماراثون|blink يرمش|nightmare كابوس|quarrel شجار|grief حزن عميق
+reflection انعكاس|dated مؤرّخ|descend ينزل|probability احتمالات|liberal ليبرالي|unbearable لا يُحتمل|overthrow يطيح بـ|tackle يعالج|dreamy حالم|bravery شجاعة
+developing نامٍ|risky محفوف بالمخاطر|possessed امتلك|patiently بصبر|steep شديد الانحدار|strategic استراتيجي|rear خلفي|telescope تلسكوب|scenic جميل المنظر|porch شرفة المدخل
+fame شهرة|marketing تسويق|humiliate يهين|bankrupt مفلس|neutral محايد|ease سهولة|animation رسوم المتحركة|insult إهانة|immortal خالد|grim قاتم
+passionate شغوف|bothered منزعج|handicap إعاقة|spice توابل|version نسخة|community مجتمع|hatred كراهية|exquisite بديع|malaria ملاريا|tribe قبيلة
+solar شمسي|originate ينشأ|peel يقشّر|gang عصابة|mass كتلة|till حتى|cheerfully بمرح|endeavor مسعى|caring عطوف|immoral غير أخلاقي
+rebuild إعادة بناء|originally أصلاً|vital حيوي|misfortune سوء حظ|precisely بدقّة|abandoned مهجور|breakdown عطل|ash رماد|significance أهمية|pulse نبض
+liver كبد|socialize يختلط بالناس|revenge انتقام|necessity ضرورة|thorough دقيق|beam شعاع|grand فخم|skeleton هيكل العظمي|donate يتبرّع|priceless لا يقدّر بثمن
+territory إقليم|teamwork عمل الجماعي|moonlight ضوء القمر|spectacle مشهد|laundry غسيل|mansion قصر|costume زيّ|ghetto حي معزول|corruption فساد|reaction ردّ فعل
+unpredictable غير متوقعة|educated متعلّم|trophy كأس فوز|strive يجتهد|angle زاوية|roar زئير|refuge ملجأ|related مرتبط|since منذ|cautious حذر
+trivial تافه|coal فحم|executive تنفيذي|suspicious مريب|scar ندبة|tail ذيل|starving جائع جداً|chop يفرم|carnival كرنفال|peacefully بسلام
+unfamiliar غير مألوف|engineering هندسة|obsession هوس|stock مخزون|cherry كرز|dreadful فظيع|ambassador سفير|universal عالمي|ignorance جهل|tuition رسوم دراسية
+prom حفل مدرسي|exhaustion إنهاك|dose جرعة|enthusiasm حماس|prejudice تحيز|charming ساحر|underneath تحت|flesh لُبّ الثمرة|utter تامّ|petty تافه
+vein وريد|expected متوقّع|bureaucracy بيروقراطية|adore يعشق|engage إشراك|owl بومة|outbreak تفشٍّ|summit قمة|gardener بستاني|proposed مقترح
+division تقسيم|popularity شعبية|carve ينحت|campaign حملة|timely في الوقت المناسب|nerve عصب|width عرض|primary ابتدائي|moving مؤثّر|wit سرعة بديهة
+lousy رديء|wealthy ثري|icon أيقونة|monument نصب التذكاري|percentage نسبة مئوية|mature ناضج|corrupt فاسد|bruise كدمة|chaotic فوضوي|interaction تفاعل
+multiple متعدّد|modem مودم|repetition تكرار|pessimist متشائم|learning تعلّم|pneumonia التهاب رئوي|plus زائد|plague طاعون|pearl لؤلؤة|wink يغمز
+quote يقتبس|scythe منجل|dread رهبة|violate ينتهك|hay تبن|candidate مرشّح|puzzled حائر|punch لكمة|supportive داعم|icy جليدي
+converse يتحادث|secondary ثانوي|trainer مدرّب|reconsider يعيد النظر|walker شخص يمشي|dawn فجر|amplifier مضخّم صوت|helicopter مروحية|bizarre غريب جداً|illuminate إضاءة
+publicly علن|diligent دؤوب|enthusiastic متحمّس|gloomy كئيب|ranger حارس غابة|accurately بصورة دقيقة|definition تعريف|systematic منهجي|basin حوض|outing نزهة
+ecological إيكولوجي|bind يربط|gum علكة|confess يعترف|hardware عتاد|marked واضح|boxer ملاكم|injection حقنة|reef شعاب المرجانية|caravan قافلة
+await ينتظر|faith إيمان|rural ريفي|rosy ورديّ|standstill توقّف تام|growing متزايد|hilarious مضحك جداً|ethnic عرقي|sweep يكنس|destiny مصير
+brag يتباهى|dorm سكن طلابي|flip يقلب|intent نيّة|monthly شهري|regulation تنظيم|tablet لوح|interfere يتدخّل|explosive انفجاري|laptop حاسوب محمول
+master سيّد|realistic واقعي|twisted ملتوي|fighting قتال|hook خطّاف|clothing ملابس|somewhat بعض الشيء|shipping شحن|vinegar خلّ|conservation حفاظ على البيئة
 C1
 allocate يخصّص موارد|implement يضع موضع التنفيذ|coordinate ينسّق|integrate يدمج في منظومة|facilitate يسهّل|optimize يحسّن لأقصى حدّ|regulate ينظّم بقواعد|monitor يراقب|enforce يُلزم بالتطبيق|comply يمتثل
 anticipate يتوقّع مسبقاً|infer يستدلّ|perceive يُدرك بحواسّه|comprehend يستوعب|distinguish يميّز بين|evaluate يُقيّم|verify يتحقّق من|illustrate يوضّح بمثال|specify يحدّد بدقّة|clarify يزيل الغموض
@@ -179,6 +384,58 @@ norm قاعدة اجتماعية|paradigm نموذج فكري|parameter عامل
 segregation فصل بين الفئات|sector قطاع|spectrum طيف|stakeholder صاحب مصلحة|stance موقف معلن|stimulus مُنبّه|threshold عتبة|trait سمة|trajectory مسار متوقّع|welfare رفاه
 acute حادّ ومفاجئ|adjacent مجاور|analogous مُناظر|compatible متوافق|contemporary معاصر|conventional مألوف ومتعارف عليه|cumulative تراكمي|deliberate متعمّد|discrete منفصل ومتمايز|distinct متميّز بوضوح
 drastic جذري|dynamic متغيّر باستمرار|eligible مؤهّل|finite محدود العدد|hypothetical افتراضي|inadequate غير ملائم|indigenous أصلي من السكان|intensive مكثّف|intrinsic ذاتي متأصّل|mutual متبادل
+acidity حموضة|bouquet باقة|burial مدفن|input مدخلات|competence كفاءة|strait مضيق|dutiful ملتزم|swap يبادل|scathing قاسي|carving منحوتة
+vibration اهتزاز|breathtaking يخطف الأنفاس|fossils أحافير|bribe رشوة|absurd سخيف|mentor توجيه|descent نزول|malice خبث|stability استقرار|cooperative متعاون
+ambiguity غموض|mediate توسّط في|sandstone حجر الرملي|electrician كهربائي|asthma ربو|thickness سماكة|surveillance مراقبة|recollection ذاكرة|intellect عقل|meadow مرج
+influential مؤثّر|zoology علم الحيوان|adapter محوّل|persecution اضطهاد|perjury شهادة الزور|ramp منحدر|suburban من الضواحي|resilience قدرة على التعافي|accessibility سهولة الوصول|dairy ألبان
+uranium يورانيوم|textile نسيج|ewe نعجة|impractical غير عملي|reopen إعادة فتح|cement إسمنت|perseverance مثابرة|addiction إدمان|intersection تقاطع|simplicity بساطة
+straightforward مباشر|hostility عداء|turbine توربين|altitude ارتفاع|stray ضالّ|effectiveness فاعلية|thesis أطروحة|flourish يزدهر|inexperienced عديم الخبرة|evasive مراوغ
+abuse إساءة|mandate تفويض|hedgehog قنفذ|biased متحيّز|coins عملات|ratify تصديق على|quotation عرض السعر|mystique سحر|neighboring مجاور|privileged متمتّع بامتياز
+dome قبة|apprenticeship تدريب مهني|premises مقرّ|indifferent غير مبالٍ|barren قاحل|tremendously بشكل هائل|polish يصقل|elegance أناقة|relativity نسبية|tomb قبر
+realism واقعية|predictable متوقعة|resistance مقاومة|inseparable لا يفترق|transparent شفّاف|verbally شفهي|endurance تحمّل|journalism صحافة|participation مشاركة|interruption مقاطعة
+binding ملزم|empower تمكين|embargo حظر التجاري|ethical أخلاقي|velvet مخمل|meaningless بلا معنى|conformity امتثال للسائد|ruling حكم|coherence ترابط|rigid متصلّب
+deceptive خادع|merger اندماج|flexibility مرونة|perceptive حادّ الإدراك|essentially في الأساس|antiquity قِدم|abound يكثر|timid خجول|piracy قرصنة|router موجّه
+equip تجهيز|inertia قصور الذاتي|pigeon حمامة|stamps طوابع|unconscious فاقد الوعي|chilly بارد قليلاً|vicinity محيط|originality أصالة|resolution قرار|anemia فقر الدم
+enormously بشكل هائل|commission عمولة|surrealism سريالية|punctuality التزام بالمواعيد|gently برفق|scant ضئيلة|solitary منعزل|lush وارف|voluntary تطوّعي|reconciliation مصالحة
+outline مخطط|compliance امتثال|clinical سريري|accustomed معتاد|circuit دائرة الكهربائية|necessarily بالضرورة|peninsula شبه جزيرة|compression ضغط|clutch يمسك|charter ميثاق
+rocky صخري|enthusiastically بحماس|adaptable قابل للتكيّف|fixture تجهيز ثابت|ridge حافة الجبلية|ebb جزر|enviable يحسد عليه|undoubtedly بلا شك|accord اتفاق الرسمي|credible معقول
+delta دلتا|empathy تفهّم|dignity كرامة|impartial محايد|extortion ابتزاز|authenticity أصالة|underestimate يستهين|stuffy خانق|correspondence مراسلات|lithium ليثيوم
+minaret مئذنة|output ناتج|crater فوّهة|voluntarily طوعاً|archaeologist عالم آثار|nylon نايلون|interpreter مترجم شفهي|cardboard ورق المقوّى|artery شريان|personification تشخيص
+majesty مهابة|significantly بشكل ملحوظ|payroll كشف الرواتب|statute قانون المكتوب|wooded مشجّر|annul فسخ|feedback تغذية الراجعة|variation تباين|thoughtful مراعي للآخرين|elitism نخبوية
+peasant فلّاح|psychiatrist طبيب نفسي|considerably كثير|granite غرانيت|biopsy خزعة|radius نصف القطر|conserve يحافظ على|rugged وعِر|remarkably بصورة لافتة|prop دعامة
+revive إنعاش|sulfur كبريت|radical جذري|cocoa كاكاو|tycoon قطب أعمال|discharge خروج من المستشفى|mining تعدين|pelvis حوض|pedestal قاعدة|irresistible لا يقاوم
+magnetism مغناطيسية|provocative استفزازي|erosion تعرية|shrine مزار|harassment مضايقة|amulet تميمة|scroll لفافة|favorably باستحسان|versatile متعدّد المهارات|versatility مرونة
+concrete خرسانة|voltage جهد|confidently بثقة|spine عمود الفقري|frontier حدود|compensation تعويض|arid جاف|simile تشبيه|trauma صدمة نفسية|unoccupied غير مشغول
+funding تمويل|migration هجرة|cynicism تهكّم|vanity غرور|algebra جبر|seasonal موسمي|omit يحذف|costly مكلف|stabilize تثبيت|canyon أخدود
+prestigious مرموق|verdict حكم قضائي|nickel نيكل|overlap تداخل|cable كابل|tendon وتر|chamber حجرة|trying شاق|equilibrium اتزان|witty ذكي
+arch قوس|terrace شرفة|supervision إشراف|deprivation حرمان|resignation استقالة|manufacturing تصنيع|profitability ربحية|serene هادئ|beforehand مسبقاً|instinctively غريزياً
+exploitation استغلال|retrospective بأثر رجعي|anthropology علم الإنسان|sociable اجتماعي|evasion تهرّب|reap يحصد|scanner ماسح الضوئي|tariff تعرفة|specifically تحديداً|compass بوصلة
+lagoon بحيرة الساحلية|forgery تزوير|anatomy تشريح|reassure طمأنة|iris قزحية|equation معادلة|persistence إصرار|treaty اتفاق|meteorology علم الأرصاد|compassionate رحيم
+crystal بلور|rib ضلع|sparse متناثرة|grounds أسباب|optimism تفاؤل|modernization تحديث|bladder مثانة|imagery تصوير الفني|fatal قاتلة|artifact أثر
+understanding فهم|satisfactory مُرضٍ|caustic لاذع|gravel حصى|preliminary أوّلي|ravine وادي السحيق|psychiatric نفسيّ|transmission نقل|navigation ملاحة|wilderness برية
+edit يحرّر|satire هجاء|pact ميثاق|irresponsible غير مسؤول|ineffective غير فعّال|facade واجهة|slate حجر الأردوازي|scarce شحيحة|evaluation تقويم|standing مكانة
+clause بند|programming برمجة|extraordinarily بشكل استثنائي|frantically بجنون|ongoing مستمرة|shoplifting سرقة المتاجر|alert تنبيه|investigator محقّق|rash طفح الجلدي|circulation دوران
+firewall جدار حماية|abrupt مباغت|orchard بستان|gateway بوابة|quartz كوارتز|kiln فرن|elasticity مرونة|forfeiture مصادرة|fossil أحفورة|punctual منضبط بالمواعيد
+tactful لبق|electronics إلكترونيات|aluminum ألمنيوم|inclusion شمول|conversion تحويل|hazardous خطرة|detest يمقت|victorious منتصر|glum عابس|treason خيانة العظمى
+financially مالياً|administrative إداري|certificate شهادة|widen توسيع|effectively بفعالية|skull جمجمة|mediation وساطة|calcium كالسيوم|random عشوائية|optics بصريات
+precision دقة قياس|ore خام|imports واردات|partnership شراكة|kidney كلية|liaison حلقة وصل|shale صخر الزيتي|citation استشهاد|sarcastic ساخر|unravel يفكّ
+consultation تشاور|procedure إجراء|demolish هدم|commerce تجارة|peak ذروة|forensic جنائي|showy استعراضي|poetess شاعرة|brim حافّة|retention استبقاء
+unacceptable غير مقبول|ledger دفتر الحسابات|unstoppable لا يمكن إيقافه|tranquility سكينة|bribery رشوة|individualism فردانية|oasis واحة|transcript محضر المكتوب|notable بارزة|defuse نزع فتيل
+gypsum جبس|zinc زنك|structural هيكلية|botany علم النبات|motives دوافع|fatigue إرهاق|contempt احتقار|ironic ساخر|silicon سيليكون|plausibility معقولية
+defiant متحدّي|glaring صارخة|generosity كرم|tranquil هادئ|pillar عمود|insecure غير واثق|disapproval استنكار|removed مُزال|negatively بسلبية|materialism مادية
+integration اندماج|practically عملياً|decree مرسوم|nursing تمريض|moat خندق|balanced متوازن|maternal أمومي|invoice فاتورة|snobbery تكبر|attentive منتبه
+misleading مضلّل|basalt بازلت|marginally بدرجة طفيفة|deduction خصم|warrant إذن القضائي|robust متين|intellectual فكري|unreasonable غير معقول|cynical تهكّمي|speculation مضاربة
+complementary متكامل|promptly دون تأخير|unreliable غير موثوق|spontaneity عفوية|astronomy علم الفلك|exaggeration مبالغة|timber خشب|antenna هوائي|unsustainable غير قابل للاستمرار|unity وحدة
+skilled ماهر|marsh مستنقع|rhyme قافية|intuition حدس|unsatisfactory غير مُرضٍ|acoustic صوتي|discipline انضباط|metaphor استعارة|headquarters مقرّ رئيسي|shambles فوضى عارمة
+remorse ندم|moral معنوي|stimulation تحفيز|paralysis شلل|decisive حاسم|spontaneous تلقائية|ornament زخرف|vault قبو|isolated معزول|upgrade تطوير
+blunt صريح|gravity جاذبية|mythology أساطير|indispensable ضروري|deforestation إزالة الغابات|clay طين|picturesque خلّاب|biomass كتلة الحيوية|maps خرائط|collide يصطدم
+boycott مقاطعة الاقتصادية|relic أثر تاريخي|desperately بشدّة|slither ينساب|quota نصاب|unconvincing غير مقنعة|lending إقراض|revoke إلغاء|collaboration تعاون المشترك|bubbly فوّار
+fanatic متعصّب|psychology علم النفس|sacrifice تضحية|bigotry تعصّب الأعمى|philosophical فلسفي|restriction قيد|clarity وضوح|translation ترجمة|mosaic فسيفساء|gradual تدريجية
+appropriately بصورة ملائمة|hypocrisy نفاق|glacier نهر الجليدي|synopsis خلاصة|elaborate مفصّل|momentary لحظي|seal ختم|recess استراحة|aggressively بعدوانية|plateau هضبة
+sensor مستشعر|seizure حجز|bout نوبة|condensation تكاثف|tact لباقة|cooperation تعاون|pricing تسعير|heroine بطلة|nausea غثيان|conviction قناعة
+classification تصنيف|suspend تعليق|syntax نحو|tantrum نوبة غضب|sincerity إخلاص|substantially بدرجة كبيرة|goose إوزّة|slight بسيط|linen كتان|bamboo خيزران
+superficial سطحي|neglectful مهمل|parliament برلمان|meager ضئيل|pounce ينقضّ|vegetation غطاء النباتي|retina شبكية|transient عابر|consciousness وعي|shorten يختصر
+numb مخدّر|contradictory متضارب|staple أساسي|solitude عزلة|fabulously بشكل رائع|dramatically بصورة هائلة|insightful عميق|greed جشع|withdrawn منزوٍ|modernism حداثة
 C2
 abrogate يُلغي رسمياً|acquiesce يُذعن دون اعتراض|admonish يوبّخ ناصحاً|alleviate يخفّف وطأة|ameliorate يحسّن وضعاً سيئاً|arbitrate يُحكّم بين طرفين|avert يدرأ خطراً|bolster يدعّم|circumvent يلتفّ على|coerce يُكره شخصاً
 concede يُسلّم بنقطة للخصم|conflate يخلط بين أمرين|corroborate يؤيّد بدليل إضافي|curtail يقلّص أو يحدّ من|debunk يدحض خرافة|defer يؤجّل|delineate يرسم الحدود بدقّة|denounce يدين علناً|deter يردع|disseminate ينشر على نطاق واسع
@@ -205,4 +462,47 @@ adamant مُصرّ لا يتزحزح|aloof منعزل متحفّظ|ample واف�
 cryptic مُلغز|cursory سطحي وسريع|daunting مُثبّط لصعوبته|defunct لم يعد قائماً|demure محتشم|disparate متباين تماماً|eclectic منتقى من مصادر شتى|ephemeral زائل|esoteric لا يفهمه إلا المختصّون|fastidious شديد التدقيق
 formidable مَهيب يصعب قهره|frugal مقتصد|gregarious محبّ للاختلاط|idyllic هانئ وشاعري|impervious منيع لا يتأثّر|inept غير كفء|innate فطري|lethargic خامل|lucid واضح سهل الفهم|mundane رتيب
 nebulous غامض المعالم|nonchalant غير مبالٍ|opulent فاخر باذخ|ornate مزخرف|ominous منذر بالسوء|parochial ضيّق الأفق|poignant مؤثّر في النفس|prolific غزير الإنتاج|reticent متحفّظ في الكلام|sporadic متقطّع
+trafficking اتجار غير المشروع|favoritism محاباة|mahogany خشب الماهوجني|transaction معاملة|ceramics خزف|centralized مركزي|adaptability قدرة على التكيف|sanctuary حرم|photographs صور الفوتوغرافية|awkwardly بارتباك
+filtering تصفية|richness ثراء|consistency اتساق|industrious مجتهد|neuroscience علم الأعصاب|fragmented مجزأة|manuscript مخطوط|impracticable متعذّر التنفيذ|magnificence فخامة|generalizability قابلية تعميم
+intestine أمعاء|notoriety سمعة سيئة|reversible قابلة للعكس|diffusion انتشار|applicability قابلية تطبيق|chauvinism تعصّب|mobilize حشد|inappropriate غير ملائم|retrieval استرجاع|embezzlement اختلاس
+amplitude سعة|underlying كامنة|poaching صيد الجائر|bleeding نزف|rudeness وقاحة|robustness متانة|fanaticism تعصّب المفرط|considerate مراعٍ|insomnia أرق|morphology صرف
+stillness سكون|restitution ردّ|legitimacy شرعية|emissions انبعاثات|malpractice سوء الممارسة|reasoning استدلال|computing حوسبة|arrogance تكبّر|intimidation ترهيب|bibliography قائمة المراجع
+precipitation هطول|confrontational تصادمي|dialogue حوار|composure رباطة الجأش|limestone حجر الجيري|privatization خصخصة|phonetics علم الأصوات|oversight إشراف|vandalism تخريب المتعمّد|interdependence ترابط
+remorseful نادم|theoretical نظري|nepotism محاباة الأقارب|packaging تغليف|reproducibility إمكانية تكرار نتائج|uniqueness تفرّد|robotics روبوتات|aviation طيران|outgoing منفتح|entrepreneurship ريادة الأعمال
+convincing مقنع|arthritis تهاب المفاصل|stereotyping تنميط|reimbursement ردّ النفقات|dogmatism جمود الفكري|wavelength طول الموجي|affidavit إفادة المحلّفة|documentation وثائق|intolerance عدم التسامح|dwelling مسكن
+alertness يقظة|diplomatic دبلوماسي|crippling مُنهِك|budgeting إعداد الميزانية|mountainous جبلي|sculptures منحوتات|proprietary مملوك حصرياً|pristine نقيّ|concisely باختصار|visualization عرض
+rationalism عقلانية|recurring متكررة|connector موصّل|bookkeeping مسك الدفاتر|expertise خبرة المتخصصة|flooding فيضانات|respectfully باحترام|localized موضعي|absorption امتصاص|tolerance تسامح
+collective جماعي|magnesium مغنيسيوم|urbanization تحضّر|sovereignty سيادة|portraits صور الشخصية|subtlety دقّة|inclusivity شمولية|malnutrition سوء التغذية|veracity صدق|processor معالج
+indifference لامبالاة|explicitly بصراحة|disclosure إفصاح|disclose يكشف|amphitheater مدرج|validation تحقق من|viability قابلية استمرار|semantics علم الدلالة|transplant زراعة العضو|materialistic مادّي
+sociology علم الاجتماع|typography طباعة الحرفية|openness انفتاح|suffrage حق الاقتراع|defiance تحدٍّ|dementia خرف|dissertation رسالة الجامعية|constitutionalism دستورية|cautiously بحذر|manpower قوى العاملة
+maturity نضج|reluctance إحجام|congestion ازدحام|physiology علم وظائف الأعضاء|debatable قابلة للنقاش|sensationalism تهويل|rephrase يعيد صياغة|judicial قضائي|experimentation تجريب|courteous لبق
+anecdotal قائمة على روايات فردية|invalidate إبطال|humanism نزعة الإنسانية|thermodynamics ديناميكا الحرارية|coordination تنسيق|derogatory انتقاصي|untouched بكر|competitiveness قدرة التنافسية|philistine ضيّق الأفق|proofread يدقّق
+exaggerated مبالغاً فيه|oversimplification تبسيط المفرط|authentic أصيل|socialism اشتراكية|questionable مشكوكاً فيه|individually بشكل فردي|hesitant متردّد|inefficient قليلة الكفاءة|dismissive استخفافي|humility تواضع
+serenity سكينة|dismantle تفكيك|memorization حفظ|puzzling محيّر|repetitive متكرّرة|liquidity سيولة|feasibility جدوى|measurable قابلاً للقياس|branding بناء العلامة التجارية|sophistication رقيّ
+overcrowding اكتظاظ|appraisal تقييم|appendix ملحق|symbolism رمزية|irrelevant غير ذي صلة|financing تمويل|disciplined منضبط|impatience نفاد صبر|rotation دوران|premature سابق لأوانه
+petition التماس|headmistress مديرة مدرسة|migraine صداع النصفي|espionage تجسس|implausible بعيد الاحتمال|rigidity جمود|incomplete ناقص|repayment سداد|systemic منهجية|autopilot طيار آلي
+tactless فظّ|federalism فيدرالية|redistribution إعادة التوزيع|sustainability استدامة|taxation ضرائب|porcelain خزف الصيني|cowardice جُبن|authenticate يتحقّق من صحّة|observant قوي الملاحظة|liquidation تصفية
+figurine تمثال صغير|valuation تقدير قيمة|desertification تصحّر|humidity رطوبة|reserved متحفّظ|artifacts قطع الأثرية|renovate تجديد|processing معالجة|polarization استقطاب|allergies حساسية
+solidarity تضامن|wellbeing عافية|imbalance اختلال|opposing متعارض|constrain كبح|aqueduct قناة نقل المياه|circumstantial ظرفية|discretion تحفّظ|outsourcing استعانة بمصادر خارجية|condescending متعالي
+snowfall تساقط الثلوج|coercion إكراه|algorithm خوارزمية|displacement نزوح|sketches رسوم التخطيطية|reconstruct إعادة تشييد|scarcity ندرة|auditing تدقيق|perceptible محسوس|problematic إشكالي
+restraint ضبط النفس|capacious فسيح|manuscripts مخطوطات|mainland بر الرئيسي|alarming مثيراً للقلق|antagonism خصومة|majestic شامخ|ruggedness وعورة|volatility تقلّب|unethical غير أخلاقي
+conspiracy تآمر|encryption تشفير|hysterical هستيري|colonialism استعمار|archaeology علم الآثار|feminism حركة النسوية|accounting محاسبة|interface واجهة|accommodate استيعاب|opportunism انتهازية
+drainage تصريف المياه|staircase درج|confiscation مصادرة|utilitarianism نفعية|overgrazing رعي الجائر|storytelling سرد|overdrafts سحب على المكشوف|calculus تفاضل والتكامل|liberalism ليبرالية|superficiality سطحية
+militarism نزعة العسكرية|comparability قابلية مقارنة|reconstruction إعادة الإعمار|finalize إتمام|salinity ملوحة|titanium تيتانيوم|collateral ضمانات|disturbing مقلق|bargaining مساومة|discriminatory تمييزي
+inconsistent متناقض|annotate يعلّق على|counterfeiting تزييف|momentum زخم|anarchism لاسلطوية|timelessness خلود|arbitration تحكيم|mortgages رهون العقارية|vulnerability قابلية تضرر|autonomous مستقلّ
+breadwinner معيل|referendum استفتاء|protocol بروتوكول|scalability قابلية توسّع|desolate مقفر|patriarchy نظام الأبوي|diagnosis تشخيص|cyclical دورية|collusion تواطؤ|resources موارد
+nationalism قومية|representation تمثيل|discernible ملحوظ|immensity ضخامة|platinum بلاتين|fairness إنصاف|textiles منسوجات|synchronization مزامنة|inefficiency ضعف كفاءة|quarterly كل ثلاثة أشهر
+splendor روعة|betrayal خيانة|turnover حجم المبيعات|feldspar فلسبار|takeover استحواذ|sediment رواسب|adequacy كفاية|sabotage تخريب|stubbornness عناد|diabetes سكري
+extremism تطرّف|logistics خدمات اللوجستية|consumerism نزعة الاستهلاكية|fragility هشاشة|reliability موثوقية|irritability سرعة الانفعال|acceleration تسارع|diplomacy دبلوماسية|romanticism رومانسية|existentialism وجودية
+anonymity إخفاء الهوية|mechanics ميكانيكا|misinformation معلومات المضللة|antiques تحف|evaporation تبخّر|hypertension ارتفاع ضغط الدم|competing متنافس|periodic دوري|biodiversity تنوع الحيوي|conflicting متضارب
+instability عدم استقرار|idealism مثالية|vaccination تطعيم|borrowing اقتراض|inconclusive غير حاسمة|imprudent غير حكيم|sustained متواصل|courtyard فناء|obstruction عرقلة|sympathetically بتعاطف
+installment قسط|plagiarism انتحال|vastness اتساع|feudalism إقطاع|multiculturalism تعددية الثقافية|intensity شدة|alliteration جناس الاستهلالي|linguistics علم اللغة|inventory مخزون|extraction استخراج
+emigration هجرة إلى الخارج|contamination تلوث|suitability ملاءمة|sensitivity حساسية|buoyancy طفو|resonance رنين|immunity مناعة|pancreas بنكرياس|generator مولّد|objectivity موضوعية
+jealousy غيرة|graphite غرافيت|civility تحضر|resentment استياء|globalization عولمة|reproduction تكاثر|censorship رقابة|engravings نقوش|unstable غير مستقرة|polyester بوليستر
+interrogation استجواب|monarchy ملكية|defamation تشهير|dizziness دوخة|fluidity سلاسة|conductivity موصلية|monopolies احتكارات|implementation تنفيذ|skepticism شكّية|empiricism تجريبية
+negligence إهمال|provenance مصدر|condense يوجز|unlawful غير قانوني|industrialization تصنيع|paintings لوحات|profiteering تربّح غير المشروع|circumference محيط|composed متماسك|velocity سرعة المتجهة
+durability استدامة|confidential سرّي|smuggling تهريب|indignant ساخط|amendment تعديل|resourceful واسع الحيلة|vividness حيوية|injunction أمر القضائي|recruitment توظيف|disrespect قلة احترام
+remoteness بُعد|periodically دوري|neutrality حياد|decentralization لامركزية|noticeably بشكل واضح|grandeur عظمة|secularism علمانية|dividend حصة الأرباح|pavilion جناح|refraction انكسار
+manganese منغنيز|dentistry طب الأسنان|automation أتمتة|swelling تورّم|imperialism إمبريالية|disputed محل نزاع|dedicated متفانٍ|flippant مستخف|fortress قلعة|capitalism رأسمالية
+irreversible غير قابلة للعكس|authorship نسبة تأليف|disinformation تضليل المتعمّد|procurement مشتريات|deregulation رفع القيود|informally بصورة غير رسمية|misconduct سوء السلوك|validity صلاحية|pluralism تعددية|completeness اكتمال
 `.trim().split(/^[ABC][12]\n/m).slice(1).map(group=>group.trim().split(/[|\n]/).map(x=>x.split(/ (.*)/).slice(0,2)))
