@@ -1,0 +1,214 @@
+// Interactive Writing. Written for WordHop.
+// # question   ~ follow-up when nothing was written   then three themes: words that show the theme was covered|follow-up question when it was not
+// = model answer (optional)
+# Some people think that students should be paid for getting good grades. Do you agree or disagree?
+~ How else could schools motivate their students?
+money|pay|paid|afford|poor|family|families|How might such payments affect students from families with little money?
+curious|curiosity|interest|love|enjoy|passion|What could happen to students’ natural interest in learning if they were paid?
+teacher|teachers|school|schools|motivate|motivation|How else could teachers motivate students who have given up?
+= I disagree with the idea of paying students for good grades. The most serious problem is that money changes the reason for learning. A child who reads because stories are exciting may stop reading as soon as nobody pays for it. My cousin, for instance, received a small reward for every book he finished. He soon chose only the shortest ones, and today he hardly reads at all. In addition, such a system would be unfair. Some students have a quiet room and private lessons, whereas others have to work after school. The first group would earn even more, although the second group needs help. Admittedly, a reward can be useful in the short term. However, schools should use their money for smaller classes and better libraries, since these help everyone.
+# Is it a good idea for friends to start a business together? Explain your opinion.
+~ What should two friends agree on before they start a company?
+trust|honest|honesty|argue|argument|conflict|How should business partners who are also friends deal with a serious disagreement?
+money|profit|share|salary|invest|How should friends divide the money if one of them works harder than the other?
+skill|skills|talent|strength|strengths|different|Is it better for partners to have similar skills or different ones? Why?
+= In my view, starting a business with a friend can work very well, provided that both people prepare for the difficult moments. The main advantage is trust. Friends already know each other’s strengths, so they do not waste time discovering who can be relied on. Two of my neighbours opened a repair shop five years ago. One of them is good with customers, while the other can fix almost anything, and as a result the shop is always busy. Nevertheless, friendship can also hide problems. People may avoid talking about money because they are afraid of hurting each other. For this reason, I believe that friends should sign a clear contract, exactly as strangers would. If they can discuss profits and duties openly, their business and their friendship will probably survive.
+# Should cars be banned from city centres? Support your opinion with reasons.
+~ Who would suffer most from such a ban?
+shop|shops|business|customers|restaurant|restaurants|How would a ban on cars affect shops and restaurants?
+elderly|old|disabled|disability|wheelchair|children|How could elderly or disabled people reach the centre without a car?
+bus|train|tram|metro|public transport|bicycle|bikes|What would a city need to offer before it could ban cars?
+= I am convinced that most cars should be banned from city centres. To begin with, the air would become much cleaner. Children and elderly people suffer most from exhaust gases, although many of them do not even drive. Moreover, streets without cars are pleasant places. When my city closed its main square to traffic, people expected the shops to lose their customers. Instead, new cafés opened, and families began to spend whole evenings there. Of course, a ban cannot come overnight. Buses have to be frequent and affordable, and there must be exceptions for ambulances, deliveries and people who cannot walk far. If these conditions are met, however, the advantages are obvious. A city centre should be designed for the people who live in it, not for the machines that pass through it.
+# Do you think that people should work fewer hours a week, even if they earn less money?
+~ What would you do with an extra free day every week?
+health|stress|tired|sleep|rest|ill|How might shorter working hours affect people’s health?
+company|companies|employer|employers|productive|productivity|How could companies manage if their employees worked one day less?
+family|children|parents|friends|How would family life change if parents worked fewer hours?
+= I would be willing to earn a little less in exchange for more time, and I think that many people would benefit from the same choice. Long hours do not automatically produce better results. After eight hours in front of a screen, most of us make mistakes that we have to correct the next day. My sister now works four days a week. She says that she plans her work more carefully and wastes less time in meetings, so she finishes almost as much as before. Furthermore, she finally has time for her children and her health. On the other hand, not everyone can afford a smaller salary. People with low incomes need every hour, and for them such a change would be a burden. Fewer hours should therefore be a right, but never an obligation.
+# Some people say that reading fiction is a waste of time. What is your opinion?
+~ Which book would you recommend to someone who never reads?
+feel|feelings|empathy|understand|character|characters|How can stories help us to understand people who are different from us?
+language|vocabulary|words|writing|What effect does reading fiction have on a person’s language?
+film|films|series|television|games|Can films and games replace novels? Explain your answer.
+= I strongly disagree with the claim that fiction is a waste of time. It is true that a novel does not teach us how to repair a car or pass an exam. However, it lets us experience a life that we could never live ourselves. When I read a story about a girl who had to leave her country, I understood for the first time what the word “home” means to a refugee. No newspaper article had ever done that. In addition, novels improve our language almost without effort, because we meet new words in situations that we remember. Finally, reading trains our patience, which has become rare in a world of short videos. Facts are certainly important, but stories explain why those facts matter. For this reason, I would never call them useless.
+# Should parents limit the time that their children spend in front of screens? Explain your view.
+~ What activities could replace the time that children spend in front of a screen?
+sleep|health|eyes|exercise|weight|What effects can long hours in front of a screen have on a child’s health?
+learn|learning|education|school|lessons|language|In what ways can screens be useful for a child’s education?
+example|parent|parents|adults|themselves|Is it fair to limit children’s screen time if their parents use their phones all day?
+= I believe that parents should set limits, but the limits must be sensible. Young children cannot control themselves in front of a colourful game, which is not surprising, since even adults find it hard to stop. If nobody sets a rule, the screen slowly takes the place of sleep, sport and conversation. In my family, phones are put in a box during dinner. At first, my brother complained every evening, but now he is usually the one who tells the longest stories. Nevertheless, I would not treat every screen in the same way. An hour of learning a language is not the same as an hour of advertisements. Parents should therefore ask what their children are doing, and not only for how long. Above all, they need to follow the same rules themselves.
+# Describe an important invention of the last hundred years. How has it changed people’s lives?
+~ Which invention has done more harm than good?
+negative|disadvantage|disadvantages|problem|problems|danger|harm|What negative effects has this invention had?
+before|past|without|earlier|grandparents|How did people manage before this invention existed?
+future|will|next|improve|develop|How might this invention develop in the future?
+= One of the most important inventions of the last hundred years is, in my opinion, the washing machine. It may seem less exciting than the computer, but it has probably freed more time than any other device. My grandmother used to spend an entire day each week washing clothes by hand. She had to carry water, heat it and stand in the cold until her fingers hurt. When the first machine arrived in her village, she gained that day back, and she used it to learn to read. Millions of women had a similar experience, which allowed them to study or to work outside the home. Naturally, washing machines consume water and electricity, and this is a real disadvantage. Even so, few objects have changed daily life so quietly and so completely.
+# Is it better to live close to your family or far away from them? Give reasons for your answer.
+~ How can people who live far away stay close to their families?
+independent|independence|alone|freedom|decide|What can young people learn when they live far away from their parents?
+help|support|care|ill|children|grandparents|In which situations is it especially useful to have relatives nearby?
+phone|call|calls|video|visit|internet|How can families stay close when they live in different countries?
+= For most of my life, I would prefer to live close to my family, although I think that a few years away from home are extremely valuable. People who live near their relatives can support each other in small but important ways. When my mother broke her arm, for example, my aunt came every morning to help her get dressed. No phone call can replace that. However, living far away teaches lessons that are difficult to learn at home. During a six-month course in another city, I had to cook, pay bills and solve my own problems, and I became much more confident as a result. The ideal solution, therefore, is to leave and then to return. In this way, a person can become independent without losing the people who matter most.
+# Should governments spend money on exploring space while there are still poor people on Earth?
+~ What do you think humans will find in space in the next fifty years?
+technology|invention|inventions|satellite|satellites|medicine|What benefits for daily life have come from space research?
+poor|poverty|hunger|hospital|hospitals|schools|How could the money for space research be used to fight poverty?
+cooperate|cooperation|countries|together|international|private|company|companies|Should space be explored by governments, by private companies or by both?
+= At first glance, it seems wrong to send rockets into space while people are hungry. Nevertheless, I believe that governments should continue to support space research, within reasonable limits. Many people do not realize how much we already depend on it. Satellites warn us about storms, help farmers to use less water and make it possible to find our way in an unknown city. Consequently, money that is spent on space often returns to the people on the ground. Moreover, the sums are smaller than most of us imagine; in most countries, they are only a tiny part of the budget. Poverty usually has other causes, such as war or corruption, and it would not disappear if every rocket stayed on Earth. We should therefore fight poverty and explore space at the same time.
+# Describe a mistake that taught you something important. What did you learn from it?
+~ Why do many people find it hard to admit a mistake?
+apologize|apologise|sorry|admit|forgive|How did other people react to your mistake, and how did you deal with their reaction?
+again|now|since|today|change|changed|How has this experience changed the way you act today?
+children|child|parents|teach|school|How should children learn to deal with their own mistakes?
+= Two years ago, I made a mistake that I still think about. Our class was planning a trip, and I offered to book the bus. I was so busy that I postponed the task again and again. When I finally called the company, every bus was taken, and the trip had to be cancelled. I could have invented an excuse, but I decided to tell the truth in front of the whole class. My friends were disappointed, although most of them forgave me quickly. From this experience, I learned two things. First, a promise is only worth something if we act on it immediately. Since then, I have written every task in a small notebook. Second, admitting a mistake is painful for a minute, whereas hiding it hurts for much longer.
+# Would you rather have a job that is safe but boring, or one that is exciting but uncertain?
+~ How do people’s ideas about work change as they get older?
+family|children|responsibility|age|older|How might your choice change if you had to support a family?
+money|salary|save|savings|debt|How can a person prepare financially for an uncertain job?
+bored|boring|motivation|skills|learn|What can someone do to make a boring job more interesting?
+= Given the choice, I would take the exciting but uncertain job, at least while I am young. I do not have children yet, so a mistake would affect only me. A boring job, on the other hand, carries a danger that people rarely mention: we stop learning. My uncle spent thirty years in an office that he disliked, because it was safe. When the company closed unexpectedly, he was fifty-five and had no modern skills. His safe job had turned out to be the riskiest of all. Naturally, an uncertain career requires preparation. I would save part of every salary and keep in contact with former colleagues. Later in life, when other people depend on me, I may decide differently. For now, however, I would rather regret a failure than an opportunity that I never took.
+# Should everyone be required to vote in elections? Explain your opinion.
+~ Why do some young people not vote?
+young|youth|students|school|education|How could schools prepare young people to vote responsibly?
+freedom|free|right|force|forced|choice|Is it acceptable to force people to use a right? Why or why not?
+online|internet|easy|easier|simple|How could voting be made easier for people who are busy or ill?
+# Many people keep animals at home. Is this good for people and for the animals?
+~ What should a person know before buying a pet?
+lonely|loneliness|health|stress|happy|How can animals affect the health and the mood of their owners?
+money|expensive|cost|food|doctor|vet|What responsibilities do people forget when they buy a pet?
+wild|space|flat|apartment|nature|cage|Which animals should never be kept in a home? Explain why.
+# Some schools have replaced printed books with tablets. Is this a good decision?
+~ Which do you prefer for studying, paper or a screen? Why?
+cost|expensive|price|cheap|afford|How does the change to tablets affect the costs for schools and families?
+concentrate|concentration|distract|distracted|games|focus|How can teachers make sure that students are not distracted by their tablets?
+environment|paper|trees|electricity|waste|Are tablets better for the environment than printed books? Discuss.
+# Describe a place where you feel completely calm. Why does it have this effect on you?
+~ How do people in your city usually relax?
+people|friend|friends|family|alone|Do you prefer to be alone or with other people in this place? Why?
+noise|silence|quiet|sound|sounds|nature|What role do sounds and nature play in helping people to relax?
+city|cities|park|parks|build|What could cities do to give people more quiet places?
+# Should fast food companies be allowed to advertise to children?
+~ What did you like to eat when you were a child?
+parent|parents|family|home|cook|Are parents or companies more responsible for what children eat?
+health|weight|illness|disease|sugar|What long-term effects can fast food have on children’s health?
+school|schools|sport|teach|lessons|What could schools do to teach children about healthy food?
+# Is it possible to be happy without having much money? Use examples to support your opinion.
+~ What would you do if you suddenly received a large amount of money?
+health|hospital|house|food|basic|needs|Which basic needs require money, and what happens when they are not met?
+friends|friend|family|relationship|relationships|love|What role do relationships play in a happy life?
+compare|others|jealous|social media|rich|How does comparing ourselves with others influence our happiness?
+# Should university education be free for everyone? Give reasons for your answer.
+~ How can students from poor families be supported?
+tax|taxes|government|pay|cost|Who should pay for free universities, and is this fair to people who never study?
+quality|teachers|professor|professors|crowded|How might free education affect the quality of teaching?
+job|jobs|work|skills|economy|Does every good career require a university degree? Explain.
+# Describe a person of your age who has achieved something impressive. What can others learn from them?
+~ What would you like to achieve in the next ten years?
+difficult|difficulty|obstacle|obstacles|problem|problems|failed|What obstacles did this person have to overcome?
+help|helped|support|teacher|parents|team|Who helped this person, and how important was that help?
+luck|lucky|talent|hard|work|Do you think that success depends more on talent or on hard work?
+# Is it better to buy products that are made in your own country? Discuss.
+~ Which product from your country are you proud of?
+price|cheap|cheaper|expensive|quality|What should people with little money do if local products are more expensive?
+environment|transport|pollution|ship|ships|How does the transport of goods affect the environment?
+worker|workers|jobs|factory|factories|economy|How does buying foreign products affect workers at home and abroad?
+# Some people believe that zoos should be closed. What is your opinion?
+~ How can children learn about wild animals without visiting a zoo?
+protect|species|extinct|extinction|breeding|What role can zoos play in protecting animals that are in danger?
+cage|space|suffer|freedom|natural|What conditions must a zoo offer so that its animals do not suffer?
+children|learn|education|school|What can children learn in a zoo that they cannot learn from a film?
+# Do you think that people were happier in the past? Support your opinion with examples.
+~ Which period of history would you like to visit?
+health|medicine|doctor|disease|war|How did medicine and safety influence people’s lives in the past?
+community|neighbour|neighbours|family|together|How have relationships between neighbours changed over time?
+technology|phone|internet|fast|stress|Has modern technology made us happier or more stressed?
+# Should it be a crime to waste food? Explain your view.
+~ What do you do with food that is left over at home?
+supermarket|supermarkets|restaurant|restaurants|shop|shops|What could supermarkets and restaurants do with the food that they cannot sell?
+poor|hungry|hunger|charity|How could unused food reach people who need it?
+law|punish|fine|police|control|How could such a law be controlled in private homes?
+# Describe a celebration that you remember well. What made it special?
+~ How have celebrations changed since your parents were young?
+prepare|preparation|prepared|cook|cooked|planned|How did people prepare for this celebration?
+money|expensive|spend|cost|simple|Do people spend too much money on celebrations nowadays?
+tradition|traditions|culture|grandparents|Which traditions should young people keep, and which could disappear?
+# Is it acceptable to tell a lie in order to protect someone’s feelings?
+~ Describe a situation in which honesty hurt somebody.
+trust|friendship|relationship|discover|find out|What can happen to a friendship when a small lie is discovered?
+doctor|patient|serious|illness|bad news|Should doctors always tell their patients the whole truth?
+polite|kind|kindly|way|words|How can a person be honest without being unkind?
+# Should students be allowed to choose all of their school subjects themselves?
+~ Which subject would you add to every school timetable?
+mathematics|language|science|basic|necessary|Which subjects should be required for everyone, and why?
+mature|young|age|decide|advice|At what age are students ready to make such choices, and who should advise them?
+job|career|future|university|How might these choices influence a student’s career?
+# Many people prefer to shop online. Is this development good for society?
+~ What do you still prefer to buy in a shop?
+shop|shops|centre|center|jobs|street|What happens to a city centre when small shops have to close?
+environment|packaging|delivery|transport|plastic|How does online shopping affect the environment?
+privacy|data|safe|fraud|quality|What risks do customers take when they buy online?
+# Describe an activity that helps you when you feel stressed. Why does it work?
+~ What advice would you give to a friend who is always stressed?
+cause|causes|exam|exams|work|reason|What are the most common causes of stress among people of your age?
+body|sport|exercise|sleep|breathe|How are the body and the mind connected when we feel stressed?
+school|company|employer|university|What could schools or companies do to reduce stress?
+# Should scientists use animals in their experiments? Explain your opinion.
+~ Which research would you support if you had a lot of money?
+medicine|cure|disease|vaccine|lives|What would happen to medical research if experiments on animals stopped tomorrow?
+alternative|alternatives|computer|cells|model|What alternatives to animal experiments exist or could be developed?
+cosmetics|make-up|soap|pain|rules|Which rules should scientists follow when they work with animals?
+# Is tourism good for your country? Discuss the advantages and disadvantages.
+~ Which place in your country should every visitor see?
+job|jobs|money|income|economy|How does tourism influence the income of local people?
+nature|environment|beach|crowded|rubbish|How can a country protect its nature from too many visitors?
+culture|respect|tradition|traditions|religion|How should tourists behave in order to respect the local culture?
+# Some people say that art lessons are less important than science lessons. Do you agree?
+~ Describe a work of art that you like.
+creative|creativity|imagination|ideas|How can creativity be useful in jobs that have nothing to do with art?
+money|budget|cost|teachers|If a school has too little money, which lessons should it cut, and why?
+express|feelings|emotion|emotions|stress|What can art offer to students who find it hard to talk about their feelings?
+# Would you prefer to work for a large company or a small one? Explain your choice.
+~ Describe the perfect boss.
+colleague|colleagues|team|atmosphere|know|How does the size of a company affect relationships between colleagues?
+career|promotion|training|learn|What opportunities for learning can each type of company offer?
+safe|security|crisis|close|risk|Which type of company is safer during an economic crisis? Why?
+# Should people be allowed to work until any age they like?
+~ What would you like to do when you retire?
+young|younger|jobs|unemployment|How could it affect young people if older workers stay in their jobs?
+health|tired|safe|dangerous|accident|In which jobs could it be dangerous to work at an old age?
+experience|knowledge|teach|advice|How can companies profit from the experience of older workers?
+# Describe a rule in your home, school or workplace that you would like to change.
+~ Why do people sometimes break rules?
+reason|reasons|why|purpose|introduced|Why was this rule introduced in the first place?
+instead|better|replace|new|What would you put in its place, and how would it work?
+others|people|disagree|against|teacher|parents|Who might disagree with your suggestion, and what would you answer?
+# Has the internet made it easier or more difficult to find the truth?
+~ How do you check whether a piece of news is true?
+school|teach|learn|education|children|How should schools teach children to judge information?
+company|companies|platform|platforms|remove|Should internet companies remove false information? Why or why not?
+expert|experts|science|doctor|journalist|journalists|Why do some people trust strangers on the internet more than experts?
+# Is it better to grow up with brothers and sisters or as an only child?
+~ What did you learn from your brothers, sisters or cousins?
+share|sharing|cooperate|argue|fight|What social skills can children learn from their brothers and sisters?
+attention|parents|money|time|How do the attention and the money of the parents differ in small and large families?
+lonely|friends|alone|adult|How can parents help an only child who feels lonely?
+# Should cities build more parks, even if this means fewer new homes?
+~ Describe the park or garden that you like best.
+health|air|exercise|walk|stress|How do parks influence the health of the people who live nearby?
+rent|price|prices|homes|housing|expensive|What happens to people with low incomes when there are not enough homes?
+roof|roofs|small|creative|tall|vertical|How could a city create green spaces without losing land for homes?
+# Describe something that you own and would never sell. Why is it so valuable to you?
+~ Do people today have a different relationship with objects than their grandparents had?
+memory|memories|remember|reminds|person|Which memories or people do you connect with this object?
+lose|lost|stolen|fire|How would you feel if you lost it, and what would you do?
+buy|new|money|price|things|Why do some objects become more valuable to us with time, whereas others are soon forgotten?
+# Will robots ever be able to replace teachers? Explain your opinion.
+~ What was the most useful thing that a teacher ever taught you?
+feel|feelings|empathy|motivate|encourage|What can a human teacher give students that a robot cannot?
+individual|speed|patient|practise|exercises|How could machines help students who learn more slowly or more quickly than others?
+job|teachers|role|change|training|How might the work of teachers change in the next twenty years?
+# Is it a good idea to take a year off between school and university?
+~ What would you do if you had a whole year without duties?
+money|work|job|earn|save|How could a young person pay for such a year?
+forget|routine|motivation|return|study|What are the risks of taking a long break from studying?
+mature|independent|experience|learn|abroad|How can such a year change a person’s character?

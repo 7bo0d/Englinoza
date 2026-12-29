@@ -1,0 +1,193 @@
+// Interactive Reading, expository passages. Written for WordHop.
+// # level|working title, then three paragraphs. {right/wrong/wrong/wrong} is a gap, {gap} is the missing sentence.
+// + sentences for the gap   ? question = words to highlight   ! main idea   * title   (the first option is right)
+
+# 2|The octopus that disappears
+An octopus has no shell, no bones and no poison that could stop a hungry shark. Its best {defence/attack/meal/shelter} is to disappear. In less than a second, it can change the colour of its skin to {match/leave/clean/warm} the rocks, sand or plants around it. A swimmer may look straight at one and {notice/hear/choose/enjoy} nothing at all.
+The secret lies in thousands of tiny bags of colour just under the skin. Each bag is surrounded by small muscles. {gap} When the muscles relax, the bag shrinks and the colour almost vanishes.
+Colour is only half of the trick. An octopus can also raise small bumps on its skin, so that it looks as rough as a rock or as soft as seaweed. Strangely, most species seem to be colour-blind. Scientists are still trying to discover how an animal that sees no colours can copy them so well. One theory is that the skin itself is able to sense light.
++ When these muscles pull, the bag opens and the colour becomes visible.|Many fish swim in large groups to protect themselves.|Sharks have an excellent sense of smell.|An adult octopus can squeeze through a hole that is not much larger than one of its own eyes.
+? What makes the octopus’s talent especially surprising? = most species seem to be colour-blind
+? How might the animal know which colour to use? = the skin itself is able to sense light
+! The octopus survives by changing the colour and the surface of its skin.|Octopuses are more dangerous than sharks.|Swimmers should avoid places with many rocks.|The octopus is the only animal in the sea that is able to change both its size and its weight.
+* A master of disguise|The strongest animal in the sea|How to photograph a shark|Why octopuses have eight arms
+
+# 2|What makes bread rise
+Bread needs only four ingredients: flour, water, salt and yeast. The first three are easy to {understand/forget/carry/colour}, but the fourth one is alive. Yeast is a very small fungus that {feeds/sleeps/stands/shines} on the sugar in flour. As it eats, it {produces/refuses/follows/borrows} a gas called carbon dioxide. Without this gas, every loaf would be as {flat/sweet/fresh/warm} as a plate.
+The gas alone would simply escape into the air. {gap} The gas collects in thousands of little bubbles, and the dough slowly grows to twice its size.
+Heat finishes the work. In the first minutes in the oven, the bubbles expand quickly and the bread rises for the last time. Then the yeast dies, the walls around the bubbles become firm, and the crust turns brown. Bakers know that patience improves the taste. Dough that rests overnight in a cool place develops a much richer flavour than dough that is baked after an hour.
++ Fortunately, wet flour forms long elastic threads that hold it inside the dough.|Salt was once more expensive than flour.|Some people prefer rice to bread.|In many countries, people used to take their dough to a large oven that belonged to the whole village.
+? What happens to the yeast in the oven? = the yeast dies
+? What should a baker do to get a better taste? = rests overnight in a cool place
+! Bread rises because living yeast fills the dough with gas.|Bread tastes best when it is baked quickly.|Yeast is dangerous if it is not cooked.|Bakers should use as little yeast as possible, because it destroys the natural taste of the flour.
+* The living ingredient in every loaf|A short history of the oven|Why salt is bad for us|Bread without flour
+
+# 2|The bird that follows summer
+The Arctic tern weighs about as much as a small apple, yet it makes the longest {journey/nest/sound/list} of any animal. Every year, it flies from the far north of the planet to the edge of Antarctica and back again. In this way, it {enjoys/loses/fears/paints} two summers a year and sees more daylight than any other {creature/country/window/season} on Earth.
+For a long time, nobody knew which way the birds went. Rings on their legs showed where a journey began and ended, but nothing in between. {gap} When the birds came home, researchers could finally read the whole story.
+The result surprised everyone. The terns do not fly in a straight line. Instead, they follow huge curves across the ocean, which add thousands of kilometres to the trip. The longer road is actually the easier one, because the wind pushes them along for most of the way. During a life of thirty years, one bird may cover the distance to the moon and back three times.
++ Then scientists attached tiny devices that recorded the position of the sun each day.|The eggs of this bird are brown with dark spots.|Many people enjoy watching birds in their gardens.|The birds spend the summer on the coast, where both parents take care of one or two small eggs.
+? Why do the birds choose a longer route? = the wind pushes them along for most of the way
+? How did researchers use to follow the birds before the new devices? = Rings on their legs
+! A small bird makes an enormous journey each year by using the wind.|Birds should be protected from strong winds.|The moon helps birds to find their way.|The Arctic tern gets lost easily, so scientists have to guide it across the ocean every year.
+* Chasing the sun from pole to pole|How to feed birds in winter|The coldest place on Earth|A new way to measure the moon
+
+# 2|Books on the move
+In many parts of the world, the nearest library is hours away. Some librarians have found a simple {solution/question/holiday/mistake}: if readers cannot come to the books, the books must come to them. In Colombia, a teacher became famous for {loading/losing/writing/selling} boxes of books onto two donkeys and riding from village to village. In northern Kenya, camels {carry/drink/hide/teach} hundreds of books across the dry land.
+Each country uses what it has. Norway has sent a boat full of novels to small islands along its coast. {gap} In every case, the visit is more than a chance to borrow a story.
+Children gather around, listen to someone reading aloud and ask for help with their homework. Adults look for information about farming or health. Of course, these libraries have their problems. Books get wet, dusty or lost, and money is always short. However, the people who run them say that lost books do not worry them much. A book that never comes back, one of them explained, has probably found a home.
++ In several cities, old buses have been turned into reading rooms with shelves and soft chairs.|Donkeys can live for more than thirty years.|The price of paper has risen in recent years.|Most novels are written by people who live in cities.
+? What do grown-ups hope to find in these libraries? = information about farming or health
+? What do the organizers believe about books that are not returned? = has probably found a home
+! Creative librarians bring books to people who live far from a library.|Camels are better than donkeys for long journeys.|Children should read more and play less.|Libraries lose too much money because of lost books.
+* Libraries that travel|Life in a small village|How to write for children|Animals of northern Kenya
+
+# 2|Why leaves change colour
+Every autumn, forests in cool countries turn yellow, orange and red. It looks as if the trees were putting on new {clothes/roots/fruit/shoes}, but much of this colour was there all the time. In spring and summer, leaves are full of a green substance that {catches/breaks/throws/hears} sunlight and turns it into food. There is so much of it that it {hides/helps/grows/follows} the other colours.
+When the days become shorter, the tree prepares for winter. Making the green substance costs a lot of energy. {gap} As the green fades, the yellow and orange beneath it finally appear.
+Red is a different matter. It is not hidden in the leaf during the summer but is made in autumn, just before the leaf falls. Why would a tree spend energy on something it is about to lose? Some researchers think that red protects the leaf like sun cream while the tree saves the last useful materials. Cool nights and sunny days produce the strongest reds, so no two autumns look exactly the same.
++ The tree therefore stops producing it and takes the valuable parts back into its branches.|Birds leave the forest and fly to warmer countries.|Many tourists visit the forest at this time of year.|In spring, the first leaves open so quickly that a whole forest can turn green within a few days.
+? How is red different from yellow and orange? = is made in autumn, just before the leaf falls
+? Which weather gives the brightest reds? = Cool nights and sunny days
+! Autumn colours appear because trees save energy before winter.|Trees need more water in autumn than in summer.|Red leaves are a sign that a tree is ill.|Autumn colours are strongest in warm countries, where the trees grow during the whole year.
+* The hidden colours of autumn|How to plant a tree|Winter in the forest|The best time to visit the mountains
+
+# 2|When salt was treasure
+Today salt costs almost nothing, and doctors tell us to eat less of it. For most of history, however, it was one of the most {valuable/dangerous/modern/empty} things a person could own. Before there were refrigerators, salt was the only way to {keep/burn/plant/count} meat and fish for the winter. A town without it could not {survive/arrive/decide/remember} a long siege, and an army without it could not march very far.
+Because everybody needed it, salt made some places extremely rich. Cities grew beside mines and salty lakes, and long roads were built to carry the white blocks across deserts and mountains. {gap} In France, this tax was so hated that it helped to start a revolution.
+Salt has also left its mark on our language. The English word “salary” comes from the Latin word for salt. Its value fell only in the nineteenth century, when new machines made it cheap to produce and ice began to replace it in the kitchen. The white powder on our tables is the same as before; only our need for it has changed.
++ Rulers soon noticed this and began to tax it.|Sea water contains more salt than river water.|Camels can walk for days without drinking.|Many of the traders who used these roads spoke several languages and wrote long letters to their families.
+? Which modern word shows how important salt used to be? = The English word “salary”
+? What made salt cheap? = new machines made it cheap to produce
+! Salt was once precious because it was the only way to preserve food.|Eating too much salt is bad for our health.|Taxes always lead to revolutions.|Salt has always been cheap, but governments made it seem valuable in order to raise taxes.
+* White gold: the story of salt|How to cook without salt|Life beside a salty lake|The invention of the refrigerator
+
+# 3|Jams without a cause
+Most drivers have experienced it: the traffic slows down, stops for several minutes and then {suddenly/politely/legally/secretly} flows again. There was no accident, no roadworks and no traffic light. Engineers call this a phantom jam, and for years its cause remained {unclear/unwanted/unpaid/uneven}. Many people {blamed/thanked/ignored/joined} slow drivers, but the true explanation is more interesting.
+In a famous Japanese experiment, twenty-two drivers were asked to travel around a circle at the same steady speed. For a while, everything went smoothly. {gap} The next driver braked a little harder, and the one behind harder still, until some cars had stopped completely. The jam then travelled backwards around the circle like a wave.
+The experiment shows that a jam needs no single guilty person. On a crowded road, small human delays are enough. The solution is equally surprising: drivers who leave a larger gap can absorb these waves before they grow. In later tests, a single car controlled by a computer was able to calm the traffic around it. The fastest way home, it seems, is not to hurry.
++ Then one of them slowed down very slightly, for no particular reason.|All of the cars had been washed before the test.|Japanese trains are known for being punctual.|The drivers were paid for taking part.
+? In which direction does a phantom jam move? = travelled backwards around the circle like a wave
+? What can ordinary drivers do to prevent such jams? = leave a larger gap
+! Traffic jams can grow out of tiny delays, without anyone being at fault.|Slow drivers should be kept off the motorway.|Computers will soon replace all drivers.|Traffic jams could be avoided completely if every driver travelled at the highest possible speed.
+* The jam that nobody started|How to drive in Japan|A history of the traffic light|Why cars are becoming faster
+
+# 3|A safe for seeds
+Deep inside a frozen mountain on a Norwegian island, there is a room that most people will never enter. It {contains/repeats/imagines/exports} neither gold nor weapons, but more than a million samples of seeds. They come from almost every country in the world and are {stored/planted/cooked/painted} at a temperature of minus eighteen degrees. The idea is simple: if a crop is lost {anywhere/seldom/together/abroad}, it can be grown again from the seeds in the mountain.
+Farmers today depend on a surprisingly small number of plant varieties. This makes harvests large, but it is also risky. {gap} Older varieties, which may resist the disease, are therefore worth keeping, even if nobody grows them at the moment.
+The vault has already proved useful. When war made it impossible to work at an important seed collection near Aleppo, scientists asked for the copies they had sent to Norway. The seeds were planted in Lebanon and Morocco, and new samples were later returned to the mountain. Critics argue that seeds should also be protected in the fields, where plants can adapt to a changing climate. A freezer, they say, preserves the past but does not prepare for the future.
++ A single new disease could destroy a large part of the world’s supply.|Norway produces most of its electricity from water.|The seeds must be dry before they are packed.|The building is protected by several heavy doors, and only a small number of people have the key.
+? Which event showed that the collection was needed? = war made it impossible to work at an important seed collection near Aleppo
+? What is the weakness of keeping seeds in a freezer, according to critics? = preserves the past but does not prepare for the future
+! A frozen store of seeds protects crops from being lost forever.|Norwegian farmers have found a new way to grow food.|Modern harvests are smaller than those of the past.|The seed collection in Norway has made it unnecessary for farmers to grow different varieties.
+* A safety net under the ice|Gold in the mountains|How to start a garden|The coldest job in Norway
+
+# 3|The box that changed the world
+Until the 1950s, loading a ship was slow and {exhausting/exciting/elegant/automatic} work. Every sack, barrel and box had to be carried on board by hand. A ship could spend more time in the harbour than at sea, and goods were often {damaged/admired/invented/invited} or stolen on the way. For many products, transport cost more than the product {itself/alone/apart/instead}.
+An American truck owner named Malcolm McLean had a better idea. Why not lift the whole load at once, in a steel box? {gap} In 1956, his first ship left New Jersey with fifty-eight containers on its deck. The cost of loading fell from almost six dollars a ton to about sixteen cents.
+The metal box was not a brilliant invention in itself. Its real power came later, when countries agreed on the same sizes. From then on, a container could move from a ship to a train to a truck without ever being opened. Trade grew rapidly, but not everybody benefited. Harbours that were too shallow for the new ships lost their business, and thousands of dock workers lost their jobs. Even so, almost everything in our homes has at some point travelled in such a box.
++ The same box could then continue its journey on a truck without being unpacked.|He had started his career with a single used truck.|Steel had become more expensive after the war.|The most modern ships were also faster, so they needed far more fuel for each journey across the ocean.
+? What made the container truly successful? = countries agreed on the same sizes
+? Which harbours suffered from the change? = Harbours that were too shallow for the new ships
+! A simple steel box made trade cheaper and changed the world’s harbours.|Trucks are a better form of transport than ships.|Dock workers invented a new way to load ships.|Most products are now made close to home.
+* How a steel box reshaped trade|The life of a sailor|The largest ship ever built|Why harbours are beautiful
+
+# 3|The pen and the keyboard
+Laptops have largely {replaced/repaired/reminded/reduced} notebooks in university lecture halls, and it is easy to see why. Most students type much faster than they write. Yet speed may be a {disadvantage/discovery/decoration/destination} when the aim is to learn. In one well-known study, students who took notes by hand answered questions about ideas {better/longer/louder/later} than those who typed, although they had written far fewer words.
+The researchers offered an explanation. Those who typed tended to copy the lecturer’s sentences word for word. {gap} In other words, the slower method made them think.
+Not every later study has found the same effect, and the differences are often small. It also matters what students do with their notes afterwards: those who never look at them again gain little from either method. For people with certain learning difficulties, a keyboard can make a lecture accessible for the first time. Most experts therefore avoid a simple rule. They recommend that students try both methods and, above all, that they put ideas into their own words.
++ Those who wrote by hand could not keep up, so they had to choose what was important and summarize it.|The lecture had been recorded on video a year earlier.|Pens were not common in schools before the nineteenth century.|Some lecturers speak more clearly than others.
+? Who may benefit especially from using a keyboard? = people with certain learning difficulties
+? What do experts consider the most important habit? = put ideas into their own words
+! Writing by hand may help learning because it forces people to process ideas.|Laptops should be banned from all universities.|Students who type quickly get the best grades.|Students who type their notes learn more than others, provided that they copy every word exactly.
+* Does slower writing mean deeper learning?|How to choose a new laptop|The history of the pen|Why lectures are too long
+
+# 3|The map on the wall
+Look at a common map of the world, and Greenland {appears/hopes/happens/begins} to be as large as Africa. In reality, Africa is about fourteen times bigger. The map is not the result of {carelessness/tiredness/kindness/happiness}. It comes from a problem that nobody can solve: the Earth is round, whereas paper is flat. Every map must therefore {distort/describe/discover/display} something, whether it is size, shape, distance or direction.
+The version that most of us know was designed in 1569 by Gerardus Mercator. {gap} For sailors, this was extremely useful. The price of the advantage was that countries far from the equator were stretched to an enormous size.
+Mercator never meant his map to hang in classrooms, but it did, and it influenced the way generations of children saw the world. Critics have argued that it makes Europe and North America look more important than they are. Other designs show the true size of the continents but change their shapes in ways that many people find ugly. Some schools now place two or three maps side by side. Pupils learn from the comparison that every map answers one question well and others badly.
++ On his map, a straight line shows a constant direction, so a captain could follow it with a compass.|He was born in a small town in Flanders.|Greenland is covered by a thick layer of ice.|He spent several months in prison and later moved to a town in Germany, where he designed instruments.
+? Why is it impossible to draw a perfect map? = the Earth is round, whereas paper is flat
+? How do some schools deal with the problem? = place two or three maps side by side
+! Every flat map changes reality, so no single map tells the whole truth.|Mercator made a careless mistake that nobody noticed.|Sailors no longer need maps to find their way.|Mercator wanted to show that Europe was larger and more important than all the other continents.
+* Why all maps tell small lies|A journey to Greenland|The life of a sea captain|How to read a compass
+
+# 3|The power of an empty pill
+A patient swallows a pill that contains nothing but sugar, and an hour later the pain has {eased/spread/frozen/doubled}. Doctors call this the placebo effect. It is not a sign that the illness was {imaginary/contagious/permanent/ordinary}. Brain scans show that the {expectation/examination/explanation/exhibition} of help can release natural chemicals that reduce pain.
+The effect depends on surprising details. Injections tend to work better than pills, and expensive pills better than cheap ones. The behaviour of the doctor matters as well. {gap} It seems that patients respond not only to a treatment but also to the care that comes with it.
+There are clear limits. A placebo may relieve pain or tiredness, but it cannot shrink a tumour or cure an infection. There is also a moral problem, since doctors are not supposed to deceive their patients. In recent experiments, however, people were told honestly that their pills contained no medicine, and many of them still felt better. Researchers do not want to replace real drugs. They hope to learn how the same healing expectations can make effective treatments work even better.
++ Patients whose doctor was warm and took time to listen improved more than those who were treated coldly.|Many doctors work at night and at weekends.|Sugar has been linked to several serious diseases.|Hospitals must keep a record of every medicine they use.
+? What can a placebo not do? = cannot shrink a tumour or cure an infection
+? What was unusual about the recent experiments? = people were told honestly that their pills contained no medicine
+! Expecting to get better can bring real, though limited, relief.|Most illnesses exist only in the patient’s mind.|Doctors should always give sugar pills first.|A placebo can cure almost any illness as long as the patient does not know what the pill contains.
+* When belief becomes medicine|How sugar harms the body|The rising price of drugs|A new cure for infections
+
+# 3|The office without walls
+When companies began to remove the walls between their offices, they {promised/prevented/pretended/preferred} more than lower costs. Without doors, managers said, people would talk to each other more often, and good ideas would {spread/spoil/split/spill} quickly. The open office became a symbol of modern work. Few of those who designed it, however, had {tested/tasted/trusted/translated} whether it did what it was supposed to do.
+Two researchers decided to find out. They gave small sensors to the employees of a large company before and after it moved to an open space. {gap} At the same time, the number of emails and messages rose sharply.
+The explanation is probably simple. When everyone can see and hear you, you look for privacy in other ways. Some people put on headphones, while others avoid a conversation because it might disturb their neighbours. This does not mean that walls are always better. Teams that work on one shared task may still profit from sitting together. What seems to matter most is choice: a quiet room for concentration, a lively one for discussion, and the freedom to move between them.
++ To their surprise, the time people spent talking face to face fell by about seventy per cent.|The new office was located close to the railway station.|Sensors have become much cheaper in the last few years.|The employees had been asked for their opinion about the colour of the furniture and the size of the desks.
+? What do some employees use to create privacy? = put on headphones
+? Who might still benefit from an open space? = Teams that work on one shared task
+! Open offices can reduce conversation because people need privacy.|Companies should stop using email.|Employees prefer to work from home.|Large companies treat their workers badly.
+* The silent side of the open office|How to furnish a small office|Emails that nobody reads|The end of the working day
+
+# 3|Wolves and rivers
+In the 1920s, the last wolves in Yellowstone National Park were killed. Without its main {enemy/friend/leader/owner}, the elk population grew. The animals ate the young trees along the rivers, and the forest there {failed/began/agreed/expected} to renew itself. In 1995, after decades of {debate/silence/applause/training}, wolves from Canada were set free in the park.
+What happened next has become one of the most popular stories in ecology. The number of elk fell, and willows and aspens started to grow again in some valleys. {gap} Their dams created ponds in which fish, frogs and birds could live.
+Many films and articles have presented the wolves as heroes who repaired an entire landscape. Scientists are more careful. Bears, human hunters and dry years also reduced the elk, and in many places the trees have hardly recovered. An ecosystem that has been changed for seventy years, they point out, does not simply return to its earlier state when one species comes back. The lesson may be less romantic but more useful: it is far easier to protect a natural balance than to restore it.
++ Beavers, which need such trees for food and building, returned as well.|Tourists are asked to stay inside their cars.|Wolves live in groups of about ten animals.|Visitors from all over the world now travel to the park in winter, hoping to see the wolves in the snow.
+? Apart from wolves, what reduced the number of elk? = Bears, human hunters and dry years
+? What general lesson do the scientists draw? = it is far easier to protect a natural balance than to restore it
+! The return of the wolves helped Yellowstone, but the full story is complicated.|Wolves are more dangerous to people than bears.|National parks should not allow visitors.|The return of the wolves has restored Yellowstone completely, and all scientists agree about the reasons.
+* A famous success, seen more closely|How to survive a bear attack|The first national park|Films about wild animals
+
+# 4|Too much to choose from
+Common sense suggests that more choice makes people happier. In a frequently {cited/hidden/spoken/broken} experiment, however, shoppers who were offered twenty-four kinds of jam were far less {likely/lively/lonely/likeable} to buy one than those who were offered only six. The finding gave rise to a popular theory: an {abundance/absence/accident/ambition} of options does not liberate us but leaves us paralysed, and once we have finally decided, we are {haunted/healed/hired/hosted} by the alternatives we rejected.
+Companies took notice and began to shorten their lists of products. {gap} When a team of scholars combined the results of fifty such studies, the average effect turned out to be close to zero. Sometimes choice discouraged people, and sometimes it did the opposite.
+The disagreement has proved fruitful, because it forced researchers to ask when choice becomes a burden rather than whether it does. Large selections seem to overwhelm people who lack clear preferences, who are short of time or who find it difficult to compare the options. Experts and enthusiasts, by contrast, welcome them. The practical advice is therefore not to offer less but to organize better: sensible categories, honest comparisons and a good default can make even a huge selection feel manageable.
++ Attempts to repeat the experiment, though, produced contradictory results.|Jam is usually made from fruit and a large amount of sugar.|The shoppers had been given a small discount.|The customers who had tasted the jam were also asked how often they usually went to the supermarket.
+? What did the combined analysis of many studies reveal? = the average effect turned out to be close to zero
+? Which people cope well with a wide range of options? = Experts and enthusiasts
+! Whether choice is a burden depends on the person and on how the options are presented.|Shops should never sell more than six kinds of jam.|Scientific experiments cannot tell us anything about shopping.|People with many options are always unhappy.
+* Is more really less?|The art of making jam|How supermarkets set their prices|Why experts are often wrong
+
+# 4|Reading the unreadable
+When Mount Vesuvius erupted in the year 79, it {buried/borrowed/balanced/blessed} a villa that contained the only library to have survived from the ancient world. The heat turned hundreds of papyrus scrolls into lumps that {resemble/resent/resist/restore} pieces of charcoal. For centuries, every attempt to unroll them ended in {disaster/distance/discount/display}: the fragile layers crumbled, and the text was lost {forever/foremost/forward/forthwith}.
+Modern scholars have stopped trying to open them. Instead, powerful X-rays create a three-dimensional image of each scroll, and software unrolls it virtually, layer by layer. {gap} Since both are based on carbon, they look almost identical in the scans.
+The breakthrough came from an unusual source. In 2023, the researchers published their images and offered prize money to anyone who could detect writing in them. Students from three countries trained computer programs to recognize the faint texture that ink leaves on the surface, and soon whole passages of Greek philosophy emerged. The first of them discusses whether scarce things give more pleasure than abundant ones. Only a fraction of the collection has been scanned so far, and parts of the villa have never been excavated. Classicists dare to hope that lost works of literature are still waiting in the dark.
++ The greatest difficulty was distinguishing the ink from the papyrus.|The villa probably belonged to a wealthy Roman family.|Papyrus was made from a plant that grew along the Nile.|Vesuvius last erupted in 1944.
+? How did the researchers encourage outsiders to help? = offered prize money to anyone who could detect writing in them
+? Why might there be even more texts to discover? = parts of the villa have never been excavated
+! New technology makes it possible to read scrolls that would be destroyed by opening them.|Ancient philosophers were mainly interested in volcanoes.|Students are better researchers than professors.|The scrolls from the villa have shown that ancient philosophers knew far more about volcanoes than we do.
+* Secrets of a burnt library|The day the volcano woke up|How the Romans made ink|Philosophy for beginners
+
+# 4|Who guards the commons?
+Imagine a pasture that belongs to everyone in the village. Each farmer {gains/pays/waits/votes} by adding another cow, while the damage to the grass is {shared/doubled/denied/repaired} by all. In a famous essay of 1968, the biologist Garrett Hardin argued that such places are {doomed/devoted/destined/designed} to be ruined. Only private ownership or strict government control, he claimed, could {avert/invert/convert/advert} the tragedy.
+The logic seemed flawless, and it shaped policies around the world. The political scientist Elinor Ostrom, however, preferred to look at actual villages. {gap} In Swiss meadows, Japanese forests and Spanish irrigation systems, communities had managed shared resources successfully for centuries.
+Ostrom did not claim that cooperation is guaranteed. Instead, she identified the conditions under which it tends to succeed. The boundaries of the resource must be clear, the users must have a say in making the rules, and those who break them should face penalties that begin mildly and increase gradually. Above all, people need cheap and quick ways to settle their disputes. In 2009, she became the first woman to receive the Nobel Prize in economics. Whether her principles can be applied to resources as vast as the atmosphere remains one of the most urgent questions of our time.
++ What she found there contradicted the theory again and again.|She had originally wanted to become a teacher.|Cows need about fifty kilograms of grass a day.|Forests cover almost a third of the land on Earth, and many people depend on them for their living.
+? How should people who break the rules be punished, according to Ostrom? = penalties that begin mildly and increase gradually
+? What is still uncertain about her ideas? = Whether her principles can be applied to resources as vast as the atmosphere
+! Communities can manage shared resources well if certain conditions are met.|Shared resources are always destroyed in the end.|Governments should own all forests and pastures.|Shared resources can only be protected if they are sold to private owners or controlled by the state.
+* When sharing works|The richest village in Switzerland|How to win a Nobel Prize|Why cows damage the soil
+
+# 4|The medicine that is losing its strength
+Before antibiotics became available in the 1940s, a scratch from a rose bush could be {fatal/fertile/faithful/fragile}. Today such infections are usually {trivial/tragic/typical/tropical}, but the safety is less certain than it appears. Whenever an antibiotic is used, a few bacteria that happen to be {resistant/reluctant/redundant/relevant} survive and multiply. The more often we use these drugs, the faster this process {unfolds/unites/undoes/unlocks}.
+Much of the use is unnecessary. Antibiotics are prescribed for colds, although they have no effect on viruses, and in some countries they are given to healthy animals to make them grow faster. {gap} A resistant infection may therefore appear in someone who has never taken the drug at all.
+One might expect companies to be racing to develop replacements. In fact, many have abandoned the field, because the economics are discouraging. A new antibiotic would be kept in reserve and used as rarely as possible, which is sensible for society but disastrous for sales. Several governments are now experimenting with a different model. They pay companies a fixed annual fee for access to a drug, regardless of how much is used, much as a town pays its firefighters even when nothing is burning.
++ Bacteria do not respect borders, and they can pass their defences on to one another.|Farm animals are often kept in large buildings.|The first antibiotic was discovered by accident.|Most colds disappear within ten days.
+? Why have many companies stopped looking for new antibiotics? = the economics are discouraging
+? What comparison explains the new way of paying for drugs? = much as a town pays its firefighters even when nothing is burning
+! Antibiotics are becoming less effective, and both our habits and the market make this worse.|Antibiotics should be sold without a prescription.|Viruses are more dangerous than bacteria.|Farm animals no longer need any medicine.
+* Running out of miracle drugs|A cure for the common cold|The dangers of gardening|How firefighters are trained
+
+# 4|Treasure at the bottom of the sea
+Four kilometres below the surface of the Pacific lie {countless/careless/priceless/harmless} black stones the size of potatoes. They grew at a rate of a few millimetres per million years, and they are rich in the metals that batteries {require/inspire/acquire/retire}. Supporters of deep-sea mining argue that collecting them would be less {destructive/productive/instructive/attractive} than digging up rainforests. It would also, they add, make the world less {dependent/confident/evident/prominent} on a handful of countries.
+Biologists are alarmed by the prospect. The deep sea was once regarded as a desert, but nearly every expedition brings back species that nobody has described before. {gap} A machine that scrapes up the stones would remove not only the metal but also the only solid ground for miles.
+Recovery, if it happened at all, would be extraordinarily slow. When scientists returned to a site that had been disturbed as a test in the 1970s, the tracks looked as if they had been made the previous week. In the meantime, technology may settle the argument by itself. New types of batteries contain none of the metals in question, and recycling is improving every year. It would be ironic if an ancient landscape were sacrificed for materials that nobody needs by the time they reach the surface.
++ Many of these creatures live on the stones themselves, because everything around them is soft mud.|The Pacific is the largest and deepest of the oceans.|Potatoes were brought to Europe from South America.|The nearest harbour is several days away, which makes it difficult to repair the ships and the equipment.
+? What evidence suggests that the sea floor heals very slowly? = the tracks looked as if they had been made the previous week
+? Which developments could make the mining pointless? = New types of batteries contain none of the metals in question, and recycling is improving every year
+! Deep-sea mining could cause lasting damage for metals that may soon be unnecessary.|Batteries made from sea stones last longer than others.|The deep sea is a desert with no life in it.|Collecting stones from the deep sea is harmless, since the sea floor recovers within a few years.
+* A high price for black stones|How batteries work|Potatoes from the Pacific|The first journey to the sea floor

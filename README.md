@@ -9,7 +9,7 @@ WordHop is a free website for Arabic speakers who are learning English. It runs 
 - **Vocabulary**: 5,000 words from A1 to C2, played in rounds of ten.
 - **Grammar**: 24 topics with 240 exercises.
 - **Challenge games**: 8 games with medals.
-- **Duolingo English Test preparation**: practice for 13 task types, plus full and quick practice tests.
+- **Duolingo English Test preparation**: practice for 13 task types, 20 numbered full tests and a quick test.
 - **Mistakes**: wrong answers are collected and come back for review on later days.
 - **Certificates**: one per level, plus grammar, test preparation and the complete programme. Each one has to be earned with a final exam or a set of finished goals.
 - **Player profiles**: players can publish a profile and view those of others. Nothing is published before the player agrees.
@@ -37,10 +37,28 @@ The `/det/` section follows the order, timing and scoring scale of the real test
 
 - **Adaptive practice**: a right answer brings a harder question, and a wrong one brings an easier question.
 - **Strategy drills**: each task type has a step-by-step plan, common traps and a short drill.
-- **Full practice test**: 21 parts in the order of the real test, in 60 to 75 minutes. Finished parts are saved, so you can stop and continue later.
+- **20 full practice tests**: 21 parts each, in the order of the real test, in 60 to 75 minutes. Every test has its own passages, conversations, photos and topics. Finished parts are saved, so you can stop and continue later.
+- **Review**: after a full or quick test, every reading and listening question is shown with its right answer.
+- **Practice by number or level**: choose easy, medium or hard, or open any passage, conversation or topic by its number.
 - **Quick practice test**: 6 parts in about 12 minutes.
 - **Reports**: an overall estimate from 10 to 160, four subscores, and feedback on writing and speaking.
 - **Tools**: a daily plan, a warm-up, a phrase bank, a test guide, a score calculator, and a sound and microphone check.
+
+The question bank holds:
+
+| Task | Material |
+| --- | --- |
+| Read and Select | more than 4,500 real words and 521 invented ones |
+| Fill in the Blanks | 372 sentences |
+| Read and Complete | 61 texts |
+| Listen and Type | 313 sentences |
+| Interactive Reading | 49 passages, six tasks each |
+| Interactive Listening | 48 conversations |
+| Writing and speaking about photos | 80 photographs |
+| Interactive Writing | 60 questions, each with three follow-ups |
+| Read, Then Speak | 60 topics |
+| Interactive Speaking | 40 topics, seven questions each |
+| Writing and speaking samples | 54 topics |
 
 Scores are practice estimates and do not guarantee an official result. Writing and speaking are marked by simple rules in the browser, which cannot judge meaning or pronunciation the way an examiner does.
 
@@ -73,6 +91,7 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 | Path | Purpose |
 | --- | --- |
 | `public/` | Pages, styles, fonts, images and all browser code |
+| `bank/` | Question bank of the test preparation section, as text files |
 | `lang/` | English texts of the site, and the code that shows them |
 | `netlify/functions/`, `netlify/shared/` | Server code |
 | `build.mjs` | Build script |
@@ -104,13 +123,34 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 | `exam-tasks.js` | The 13 task types |
 | `exam-rate.js` | Marking for dictation, writing and speaking |
 | `exam-coach.js` | Strategies, drills and phrases |
-| `exam-data.js`, `scenes.js` | Question bank and pictures |
+| `exam-bank.js` | Loads the question bank, plays the recordings and counts finished questions |
+| `scenes.js` | Drawings: the speakers, and pictures for when a photo cannot be loaded |
 
-`det.js` and `det-data.js` are part of the main bundle, `dist/play.js`. The other files are built into `dist/exam.js`, which only the `/det/` page loads.
+`det.js` and `det-data.js` are part of the main bundle, `dist/play.js`. The other files are built into `dist/exam.js`, which only the `/det/` page loads. The questions are a separate file, `dist/bank.json`.
 
 ## Adding content
 
 **Add new words and exercises at the end of their lists only.** Saved rounds and mistakes refer to items by position, so inserting, removing or reordering items would change what players have already saved.
+
+### The question bank
+
+The files in `bank/` are plain text, and the first lines of each file explain its format. `first.js` holds the questions of the first release. Check your changes with:
+
+```sh
+node bank/pack.mjs
+```
+
+It lists every mistake it finds, such as a missing option or an answer that is not in the passage. The build runs the same check and stops if something is wrong.
+
+The sentences are recorded in `public/audio/`. After you change or add a sentence, its old recording is ignored and the voice of the device is used until you record it again:
+
+```sh
+npm install --no-save kokoro-js wasm-media-encoders mpg123-decoder
+node bank/record.mjs
+node bank/record.mjs join
+```
+
+The first run downloads a voice model of about 330 MB.
 
 ## Translating the site
 
@@ -144,6 +184,8 @@ Existing player data lives in the original hosting account and on players' devic
 If you publish your own copy, change the site address, page links, `sitemap.xml`, `robots.txt` and the AdSense publisher ID in the source files and `build.mjs`.
 
 ## Credits
+
+The photographs in `public/photos/` were published under CC0 1.0 on StockSnap and Wikimedia Commons. Their [names, photographers and links](public/photos/sources.txt) are listed in the project. The voices were generated with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). They are not recordings of real people.
 
 Designed by Abdallah Alobaidy · [@7bo0d](https://www.instagram.com/7bo0d/)
 

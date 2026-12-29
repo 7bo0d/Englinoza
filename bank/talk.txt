@@ -1,0 +1,129 @@
+// Interactive Speaking. topic|opening question, then three rows of easier|harder follow-up questions. Written for WordHop.
+# music|What kind of music do you like to listen to?
+When do you usually listen to music?|How does music influence your mood or your concentration?
+Can you play an instrument?|Should every child learn to play a musical instrument at school? Why?
+Who is your favourite singer?|Do you think that streaming services are good or bad for musicians?
+# books and stories|What do you like to read?
+Where do you usually read?|How are the stories that children hear different from those that adults read?
+Tell me about a book you remember from your childhood.|Why do people still read novels when they could watch films instead?
+Do you prefer paper books or books on a screen?|Will public libraries still exist in fifty years? Explain your opinion.
+# weather|What is the weather like in your country at this time of year?
+Which season do you like best?|How does the weather affect the way people behave?
+What do you do on a rainy day?|How has the climate in your region changed over the last few years?
+Have you ever been in a storm?|What should cities do to prepare for extreme heat?
+# work|What job would you like to have in the future?
+What does a normal day in this job look like?|What makes people satisfied with their work, apart from money?
+Have you ever earned your own money?|How will artificial intelligence change the job you have in mind?
+Do you know someone who does this job?|Is it better to change jobs often or to stay with one company?
+# shopping|Where do you usually buy your clothes?
+What was the last thing you bought?|How do advertisements influence what we buy?
+Do you like to go shopping with friends?|What are the hidden costs of very cheap clothes?
+Do you prefer shops or the internet?|Should people be encouraged to repair things instead of buying new ones? How?
+# family|Tell me about the people in your family.
+Who are you most similar to in your family?|How have families in your country changed in the last fifty years?
+What do you like to do together?|What can children learn from their grandparents that they cannot learn from their parents?
+What did you have for dinner with your family last week?|Should adult children be responsible for taking care of their parents? Why or why not?
+# holidays and celebrations|Which celebration is the most important one in your country?
+What do people eat on that day?|Why are celebrations important for a society?
+How did you celebrate it last year?|Have celebrations become too commercial, in your opinion?
+What do you usually wear on special days?|How can people who live abroad keep their traditions alive?
+# animals|Do you like animals? Tell me about one that you know well.
+Have you ever had a pet?|What responsibilities do people have towards animals?
+Which animal would you like to see in nature?|Is it acceptable to keep wild animals in zoos? Explain your view.
+Are there many animals in your city?|What would happen if bees and other insects disappeared?
+# sleep and routines|What time do you usually get up, and what do you do first?
+Do you prefer mornings or evenings?|Why do some people find it so hard to change their habits?
+What do you do before you go to sleep?|Should schools start later in the morning? Give your reasons.
+What was the best part of your day yesterday?|How has technology affected the way people sleep?
+# transport|How do you get to work or to school?
+How long does it take?|What would convince more people to leave their cars at home?
+Do you prefer buses or trains?|How do you think people will travel in the year 2075?
+Can you ride a bicycle?|Should air travel become more expensive in order to protect the climate?
+# films and series|Tell me about a film or a series that you have enjoyed.
+Who do you watch films with?|What makes a story stay in your memory for a long time?
+Do you like to go to the cinema?|Can films change the way people think about a social problem? Give an example.
+Do you watch films in English?|Should violent films be forbidden for young people? Why or why not?
+# languages|How long have you been learning English?
+What do you find easy in English?|How does learning a language change the way you see the world?
+Which other language would you like to speak?|What do we lose when a language disappears?
+Do you speak English outside of lessons?|Will translation programs make language learning unnecessary? Explain.
+# childhood|What games did you play when you were a child?
+Where did you play?|How is childhood today different from childhood in your parents’ time?
+Who was your best friend at that time?|Do children today have too little freedom to play outside? Why?
+What were you afraid of as a child?|Which experiences in childhood have the strongest effect on our character?
+# news and media|How do you find out what is happening in the world?
+Do you read the news every day?|How can people tell whether a report is reliable?
+What was in the news this week?|Why do bad news stories get more attention than good ones?
+Do you talk about the news with your friends?|What responsibility do journalists have in a time of crisis?
+# homes|Describe the place where you live.
+What is your favourite room?|What makes a house feel like a home?
+Would you like to live in a tall building?|Why have homes become so expensive in many cities?
+Who does the housework in your home?|Is it a good idea for several generations to live together? Why?
+# success|Tell me about something you are proud of.
+Who helped you to do it?|How do you define success?
+How did you celebrate?|Why are some people afraid of failing, while others are not?
+What would you like to achieve next?|Do schools put too much pressure on students to be successful?
+# nature|Do you like to spend time in nature? What do you do there?
+Is there a forest, a river or a beach near your home?|Why do people in cities need contact with nature?
+When was the last time you were outside for a whole day?|Who should pay for the protection of natural areas?
+Do you prefer the sea or the mountains?|How can we teach children to respect the environment?
+# clothes and fashion|What do you like to wear when you are at home?
+What is your favourite colour for clothes?|What can we learn about people from the clothes that they wear?
+Do you wear a uniform at work or at school?|Are school uniforms a good idea? Explain your opinion.
+How often do you buy new clothes?|Why do fashions change so quickly?
+# help and volunteering|Tell me about a time when you helped someone.
+Who do you ask when you need help?|Why do some people help strangers, while others look away?
+Do you help at home?|Should every young person do a year of community service? Why or why not?
+How do people in your street help each other?|Is it better to give poor people money or to give them work? Explain.
+# art and museums|Have you ever visited a museum? Tell me about it.
+What do you like to draw or paint?|Why do people pay millions for a painting?
+Is there a museum in your city?|Should objects from other countries be returned to where they came from?
+Do you like modern art?|How can art help people in difficult times?
+# time|What do you do when you have to wait for something?
+Are you usually early or late?|Why do people in different countries have different ideas about being on time?
+How do you plan your week?|Is it possible to waste time, or is every experience useful in some way?
+What would you do with an extra hour every day?|Why does time seem to pass more quickly as we get older?
+# games and competition|Do you like to play games? Which ones?
+Do you mind losing?|What can people learn from losing a game?
+Who do you like to play with?|When does competition become unhealthy?
+Do you prefer board games or computer games?|Why do some people become addicted to computer games?
+# places from history|Which historical place in your country should I visit?
+What can people see there?|Why is it important to protect old buildings?
+Did you like history at school?|How can a country deal with the dark parts of its past?
+Which period would you like to travel to?|Can we really learn from history, or do we repeat the same mistakes?
+# being a neighbour|What are your neighbours like?
+How often do you talk to them?|Why do many people in large cities not know their neighbours?
+Have you ever had a problem with a neighbour?|How should people react when their neighbours are too loud?
+What do you do for your neighbours?|What makes a neighbourhood safe and friendly?
+# money|What do you usually spend your money on?
+Do you find it easy to save money?|At what age should children learn to deal with money, and how?
+What is expensive in your country?|Would the world be better without cash? Explain your opinion.
+What was the best thing you ever bought?|How does having a lot of money change people?
+# photography|Do you like to take photographs? What of?
+Where do you keep your pictures?|Do we enjoy a moment less when we photograph it?
+Who takes the best pictures in your family?|Is it acceptable to share pictures of other people without asking them?
+Do you like it when others take your picture?|How has photography changed the way we remember things?
+# health habits|What did you eat yesterday?
+Do you like to cook?|Why is it so difficult for many people to eat healthily?
+How much water do you drink?|Should companies help their employees to stay healthy? How?
+What do you do when you have a cold?|Why do some people trust the internet more than their doctor?
+# gifts|What was the last present that you received?
+Do you prefer giving or receiving presents?|What makes a present meaningful?
+How do you choose a present for a friend?|Is it rude to give money as a present? How is this seen in your country?
+Have you ever made a present yourself?|Do children receive too many presents these days?
+# the future|What are you looking forward to at the moment?
+Where would you like to live in ten years?|Are you optimistic about the future of the world? Why or why not?
+What will you do next weekend?|Which problem will scientists solve in your lifetime?
+What would you like to learn next year?|How should schools prepare children for jobs that do not exist yet?
+# the sea|Have you ever been to the sea? Tell me about it.
+Can you swim?|Why are so many people attracted by the sea?
+Do you like to eat fish?|What can be done to reduce the amount of plastic in the oceans?
+Would you like to travel on a ship?|How will rising sea levels affect people who live on the coast?
+# meeting people|How do you usually meet new people?
+What do you talk about when you meet someone for the first time?|How important is the first impression that we make on others?
+Are you a shy person?|Why is it harder to make friends as an adult than as a child?
+Who was the last new person you met?|How can people from different cultures understand each other better?
+# school memories|What do you remember about your first day at school?
+Which lesson did you like best?|What should schools teach that they do not teach now?
+How did you travel to school?|Is homework useful or a waste of time? Explain your view.
+Did you have a favourite teacher?|How would you change exams if you could decide?

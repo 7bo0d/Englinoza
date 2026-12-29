@@ -51,44 +51,99 @@ const exam=(()=>{
  const planRow=x=>x==='warm'?['الإحماء اليومي','٦ كلمات، ٣ جمل، وإملاءان • ٥ دقائق',link('warm')]:x==='mock'?['اختبار كامل','مرّ أسبوع على آخر اختبار',link('mock')]:x.startsWith('lab:')?['استراتيجية: '+T[x.slice(4)][1],coach.types[x.slice(4)].lab.name,link('lab',x.slice(4))]:['تدريب: '+T[x][1],facts[x][0],link(x)]
 
  // ---- pages ----
- function home(){
+ // What each type holds: the noun that follows its number, and the levels that can be chosen.
+ const units={select:'كلمة',blanks:'جملة',cloze:'نصاً',dictation:'جملة',reading:'نصاً',listening:'محادثة',photo:'صورة',writing:'سؤالاً',talkphoto:'صورة',speak:'موضوعاً',talk:'موضوعاً',wsample:'موضوعاً',ssample:'موضوعاً'}
+ const levels=['تلقائي','سهل','متوسط','صعب'],partners=['الكل','مع طالب','مع أستاذ'],hasLevels=['select','blanks','cloze','dictation','reading'],numbered=ids.filter(id=>!['select','blanks','dictation'].includes(id))
+ const plenty=id=>(id==='select'?'أكثر من '+ar(Math.floor(shelf.size(id)/500)*500):ar(shelf.size(id)))+' '+units[id]
+ const testName=n=>'نموذج '+ar(n+1)
+ const meter=(host,done,all)=>{const bar=node('progress');bar.max=all;bar.value=done;host.append(bar)}
+ // Four tabs: what to do today, the numbered tests, practice by type, and the tools.
+ const tabs=[['','اليوم'],['tests','الاختبارات'],['types','التدريب'],['tools','الأدوات']]
+ function home(tab=''){
+  page('الاستعداد لاختبار Duolingo','<div id="tabs"></div><div id="tab"></div><p class="note">الدرجات هنا تقدير تدريبي ولا تضمن نتيجة رسمية. WordHop موقع مستقل غير تابع لـ Duolingo، والاسم علامة تجارية لصاحبها، وكل الأسئلة هنا من كتابتنا.</p>')
+  for(const [k,name] of tabs){const b=action(name,()=>{history.replaceState(null,'',k?link(k):home0);home(k)},k===tab?'primary':'',$('tabs'));if(k===tab)b.setAttribute('aria-current','page')}
+  ;({tests:testsTab,types:typesTab,tools:toolsTab}[tab]||todayTab)($('tab'))
+ }
+ const startLabel=st=>st?'تابع '+(st.form!=null?testName(st.form):'الاختبار الكامل')+' • أكملت '+ar(plans.exam.filter(x=>x.k in st.parts).length)+' من '+ar(plans.exam.length)+' جزءاً':'ابدأ '+testName(shelf.next())+' • اختبار كامل، ساعة إلى ساعة وربع'
+ function todayTab(host){
   const p=plus.read(),me=p.me,best=det.best(),quick=me.quick?.at?.(-1),last=p.mocks.at(-1),pct=ready(),plan=todayPlan(),done=plan.filter(doneToday).length
-  page('الاستعداد لاختبار Duolingo','<div class="hero130"><div class="ring" style="--p:'+pct+'"><b dir="ltr">'+pct+'%</b><small>جاهزيتك</small></div><div><b class="aim">هدفك ١٣٠</b><p id="when"></p></div></div><div class="grid four" id="subs"></div><div id="acts" class="stack"></div><h3 class="levelHead">خطة اليوم • '+ar(done)+' من '+ar(plan.length)+'</h3><div id="plan"></div><h3 class="levelHead" id="types">الأنواع الـ١٣ في الاختبار</h3><div id="tasks"></div><h3 class="levelHead">أدواتك</h3><div class="grid tools" id="tools"></div><details class="hint"><summary>خارطة الوصول إلى ١٣٠</summary><div id="road"></div></details><p class="note">الدرجات هنا تقدير تدريبي ولا تضمن نتيجة رسمية. WordHop موقع مستقل غير تابع لـ Duolingo، والاسم علامة تجارية لصاحبها، وكل الأسئلة هنا من كتابتنا.</p>')
+  host.innerHTML='<div class="hero130"><div class="ring" style="--p:'+pct+'"><b dir="ltr">'+pct+'%</b><small>جاهزيتك</small></div><div><b class="aim">هدفك ١٣٠</b><p id="when"></p></div></div><div class="grid four" id="subs"></div><div id="acts" class="stack"></div><h3 class="levelHead">خطة اليوم • '+ar(done)+' من '+ar(plan.length)+'</h3><div id="plan"></div>'
   const when=$('when'),left=me.examDate?Math.round(Date.parse(me.examDate)/864e5)-day():null
   when.textContent=best?'أفضل تقدير في اختبار كامل: '+best:'ابدأ بالاختبار السريع لتعرف نقطة انطلاقك.'
   const date=node('label','date'),input=node('input');input.type='date';input.value=me.examDate||'';date.append(node('span','',left===null?'موعد اختبارك':left<0?'مضى الموعد':left===0?'اختبارك اليوم. بالتوفيق!':'بقي '+ar(left)+' يوماً'),input);when.after(date)
   input.onchange=()=>{plus.edit(p=>{if(input.value)p.me.examDate=input.value;else delete p.me.examDate});home()}
   for(const k in skillNames){const v=skillScore(k),m=node('div','metric');m.append(node('b','',v??'—'),skillNames[k]);$('subs').append(m)}
-  const st=p.runs.exam,sq=p.runs.quick
-  action(st?'تابع الاختبار الكامل • أكملت '+ar(plans.exam.filter(x=>x.k in st.parts).length)+' من '+ar(plans.exam.length)+' جزءاً':'اختبار كامل بترتيب الاختبار الحقيقي • ساعة إلى ساعة وربع',()=>go(link('mock')),'primary',$('acts'))
+  action(startLabel(p.runs.exam),()=>go(link('mock')),'primary',$('acts'))
   const two=node('div','pair');$('acts').append(two)
-  action(sq?'تابع الاختبار السريع':'⚡ اختبار سريع • ١٢ دقيقة',()=>go(link('quick')),'',two)
+  action(p.runs.quick?'تابع الاختبار السريع':'⚡ اختبار سريع • ١٢ دقيقة',()=>go(link('quick')),'',two)
   action('🔥 الإحماء اليومي'+(me.warm?.run&&day()-me.warm.d<2?' • '+ar(me.warm.run)+' أيام':''),()=>go(link('warm')),'',two)
-  if(me.lastExam?.types||last||quick)$('acts').append(node('p','note',(last?'آخر اختبار كامل: '+last.score+(last.full?'':' (من غير المحادثة)'):'')+(last&&quick?' • ':'')+(quick?'آخر اختبار سريع: '+quick.score:'')))
+  if(last||quick)$('acts').append(node('p','note',(last?'آخر اختبار كامل: '+last.score+(last.full?'':' (من غير المحادثة)'):'')+(last&&quick?' • ':'')+(quick?'آخر اختبار سريع: '+quick.score:'')))
   for(const x of plan){const [t,sub,to]=planRow(x),ok=doneToday(x),a=button($('plan'),to,'planRow'+(ok?' done':''));a.append(node('i','',ok?'✓':''),node('b','',t),node('span','',sub))}
-  for(const k in skillNames){
-   const grid=node('div','grid');$('tasks').append(node('h3','',skillNames[k]),grid)
-   for(const id of ids.filter(id=>T[id][2]===k)){const r=stats(id),m=tier(id),b=button(grid,link(id),'taskCard t'+m),en=node('b','official',T[id][0]);en.dir='ltr';b.append(node('i','',medal[m]),en,node('span','',T[id][1]),node('small','',r.n?'تقديرك '+scale(recent(id))+' • '+ar(r.n)+' تدريب':facts[id][0]))}
+ }
+ function testsTab(host){
+  const p=plus.read(),st=p.runs.exam,count=counts.tests,taken=Array.from({length:count},(_,n)=>shelf.form(n)).filter(Boolean).length
+  host.innerHTML='<p>'+ar(count)+' اختباراً كاملاً بترتيب الاختبار الحقيقي وأوقاته. لكل نموذج نصوصه ومحادثاته وصوره ومواضيعه، ولا يتكرر شيء منها في نموذج آخر. أما الكلمات والجمل فتتكيّف مع مستواك.</p><div class="shelfHead"><b>أكملت '+ar(taken)+' من '+ar(count)+'</b></div><div class="forms" id="forms"></div><div id="acts" class="stack"></div>'
+  meter(host.querySelector('.shelfHead'),taken,count)
+  for(let n=0;n<count;n++){
+   const f=shelf.form(n),now=st?.form===n,b=button($('forms'),link('mock',n+1),'form'+(now?' now':f?' ok':n===shelf.next()&&!st?' next':''))
+   b.append(node('span','',testName(n)),node('b','',f?f.best:now?'▶':'—'),node('small','',now?'أكملت '+ar(plans.exam.filter(x=>x.k in st.parts).length)+' من '+ar(plans.exam.length):f?f.full?'أفضل تقدير':'من غير المحادثة':'لم تبدأ'))
   }
-  for(const [icon,t,to] of [['📘','دليل الاختبار والدرجات','guide'],['💬','بنك العبارات','kit'],['🚦','مسموح أم ممنوع؟','rules'],['🧮','حاسبة الدرجة','calc'],['🎧','فحص الصوت والمايك','check'],['📊','تقرير آخر اختبار','result']]){if(to==='result'&&!me.lastExam)continue;const a=button($('tools'),link(to),'taskCard');a.append(node('i','',icon),node('b','',t))}
-  for(const [t,n,g,to] of roadmap()){const a=button($('road'),to,n>=g?'step done':'step'),bar=node('progress');bar.max=g;bar.value=n;a.append(node('span','',(n>=g?'✓ ':'')+t),node('bdi','',n+' / '+g),bar)}
+  action(p.runs.quick?'تابع الاختبار السريع':'⚡ اختبار سريع • ١٢ دقيقة',()=>go(link('quick')),'',$('acts'))
+  if(p.me.lastExam)action('📊 تقرير آخر اختبار',()=>go(link('result')),'',$('acts'))
+  if(p.mocks.length){const box=node('div','trail');for(const m of p.mocks.slice(-8))box.append(node('span',m.score>=130?'ok':m.score>=100?'mid':'no',String(m.score)));$('acts').append(node('p','note','نتائج اختباراتك الكاملة، من الأقدم إلى الأحدث'),box)}
+ }
+ function typesTab(host){
+  host.innerHTML='<p>اختر نوعاً واحداً وتدرّب عليه. الشريط يبيّن كم أنجزت من أسئلته.</p><div id="tasks"></div>'
+  for(const k in skillNames){
+   const grid=node('div','grid');$('tasks').append(node('h3','levelHead',skillNames[k]),grid)
+   for(const id of ids.filter(id=>T[id][2]===k)){
+    const r=stats(id),m=tier(id),b=button(grid,link(id),'taskCard t'+m),en=node('b','official',T[id][0]);en.dir='ltr'
+    b.append(node('i','',medal[m]),en,node('span','',T[id][1]),node('small','',(r.n?'تقديرك '+scale(recent(id))+' • ':'')+plenty(id)));if(id!=='select')meter(b,shelf.done(id),shelf.size(id))
+   }
+  }
+ }
+ function toolsTab(host){
+  host.innerHTML='<div class="grid tools" id="tools"></div><h3 class="levelHead">خارطة الوصول إلى ١٣٠</h3><div id="road"></div>'
+  for(const [icon,t,to] of [['📘','دليل الاختبار والدرجات','guide'],['💬','بنك العبارات','kit'],['🚦','مسموح أم ممنوع؟','rules'],['🧮','حاسبة الدرجة','calc'],['🎧','فحص الصوت والمايك','check'],['📊','تقرير آخر اختبار','result']]){if(to==='result'&&!plus.read().me.lastExam)continue;const a=button($('tools'),link(to),'taskCard');a.append(node('i','',icon),node('b','',t))}
+  for(const [t,n,g,to] of roadmap()){const a=button($('road'),to,n>=g?'step done':'step');a.append(node('span','',(n>=g?'✓ ':'')+t),node('bdi','',n+' / '+g));meter(a,n,g)}
  }
  function intro(id){
   const [time,amount,adaptive,score,what]=facts[id],c=coach.types[id],r=stats(id),m=tier(id)
   page(T[id][1],'<div class="tag official" dir="ltr">'+T[id][0]+'</div><p>'+what+'</p><div class="facts"><span>⏱ '+time+'</span><span>'+amount+'</span><span>'+(adaptive?'يتكيّف مع مستواك':'غير متكيّف')+'</span><span>يؤثر على '+score+'</span></div><div id="acts"></div><h3>خطة الحل خطوة بخطوة</h3><ol class="plan"></ol><h3>أخطاء تخسّرك الدرجات</h3><ul class="rules traps"></ul><p class="note"><b>كيف يُصحَّح؟</b> '+c.graded+'</p>')
   for(const [when,text] of c.steps){const li=node('li');li.append(node('b','',when),node('span','',text));lab.querySelector('.plan').append(li)}
   for(const t of c.traps)lab.querySelector('.traps').append(node('li','',t))
+  const all=shelf.size(id),done=shelf.done(id),head=node('div','shelfHead');head.append(node('b','',plenty(id)+(id==='select'?'':' • أنجزت '+ar(done))));if(id!=='select')meter(head,done,all);$('acts').append(head)
+  const options=hasLevels.includes(id)?levels:id==='listening'?partners:null
+  if(options){
+   const row=node('div','segment'),now=plus.read().me['lv'+id]||0;row.setAttribute('role','group');row.setAttribute('aria-label',id==='listening'?'المحادثات':'المستوى')
+   options.forEach((name,v)=>{const b=action(name,()=>{plus.edit(p=>{p.me['lv'+id]=v});for(const x of row.children)x.setAttribute('aria-pressed',String(x===b))},'',row);b.setAttribute('aria-pressed',String(v===now))});$('acts').append(row)
+  }
   action('ابدأ التدريب',()=>practice(id),'primary',$('acts'))
+  if(numbered.includes(id))action('📚 اختر برقم السؤال',()=>go(link('all',id)),'',$('acts'))
   action('🎯 تمرين الاستراتيجية: '+c.lab.name+(r.lab!=null?' • أفضل نتيجة '+ar(r.lab)+' من ١٠':''),()=>go(link('lab',id)),'',$('acts'))
   if(r.n){const box=node('div','trail');for(const v of r.recent||[])box.append(node('span',v>=.8?'ok':v>=.5?'mid':'no',String(scale(v))));$('acts').append(node('p','note',(medal[m]?medal[m]+' ':'')+medalName[m]+' • آخر تقديراتك'),box)}
-  action('كل الأنواع',()=>go(home0),'muted')
+  action('كل الأنواع',()=>go(link('types')),'muted')
+ }
+ // Every question of a type by number, so a learner can work through all of them.
+ function library(id){
+  page(T[id][1],'<p>اختر أي رقم. العلامة ✓ لما أنجزته، والإطار المتقطّع لما حفظناه لنموذج لم تأخذه بعد.</p><div class="shelfHead"><b>أنجزت '+ar(shelf.done(id))+' من '+ar(shelf.size(id))+'</b></div><div class="shelf" id="shelf"></div>')
+  meter(lab.querySelector('.shelfHead'),shelf.done(id),shelf.size(id))
+  const from=shelf.base(id),names=id==='listening'?['','','مع موظف','مع طالب','مع أستاذ']:['','A2','A2 – B1','B2','C1']
+  for(let i=from;i<from+shelf.size(id);i++){
+   const l=shelf.level(id,i),ok=shelf.isDone(id,i),kept=shelf.kept(shelf.pool[id],i),b=action(String(i-from+1),()=>practice(id,i),'lv'+l+(ok?' ok':'')+(kept&&!ok?' kept':''),$('shelf'))
+   b.setAttribute('aria-label','رقم '+(i-from+1)+(names[l]?' • '+names[l]:'')+(ok?' • أنجزته':''));if(names[l])b.title=names[l]
+  }
+  const seen=[...new Set([...$('shelf').children].map(b=>+b.className.match(/lv(\d)/)[1]))].filter(l=>names[l]).sort()
+  if(seen.length){const key=node('div','shelfKey');for(const l of seen)key.append(node('span','lv'+l,names[l]));$('shelf').before(key)}
+  action('رجوع',()=>go(link(id)),'muted')
  }
  const trail=(host,list)=>{if(!list?.length)return;const box=node('div','trail');box.setAttribute('aria-label','مسار الأسئلة');for(const [t,ok] of list)box.append(node('span',ok?'ok':'no',(t?t+' ':'')+(ok?'✓':'✕')));host.append(box)}
- function practice(id){
-  tasks[id]({at:start(id),exit:()=>intro(id),done:(p,info={})=>{
+ function practice(id,no){
+  const lv=plus.read().me['lv'+id]||0,base=lv&&hasLevels.includes(id)?[0,.42,.62,.85][lv]:start(id)
+  tasks[id]({at:base,id:no,...(no!=null?{}:id==='listening'?{who:['','student','professor'][lv]}:{lv}),exit:()=>no==null?intro(id):library(id),done:(p,info={})=>{
    if(p===null){intro(id);return}
    for(const b of lab.querySelectorAll(':scope>button,#drillMsg button.primary'))b.remove()
-   const before=tier(id)
+   const before=tier(id);shelf.tick(id,info.ids)
    plus.edit(q=>{const r=q.skills[id]??={};r.n=(r.n||0)+1;r.best=Math.max(r.best||0,Math.round(p*100));r.day=day();r.recent=[...(r.recent||[]),Math.round(p*100)/100].slice(-5)})
    const after=tier(id),box=node('div','verdict');lab.append(box)
    box.append(node('b','',scale(p)+' من 160'),node('span','','تقدير هذا التدريب'+(info.raw?' • '+info.raw:'')));trail(box,info.trail)
@@ -96,7 +151,9 @@ const exam=(()=>{
    else if(after<4){const need=[0,[2,.65],[3,.8],[5,.86]][after];if(need)box.append(node('small','','ال'+medalName[after+1]+' '+medal[after+1]+' يحتاج '+ar(need[0])+' تدريبات على الأقل بمعدّل '+ar(scale(need[1]))))}
    const weak=p<.65&&(stats(id).lab||0)<8
    if(weak)action('🎯 تمرين الاستراتيجية أولاً',()=>go(link('lab',id)),'primary')
-   action('تدريب آخر',()=>practice(id),weak?'':'primary');action('كل الأنواع',()=>go(home0),'muted')
+   const after1=no!=null&&no+1<shelf.base(id)+shelf.size(id)
+   if(after1)action('التالي: رقم '+ar(no+2-shelf.base(id)),()=>practice(id,no+1),weak?'':'primary')
+   action('تدريب آخر',()=>practice(id),weak||after1?'':'primary');if(no!=null)action('📚 كل الأرقام',()=>library(id));action('كل الأنواع',()=>go(link('types')),'muted')
    plus.gain(p>=.8?15:p>=.5?10:0,'تدريب مكتمل');plus.event('det');settlePlan()
    box.scrollIntoView({block:'nearest'})
   }})
@@ -108,7 +165,7 @@ const exam=(()=>{
    $('lead').textContent=ten>=8?'أتقنت هذه الاستراتيجية. طبّقها الآن في التدريب.':'اقرأ الملاحظات وأعد التمرين حتى تصل إلى ٨ من ١٠.'
    plus.edit(p=>{const r=p.skills[id]??={};r.lab=Math.max(r.lab||0,ten);r.labDay=day()})
    if(ten>=8&&old<8)plus.gain(10,'استراتيجية جديدة')
-   settlePlan();action('طبّقها: '+T[id][1],()=>go(link(id)),'primary',$('acts'));action('إعادة التمرين',()=>strategy(id),'',$('acts'));action('كل الأنواع',()=>go(home0),'muted',$('acts'))
+   settlePlan();action('طبّقها: '+T[id][1],()=>go(link(id)),'primary',$('acts'));action('إعادة التمرين',()=>strategy(id),'',$('acts'));action('كل الأنواع',()=>go(link('types')),'muted',$('acts'))
   }})
  }
  function warm(){
@@ -128,11 +185,19 @@ const exam=(()=>{
  const part=(k,t,o)=>({k,t,o}),mix=k=>[part('d'+k,'dictation',{n:2}),part('c'+k,'cloze')]
  const plans={
   // Same order and amounts as the real test: adaptive tasks first, then writing, speaking and the two samples.
-  exam:[part('select','select',{n:18}),part('blanks','blanks',{n:9}),...mix(1),...mix(2),...mix(3),part('r1','reading',{kind:'n',secs:480}),part('r2','reading',{kind:'e',secs:420}),part('l1','listening',{who:'student'}),part('l2','listening',{who:'professor'}),part('p1','photo',{step:'الصورة 1 من 3'}),part('p2','photo',{step:'الصورة 2 من 3'}),part('p3','photo',{step:'الصورة 3 من 3'}),part('writing','writing'),part('talkphoto','talkphoto'),part('speak','speak'),part('talk','talk'),part('wsample','wsample'),part('ssample','ssample')],
+  exam:[part('select','select',{n:18}),part('blanks','blanks',{n:9}),...mix(1),...mix(2),...mix(3),part('r1','reading',{kind:'n',secs:480}),part('r2','reading',{kind:'e',secs:420}),part('l1','listening',{who:'student'}),part('l2','listening',{who:'professor'}),part('p1','photo',{step:'الصورة 1 من 3'}),part('p2','photo',{step:'الصورة 2 من 3'}),part('p3','photo',{step:'الصورة 3 من 3'}),part('writing','writing'),part('talkphoto','talkphoto'),part('speak','speak'),part('talk','talk',{per:[4,3]}),part('wsample','wsample'),part('ssample','ssample')],
   quick:[part('select','select',{n:12}),part('blanks','blanks',{n:4}),part('d1','dictation',{n:2}),part('c1','cloze'),part('p1','photo'),part('speak','speak')]
  }
  const phases=[['كلمات',['select','blanks']],['إملاء ونصوص',['dictation','cloze']],['قراءة',['reading']],['محادثة',['listening']],['كتابة',['photo','writing']],['كلام',['talkphoto','speak','talk']],['عيّنات',['wsample','ssample']]],phase=t=>phases.findIndex(x=>x[1].includes(t))
  let active=null
+ // The parts of a numbered test point at its own questions. Tests from before the numbers choose freely.
+ function planOf(kind,st){
+  const t=kind==='exam'&&st.form!=null&&bankX.tests[st.form];if(!t)return plans[kind]
+  // The learner's level decides the order of the three texts, and none of them comes twice.
+  const used=['c1','c2','c3'].flatMap(k=>st.log?.[k]?.[0]||[]),left=t.c.filter(i=>!used.includes(i)),texts={among:left.length?left:t.c}
+  const own={r1:{id:t.n},r2:{id:t.e},l1:{id:t.s},l2:{id:t.p},c1:texts,c2:texts,c3:texts,p1:{id:t.ph[0]},p2:{id:t.ph[1]},p3:{id:t.ph[2]},talkphoto:{id:t.ph[3]},writing:{id:t.w},speak:{id:t.sp},talk:{id:t.t},wsample:{id:t.ws},ssample:{id:t.ss}}
+  return plans.exam.map(x=>({...x,o:{...x.o,...own[x.k]}}))
+ }
  document.addEventListener('visibilitychange',()=>{
   if(!active)return
   if(document.hidden)plus.edit(p=>{const s=p.runs[active];if(s)s.left=(s.left||0)+1})
@@ -144,27 +209,38 @@ const exam=(()=>{
   const keys=['select','blanks','c1','d1','r2','c2','l2','p1','writing','speak','talkphoto','talk']
   plus.edit(p=>{if(!p.runs.exam&&Array.isArray(old.parts)&&old.parts.length)p.runs.exam={at:old.at,parts:Object.fromEntries(old.parts.map((v,i)=>[keys[i],v]))};delete p.runs.mock})
  }
- function test(kind){
+ function test(kind,no){
   migrate()
-  if(plus.read().runs[kind])return next(kind)
-  const full=kind==='exam',begin=()=>{plus.edit(p=>{p.runs[kind]={at:Date.now(),parts:{}}});next(kind)}
-  page(full?'الاختبار الكامل':'الاختبار السريع',full?'<p>واحد وعشرون جزءاً بترتيب الاختبار الحقيقي وأوقاته: لا تلميحات، ولا تصحيح أثناء الحل، والصوت بسرعته الطبيعية. يستغرق ساعة إلى ساعة وربع.</p><div class="stages"></div><h3>قبل أن تبدأ</h3><div class="self" id="list"></div><p class="note">يُحفظ كل جزء عند إكماله. إذا أغلقت الصفحة ترجع إلى الجزء نفسه.</p>':'<p>ستة أجزاء من المهارات الأربع خلال ١٢ دقيقة تقريباً، من غير تلميحات. مناسب لقياس سريع، لكنه أقل دقة من الاختبار الكامل ولا يُحتسب للشهادة.</p>')
+  const full=kind==='exam',st=plus.read().runs[kind],wish=full&&no>=0&&no<counts.tests?no:null
+  if(st&&(wish===null||wish===st.form))return next(kind)
+  const back=()=>go(full?link('tests'):home0)
+  if(st){
+   // Another test is still open. It is only given up when the learner says so.
+   page(testName(wish),'<p>عندك اختبار غير مكتمل: '+(st.form!=null?testName(st.form):'الاختبار الكامل')+'، أكملت منه '+ar(plans.exam.filter(x=>x.k in st.parts).length)+' من '+ar(plans.exam.length)+' جزءاً. أكمله أولاً حتى تحصل على تقديره.</p>')
+   action('تابع الاختبار المفتوح',()=>next(kind),'primary')
+   action('احذفه وابدأ '+testName(wish),()=>{if(confirm('ستُحذف أجزاء هذا الاختبار غير المكتمل. متأكد؟')){plus.edit(p=>{delete p.runs[kind]});test(kind,wish)}});action('رجوع',back,'muted');return
+  }
+  const form=full?wish??shelf.next():null,old=full&&shelf.form(form),begin=()=>{plus.edit(p=>{p.runs[kind]={at:Date.now(),parts:{},...(full?{form}:{})}});next(kind)}
+  page(full?testName(form):'الاختبار السريع',full?'<p>واحد وعشرون جزءاً بترتيب الاختبار الحقيقي وأوقاته: لا تلميحات، ولا تصحيح أثناء الحل، والصوت بسرعته الطبيعية. يستغرق ساعة إلى ساعة وربع، وبعده تراجع كل سؤال وجوابه.</p><div class="stages"></div><h3>قبل أن تبدأ</h3><div class="self" id="list"></div><p class="note">يُحفظ كل جزء عند إكماله. إذا أغلقت الصفحة ترجع إلى الجزء نفسه.</p>':'<p>ستة أجزاء من المهارات الأربع خلال ١٢ دقيقة تقريباً، من غير تلميحات. مناسب لقياس سريع، لكنه أقل دقة من الاختبار الكامل ولا يُحتسب للشهادة.</p>')
+  if(old)$('list').previousElementSibling.before(node('p','note','أخذت هذا النموذج من قبل، وأفضل تقدير لك فيه '+old.best+'.'))
   if(full){for(const [t] of phases)lab.querySelector('.stages').append(node('span','',t));for(const t of ['أنا في مكان هادئ ومعي ساعة وربع','الصوت والمايك يعملان','أغلقت المدقّق الإملائي وبقية التطبيقات']){const l=node('label'),c=node('input');c.type='checkbox';l.append(c,' '+t);$('list').append(l)}}
-  action('ابدأ الاختبار',begin,'primary');if(full)action('🎧 فحص الصوت والمايك',()=>go(link('check')));action('رجوع',()=>go(home0),'muted')
+  action('ابدأ الاختبار',begin,'primary');if(full){action('🎧 فحص الصوت والمايك',()=>go(link('check')));action('كل النماذج',()=>go(link('tests')))}action('رجوع',back,'muted')
  }
  function next(kind,last){
   active=null
-  const st=plus.read().runs[kind],plan=plans[kind]
-  if(!st)return test(kind)
+  const st=plus.read().runs[kind];if(!st)return test(kind)
+  const plan=planOf(kind,st),title=kind==='exam'?st.form!=null?testName(st.form):'الاختبار الكامل':'الاختبار السريع'
   const i=plan.findIndex(x=>!(x.k in st.parts))
   if(i<0)return score(kind,st)
   const {k,t,o}=plan[i],known=Object.values(st.parts).filter(v=>v!==null)
   const begin=()=>{
    active=kind
    tasks[t]({...o,mock:true,at:known.length?Math.max(.25,Math.min(.9,mean(known))):.5,done:(p,info={})=>{
-    active=null
+    active=null;shelf.tick(t,info.ids)
     plus.edit(q=>{
      const s=q.runs[kind]??=st
+     // What was asked, and which answers were right, for the review after the test.
+     if(info.ids)s.log={...s.log,[k]:[info.ids,(info.trail||[]).map(x=>x[1]?1:0).join('')]}
      s.parts[k]=p===null?null:Math.round(p*1000)/1000
      if(info.summary!=null)s.parts[k+'s']=Math.round(info.summary*1000)/1000
      if(info.text)s.texts=[...(s.texts||[]).filter(x=>x.k!==k),{k,draft:(info.q+'\n\n'+info.text).slice(0,2600)}]
@@ -175,7 +251,7 @@ const exam=(()=>{
   // Tasks of one group follow each other without a pause, as in the real test.
   if(last&&phase(last)===phase(t)&&(last===t||['dictation','cloze'].includes(t)))return begin()
   const [time,,,,what]=facts[t]
-  page(kind==='exam'?'الاختبار الكامل':'الاختبار السريع','<div class="stages"></div><div class="tag official" dir="ltr">'+T[t][0]+'</div><h3>'+T[t][1]+'</h3><p>'+what+'</p><p class="note">⏱ '+time+' • الجزء '+ar(i+1)+' من '+ar(plan.length)+'</p>')
+  page(title,'<div class="stages"></div><div class="tag official" dir="ltr">'+T[t][0]+'</div><h3>'+T[t][1]+'</h3><p>'+what+'</p><p class="note">⏱ '+time+' • الجزء '+ar(i+1)+' من '+ar(plan.length)+'</p>')
   phases.forEach(([n,types],x)=>{if(plan.some(y=>types.includes(y.t)))lab.querySelector('.stages').append(node('span',x<phase(t)?'past':x===phase(t)?'now':'',n))})
   action('ابدأ',begin,'primary').focus({preventScroll:true})
   if(T[t][2]==='speaking')action('تخطّي هذا الجزء',()=>{plus.edit(p=>{(p.runs[kind]??=st).parts[k]=null});next(kind,t)})
@@ -194,7 +270,8 @@ const exam=(()=>{
   plus.edit(p=>{
    delete p.runs[kind]
    if(kind==='exam')p.mocks=[...p.mocks.filter(x=>x.at!==m.at),m].slice(-20);else p.me.quick=[...(Array.isArray(p.me.quick)?p.me.quick:[]),{at:m.at,score:m.score}].slice(-10)
-   p.me.lastExam={...m,kind,types,texts:st.texts||[],left:st.left||0,...(kind==='exam'&&before?{before:before.score}:{})}
+   if(st.form!=null){const f=p.me['form'+(st.form+1)];p.me['form'+(st.form+1)]={best:Math.max(f?.best||0,m.score),last:m.score,at:m.at,full:f?.full||full?1:0}}
+   p.me.lastExam={...m,kind,types,form:st.form,log:st.log||{},texts:st.texts||[],left:st.left||0,...(kind==='exam'&&before?{before:before.score}:{})}
   })
   plus.gain(kind==='exam'?50:20,kind==='exam'?'اختبار كامل مكتمل':'اختبار سريع مكتمل');plus.event('det');if(kind==='exam')awards.settle();settlePlan();players.sync()
   result()
@@ -202,7 +279,7 @@ const exam=(()=>{
  function result(){
   const m=plus.read().me.lastExam;if(!m?.sub)return home()
   const total=m.score,low=Object.entries(m.sub).sort((a,b)=>a[1]-b[1])[0][0],two=(a,b)=>m.sub[a]&&m.sub[b]?round5((m.sub[a]+m.sub[b])/2):null
-  page(m.kind==='exam'?'تقرير الاختبار الكامل':'تقرير الاختبار السريع','<div class="grade big" dir="ltr">'+total+'</div><p>تقدير تدريبي من ١٦٠، والمدى المتوقّع '+Math.max(10,total-10)+' إلى '+Math.min(160,total+10)+(m.full||m.kind==='quick'?'':' • من غير احتساب أجزاء تخطّيتها')+'</p>'+(m.before?'<p>'+(total>m.before?'▲ أعلى بـ '+(total-m.before)+' من اختبارك السابق':total<m.before?'▼ أقل بـ '+(m.before-total)+' من اختبارك السابق':'مثل اختبارك السابق')+'</p>':'')+'<div class="grid four" id="subs"></div><div class="grid four derived" id="derived"></div><p>'+(total>=130?'وصلت إلى نطاق هدفك. ثبّته باختبار ثانٍ في يوم آخر.':'أضعف مهارة لديك الآن هي '+skillNames[low]+'، وقد رتّبنا لك الأنواع من الأضعف إلى الأقوى.')+'</p><div id="rank"></div><div id="texts"></div><p class="note">يعتمد التقدير على أسئلة محدودة وتصحيح آلي للكتابة والكلام، وقد يختلف عن النتيجة الرسمية بفارق ملحوظ. جرّب أيضاً الاختبار التدريبي الرسمي المجاني.</p>')
+  page(m.kind==='exam'?m.form!=null?'تقرير '+testName(m.form):'تقرير الاختبار الكامل':'تقرير الاختبار السريع','<div class="grade big" dir="ltr">'+total+'</div><p>تقدير تدريبي من ١٦٠، والمدى المتوقّع '+Math.max(10,total-10)+' إلى '+Math.min(160,total+10)+(m.full||m.kind==='quick'?'':' • من غير احتساب أجزاء تخطّيتها')+'</p>'+(m.before?'<p>'+(total>m.before?'▲ أعلى بـ '+(total-m.before)+' من اختبارك السابق':total<m.before?'▼ أقل بـ '+(m.before-total)+' من اختبارك السابق':'مثل اختبارك السابق')+'</p>':'')+'<div class="grid four" id="subs"></div><div class="grid four derived" id="derived"></div><p>'+(total>=130?'وصلت إلى نطاق هدفك. ثبّته باختبار ثانٍ في يوم آخر.':'أضعف مهارة لديك الآن هي '+skillNames[low]+'، وقد رتّبنا لك الأنواع من الأضعف إلى الأقوى.')+'</p><div id="rank"></div><div id="texts"></div><p class="note">يعتمد التقدير على أسئلة محدودة وتصحيح آلي للكتابة والكلام، وقد يختلف عن النتيجة الرسمية بفارق ملحوظ. جرّب أيضاً الاختبار التدريبي الرسمي المجاني.</p>')
   for(const [k,v] of Object.entries(m.sub)){const x=node('div','metric');x.append(node('b','',v),skillNames[k]);$('subs').append(x)}
   for(const [t,v] of [['القراءة والكتابة',two('reading','writing')],['المحادثة والاستماع',two('speaking','listening')],['الفهم',two('reading','listening')],['الإنتاج',two('speaking','writing')]])if(v){const x=node('div','metric');x.append(node('b','',v),t);$('derived').append(x)}
   const rank=Object.entries(m.types).filter(([id])=>T[id]).sort((a,b)=>a[1]-b[1])
@@ -212,13 +289,50 @@ const exam=(()=>{
    $('texts').append(node('h3','','راجع إجاباتك'))
    for(const x of m.texts){
     const plan=plans[m.kind].find(y=>y.k===x.k);if(!plan)continue
-    const [q,...rest]=String(x.draft).split('\n\n'),text=rest.join('\n\n'),speech=T[plan.t][2]==='speaking',d=node('details','translation'),r=grader.rate(text,{target:{photo:40,listening:50,writing:190,wsample:130,talk:250,ssample:260}[plan.t]||120,speech,secs:speech?90:0})
-    d.append(node('summary','',T[plan.t][1]),mark(node('p','note',q),q),mark(node('p','',text||'—'),'a'));if(r.n>=5)grader.bars(d,r.crit);if(r.tips.length){const ul=node('ul','rules');for(const t of r.tips)ul.append(node('li','',t));d.append(ul)}
+    const [q,...rest]=String(x.draft).split('\n\n'),text=rest.join('\n\n'),speech=T[plan.t][2]==='speaking',d=node('details','translation'),item=itemOf(plan.t,m.log?.[x.k]?.[0]?.[0]),r=grader.rate(text,{keys:Array.isArray(item?.keys)?item.keys:undefined,target:{photo:40,listening:50,writing:190,wsample:130,talk:250,ssample:260}[plan.t]||120,speech,secs:speech?90:0})
+    d.append(node('summary','',T[plan.t][1]));if(item?.photo)picture(d,item);else d.append(mark(node('p','note',q),q));d.append(mark(node('p','',text||'—'),'a'));if(r.n>=5)grader.bars(d,r.crit);if(r.tips.length){const ul=node('ul','rules');for(const t of r.tips)ul.append(node('li','',t));d.append(ul)}
+    const best=item&&(item.model||item.summary||(plan.t==='writing'?item[3]:''));if(best)grader.model(d,best)
     $('texts').append(d)
    }
   }
+  if(Object.keys(m.log||{}).length)action('📖 راجع الأسئلة والأجوبة الصحيحة',()=>go(link('review')))
   const weak=rank[0]?.[0]
   if(weak)action('ابدأ بالأضعف: '+T[weak][1],()=>go(link(weak)),'primary');action('خطة اليوم',()=>go(home0));action('راجع أخطاءك',()=>go('/mistakes/'),'muted')
+ }
+
+ const itemOf=(t,i)=>Number.isInteger(i)?shelf.list(t)[i]:null
+ const picture=(host,p)=>{const box=node('div');box.innerHTML=tasks.shot(p);host.append(...box.childNodes)}
+ // Every question of the last test with its right answer. The real test never shows this.
+ function review(){
+  const m=plus.read().me.lastExam;if(!m?.log)return home()
+  page('مراجعة الأسئلة','<p>افتح أي جزء لترى أسئلته وأجوبتها الصحيحة. هنا تتعلم من الاختبار أكثر مما تتعلم من الدرجة.</p><div id="parts"></div>')
+  // A line runs in the direction of its first text, so an English sentence and its answer read from the left.
+  const row=(host,ok,first)=>{const p=mark(node('p','solved'),first);if(ok!=null)p.append(node('b',ok?'good':'bad',ok?'✓':'✕'),' ');host.append(p);return p}
+  const line=(host,ok,text,sound)=>{const p=row(host,ok,text);p.append(node('span','',text));if(sound)action('🔊',()=>tasks.say(text,sound),'hear',p).setAttribute('aria-label','اسمع');return p}
+  const pair=(host,ok,q,a)=>row(host,ok,q||a).append(node('span','',q),' ',mark(node('mark','',a),a))
+  const show={
+   blanks:(d,list,got)=>list.forEach((i,n)=>{const [t,,arabic]=detData.blanks[i]||[];if(!t)return;const [a,w,b]=t.split(/[{}]/),p=line(d,got[n]==='1',a);p.append(node('mark','',w),node('span','',b),' ',mark(node('small','',arabic),arabic))}),
+   dictation:(d,list,got)=>list.forEach((i,n)=>line(d,got[n]==='1',bankX.dictation[i][0],{file:'d'+i})),
+   cloze:(d,[i])=>{const [t,text]=bankX.cloze[i];d.append(mark(node('h4','',t),t));line(d,null,text)},
+   reading:(d,[i],got)=>{
+    const p=bankX.reading[i]
+    for(const t of p.text){const el=mark(node('p','solved'),'a');for(const bit of t.split(/(\{\w+\})/)){const k=bit.match(/^\{(\w+)\}$/)?.[1];if(k)el.append(node('mark','',k==='gap'?p.missing[0]:p.gaps[k][0]));else el.append(bit)}d.append(el)}
+    const rows=[['الفراغات',p.gaps.map(g=>g[0]).join(', ')],['الجملة الناقصة',p.missing[0]],[p.find[0][0],p.find[0][2]],[p.find[1][0],p.find[1][2]],['فكرة النص',p.idea[0]],['العنوان',p.titles[0]]]
+    rows.forEach(([q,a],n)=>pair(d,got[n]==='1',q,a))
+   },
+   listening:(d,[i],got)=>{
+    const c=bankX.listening[i],face=(c.who==='professor'?'p':'')+c.voice
+    line(d,null,c.story,{who:'f',file:'l'+i});for(const [a,b] of c.fill)pair(d,got[0]==='1',a,b)
+    c.turns.forEach(([say,best],n)=>{if(say)line(d,null,say,{who:face,file:'l'+i+'-'+n});pair(d,got[n+1]==='1','',best)})
+   }
+  }
+  for(const x of plans[m.kind]||[]){
+   const [list,got='']=m.log[x.k]||[];if(!list?.length||!show[x.t])continue
+   const d=node('details','translation'),right=[...got].filter(c=>c==='1').length;d.append(node('summary','',T[x.t][1]+(got.length>1?' • '+ar(right)+' من '+ar(got.length):'')))
+   // Opened parts are built on demand, so a long report opens at once.
+   d.ontoggle=()=>{if(d.open&&!d.dataset.full){d.dataset.full=1;try{show[x.t](d,list,got)}catch{}}};$('parts').append(d)
+  }
+  action('التقرير',()=>go(link('result')),'primary');action('راجع أخطاءك',()=>go('/mistakes/'));action('كل النماذج',()=>go(link('tests')),'muted')
  }
 
  // ---- tools ----
@@ -268,10 +382,15 @@ const exam=(()=>{
  }
  function open(task){
   migrate()
-  if(T[task])return intro(task)
   const id=new URLSearchParams(location.search).get('id')
+  if(T[task])return shelf.need(()=>intro(task))
   if(task==='lab'&&T[id])return strategy(id)
-  const to={mock:()=>test('exam'),quick:()=>test('quick'),warm,guide,kit,rules,calc,check,result}[task];(to||home)()
+  if(task==='all'&&numbered.includes(id))return shelf.need(()=>library(id))
+  if(tabs.some(t=>t[0]===task))return home(task)
+  if(task==='result'){page('تقرير آخر اختبار','<p role="status">جارٍ التحميل…</p>');shelf.load().then(result,result);return}
+  const bank={mock:()=>test('exam',id?id-1:undefined),quick:()=>test('quick'),warm,review}[task]
+  if(bank)return shelf.need(bank)
+  ;({guide,kit,rules,calc,check}[task]||home)()
  }
  return {open,test,plans,practice,todayPlan}
 })()

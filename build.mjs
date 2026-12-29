@@ -17,6 +17,7 @@ import {cpSync,rmSync,readdirSync,unlinkSync} from 'node:fs'
 import {transformSync} from 'esbuild'
 import obfuscator from 'javascript-obfuscator'
 import {pack,engine} from './lang/pack.mjs'
+import {pack as questions,speech,here as bankFolder} from './bank/pack.mjs'
 const out='dist'
 rmSync(out,{force:true,recursive:true})
 cpSync('public',out,{recursive:true})
@@ -39,8 +40,20 @@ const linked=body=>read('keep.js')+'\n;'+read('cloud.js')+'\n;keep.ready(()=>clo
 put('play.js',compile(linked('const bank=window.whBank||'+JSON.stringify(sizes)+'.map(length=>({length}));'+parts.map(read).join('\n;\n')),5281))
 for(const f of parts)unlinkSync(out+'/'+f)
 // The exam section has its own bundle, so its question bank never slows down the other pages.
-const examParts=['exam-data.js','exam-coach.js','scenes.js','exam-rate.js','exam-tasks.js','exam.js']
-const examBundle='window.whExam=api=>{const {$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,leave}=api\n'+examParts.map(read).join('\n;\n')+'\nreturn exam}'
+// It comes from the text files in bank/, and every item is checked there.
+const quiz=questions()
+if(quiz.faults.length)throw Error('Check the question bank:\n'+quiz.faults.join('\n'))
+// A recording is used only while it still says exactly what the question says.
+const recorded=existsSync(bankFolder+'audio.json')?JSON.parse(readFileSync(bankFolder+'audio.json','utf8')):{},spoken=speech(quiz)
+const audio=Object.fromEntries(spoken.filter(c=>recorded[c.file]===c.hash&&existsSync('public/audio/'+c.file+'.mp3')).map(c=>[c.file,c.hash.slice(0,6)]))
+if(Object.keys(audio).length<spoken.length)console.log((spoken.length-Object.keys(audio).length)+' of '+spoken.length+' sentences have no recording yet and use the voice of the device (see bank/record.mjs)')
+const art=createHash('sha256')
+for(const f of readdirSync('public/photos').sort())art.update(f).update(readFileSync('public/photos/'+f))
+const short=Function(readFileSync('public/det-data.js','utf8')+';return detData')(),q=quiz.bank,drawn=q.photos.filter(p=>p.scene).length
+const counts={select:(vocab.match(/(?:^|\|)[a-z]+(?= [\u0621-\u064a])/gm)||[]).length+[short.fake,short.easyFake,short.hardFake,...Object.values(quiz.fakes)].reduce((n,l)=>n+l.length,0),blanks:short.blanks.length+quiz.blanks.length,cloze:q.cloze.length,dictation:q.dictation.length,reading:q.reading.length,listening:q.listening.length,photo:q.photos.length-drawn,drawn,writing:q.writing.length,speak:q.speaking.length,talk:q.talk.length,sample:q.samples.length,tests:quiz.tests.length}
+put('bank.json',JSON.stringify({bank:quiz.bank,blanks:quiz.blanks,fakes:quiz.fakes,tests:quiz.tests,counts,small:quiz.small,audio,art:art.digest('hex').slice(0,6)}))
+const examParts=['exam-bank.js','exam-coach.js','scenes.js','exam-rate.js','exam-tasks.js','exam.js']
+const examBundle='window.whExam=api=>{const {$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,leave}=api\nconst counts='+JSON.stringify(counts)+'\n'+examParts.map(read).join('\n;\n')+'\nreturn exam}'
 for(const f of examParts)unlinkSync(out+'/'+f)
 put('exam.js',compile(examBundle,5377))
 put('read.js',compile(linked(read('read.js')),5062))
@@ -52,7 +65,7 @@ unlinkSync(out+'/lang.js')
 const {data,faults}=pack()
 if(faults.length)throw Error('Check the dictionaries:\n'+faults.join('\n'))
 put('en.js',transformSync('(()=>{const DATA='+JSON.stringify(data)+'\n'+engine()+'\n})()',{minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code)
-let sw=read('sw.js').replace('2026-12-r5','2026-12-r17').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js','/words.js','/exam.js'")
+let sw=read('sw.js').replace('2026-12-r5','2026-12-r17').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js','/words.js','/exam.js','/bank.json'")
 put('sw.js',transformSync(sw,{minify:true,target:'es2020'}).code)
 const css=str=>transformSync(str,{loader:'css',minify:true,legalComments:'none'}).code
 for(const f of ['read.css','style.css'])put(f,css(read(f)))

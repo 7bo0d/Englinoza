@@ -2,7 +2,7 @@
 // (content, coherence, grammar, lexis and, for speech, fluency) but only measures what a page can count.
 const grader=(()=>{
  const {node,mark}=drill
- const norm=t=>t.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[“”]/g,'"')
+ const norm=t=>t.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’‘]/g,"'").replace(/[“”]/g,'"')
  const wordsOf=t=>norm(t).match(/[a-z0-9]+(?:'[a-z]+)*/g)||[]
  function distance(a,b){
   let row=Array.from({length:b.length+1},(_,i)=>i)
@@ -86,8 +86,11 @@ const grader=(()=>{
   [/ ,|,[A-Za-z]/,'ضع المسافة بعد الفاصلة وليس قبلها.']]
  const typos={becouse:'because',becuse:'because',wich:'which',thier:'their',enviroment:'environment',goverment:'government',recieve:'receive',definately:'definitely',seperate:'separate',alot:'a lot',diffrent:'different',diffrant:'different',realy:'really',beleive:'believe',belive:'believe',untill:'until',tommorow:'tomorrow',begining:'beginning',writting:'writing',studing:'studying',oportunity:'opportunity',nowdays:'nowadays',exemple:'example',langauge:'language',adress:'address',knowlege:'knowledge',tecnology:'technology',technolgy:'technology',succes:'success',neccessary:'necessary',necessery:'necessary',foriegn:'foreign',freind:'friend',freinds:'friends',peaple:'people',poeple:'people',shoud:'should',coud:'could',experiance:'experience',importent:'important',benifit:'benefit',childern:'children',buisness:'business',intresting:'interesting',usualy:'usually',finaly:'finally',beautifull:'beautiful',helpfull:'helpful',usefull:'useful',carrer:'career',teatcher:'teacher',sitted:'sat',buyed:'bought',teached:'taught',goed:'went'}
  let hard
+ // The words that make a question what it is, without words that fit every question.
+ const common=new Set('about people person someone anyone everyone something anything everything think thinking thought other others which what when where while would could should might must have your yours their they them this that these those there describe description explain explanation opinion view reason reasons give given example examples agree disagree discuss both side sides more most much many less better best good important importance time times thing things make makes made take takes talk tell question answer support believe prefer place places life lives world year years feel felt like likes with without from into than then does some every each always never often usually long still just also even only way ways kind kinds want wants need needs help helps used uses know known last first extent happened happen'.split(' '))
+ const topic=texts=>[...new Set(wordsOf(texts.join(' ').replaceAll('|',' ')).filter(w=>w.length>3&&!common.has(w)).map(stem))]
  const variants=w=>[w,w.replace(/s$/,''),w.replace(/es$/,''),w.replace(/d$/,''),w.replace(/ed$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/ies$/,'y'),w.replace(/ied$/,'y'),w.replace(/ly$/,'')]
- function rate(text,{target=100,keys,speech=false,secs,gaps=0}={}){
+ function rate(text,{target=100,keys,topic,speech=false,secs,gaps=0}={}){
   const words=wordsOf(text).filter(w=>/[a-z]/.test(w)),set=new Set(words),n=words.length
   if(n<5)return {pct:0,n,tips:['الجواب قصير جداً ولا يمكن تقييمه.'],facts:[],crit:{}}
   hard??=new Set(bank.slice(3).flat().map(r=>r[0].toLowerCase()))
@@ -125,7 +128,10 @@ const grader=(()=>{
   if(set.size/n<.3)pct*=.5
   // Good English about something else is off topic.
   if(keys&&cover<.26)pct*=.5
+  const stems=topic?.length>4&&n>=25?new Set(words.map(stem)):null,off=stems&&!topic.some(t=>stems.has(t)||t.length>4&&words.some(w=>w.startsWith(t)))
+  if(off)pct*=.5
   const tips=[]
+  if(off)tips.push('لم نجد في جوابك أي كلمة من موضوع السؤال. تأكد أنك تجيب عن المطلوب.')
   if(spelling.length)tips.push('إملاء: '+spelling.slice(0,3).map(w=>w+' ← '+typos[w]).join('، '))
   tips.push(...found)
   if(size<.8)tips.push('زد الطول: الهدف نحو '+target+' كلمة.')
@@ -158,5 +164,5 @@ const grader=(()=>{
   if(answer)model(host,answer,label)
   host.append(node('p','note',speech?'يقيس المتصفح الكلمات التي التقطها والسرعة والوقفات، ولا يقيس النطق نفسه. أعلى تقدير آلي هنا ١٣٥.':'التقييم آلي يقيس الطول والتنوّع والروابط وأخطاء شائعة ولا يفهم المعنى، لذلك أعلى تقدير يعطيه ١٣٥. اطلب رأي معلّم في كتابتك.'))
  }
- return {rate,dictate,showDiff,feedback,bars,model,has,same,wordsOf,near}
+ return {rate,topic,dictate,showDiff,feedback,bars,model,has,same,wordsOf,near}
 })()

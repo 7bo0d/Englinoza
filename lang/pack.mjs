@@ -5,6 +5,7 @@
 import {readFileSync,readdirSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
 import {dirname} from 'node:path'
+import {pack as questions} from '../bank/pack.mjs'
 export const here=dirname(fileURLToPath(import.meta.url))+'/'
 const file=f=>readFileSync(here+f,'utf8')
 export const core=Function(file('core.js')+';return language')()
@@ -12,9 +13,11 @@ export const engine=()=>file('core.js')+'\n'+file('engine.js')
 export function pack(){
  const {digits,number,edges,keyOf}=core({ui:{},notes:{},patterns:[]})
  const ui={},notes={},patterns=[],from={},faults=[]
- for(const f of readdirSync(here).filter(f=>/^(ui|notes).*\.txt$/.test(f)).sort()){
+ // The situations of the conversations are written in both languages in the folder bank/.
+ const scenes=questions().scenes.map(([arabic,english])=>arabic+' == '+english).join('\n'),text=f=>f==='ui-scenes.txt'?scenes:file(f)
+ for(const f of [...readdirSync(here),'ui-scenes.txt'].filter(f=>/^(ui|notes).*\.txt$/.test(f)).sort()){
   const note=f.startsWith('notes')
-  file(f).split('\n').forEach((line,i)=>{
+  text(f).split('\n').forEach((line,i)=>{
    if(!line.trim()||line.startsWith('//'))return
    const at=f+':'+(i+1),cut=line.indexOf(' == ')
    if(cut<0)return faults.push(at+' has no " == "')

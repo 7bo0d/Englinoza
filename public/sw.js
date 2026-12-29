@@ -4,9 +4,10 @@ self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ids=>Promise.
 self.addEventListener('fetch',event=>{
  const req=event.request,url=new URL(req.url)
  if(req.method!=='GET'||url.origin!==location.origin||url.pathname.startsWith('/.netlify/')||req.headers.has('range'))return
- const key=url.origin+url.pathname
+ // Recordings and photographs carry their version in the address, so they outlive an update of the site.
+ const media=/^\/(audio|photos)\//.test(url.pathname),key=url.origin+url.pathname+(media?url.search:'')
  const response=(async()=>{
-  const cache=await caches.open(version)
+  const cache=await caches.open(media?'whMedia-1':version)
   const cached=await cache.match(key)
   if(cached)return cached
   try{

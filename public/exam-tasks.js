@@ -4,19 +4,23 @@ const tasks=(()=>{
  const {node,mark,countdown,clock}=drill,{T,mean,estimate,tick}=det
  const {rate,dictate,showDiff,feedback,bars,model,has,same,wordsOf}=grader
  const hard=[.4,.4,.6,.8,.93],names=['A2','A2','B1','B2','C1']
- const pick=a=>a[Math.floor(Math.random()*a.length)]
- // Choose material close to the learner's level that was not seen lately.
- function fresh(kind,list,{at,level,ok}={}){
+ // Choose material close to the learner's level that was not seen lately. A number in id asks for one item.
+ function fresh(kind,list,{at,level,ok,id}={}){
   const key='seen'+kind,seen=[plus.read().me[key]].flat().filter(Number.isInteger)
   let best=-1,low=Infinity
-  list.forEach((x,i)=>{
+  if(list[id])best=id
+  else list.forEach((x,i)=>{
    if(ok&&!ok(x,i))return
-   const k=seen.indexOf(i),cost=(at==null?0:Math.abs(hard[level(x)]-at))+(k<0?0:.3+k/list.length)+Math.random()*(at==null?.25:.06)
+   const k=seen.indexOf(i),cost=(at==null?0:Math.abs(hard[level(x)]-at))+(k<0?0:.3+k/list.length)+(shelf.kept(kind,i)?.25:0)+Math.random()*(at==null?.2:.06)
    if(cost<low){low=cost;best=i}
   })
+  if(best<0)return best
   plus.edit(p=>{p.me[key]=[...seen.filter(x=>x!==best),best].slice(-Math.ceil(list.length*.7))})
   return best
  }
+ // lv: 0 follows the learner, 1 easy (up to B1), 2 medium (B2), 3 hard (C1).
+ const within=(lv,l)=>!lv||(lv===1?l<=2:l===lv+1)
+ const hush=()=>{tape.stop();narrator.stop()}
  function frame(title,html,{id,mock}={}){
   drill.setKeys(null)
   page(title,'<div class="drill det"><div class="drillHead"><span id="step"></span><b id="drillClock" dir="ltr"></b></div><progress id="left" max="1" value="1"></progress>'+html+'<div id="drillMsg" role="status"></div></div>')
@@ -29,8 +33,9 @@ const tasks=(()=>{
  const timer=(until,secs,end)=>{const bar=$('left');return countdown(until,n=>{tick(n);if(bar)bar.value=Math.min(1,n/secs)},end)}
  const leaveButton=exit=>exit&&action('خروج',exit,'muted')
  const note=(ok,text)=>{const m=$('drillMsg');m.className=ok?'good':'bad';m.append(node('b','',text))}
- // Speak a line. end runs when the audio is over, and also when there is no audio at all.
- function say(text,{who='',exam,slow,end,fail}={}){
+ // Speak a line: the recording if there is one, otherwise the voice of the device. end runs when the audio
+ // is over, and also when there is no audio at all.
+ function say(text,{who='',exam,slow,end,fail,file}={}){
   const p={...narrator.prefs()},kind=who.at(-1),faces=lab.querySelectorAll('.portrait.on')
   if(exam)p.rate=1;if(slow)p.rate=.6
   if(kind&&p.kind!==kind){p.kind=kind;p.name=''}
@@ -38,8 +43,10 @@ const tasks=(()=>{
   const close=()=>{over=true;clearTimeout(guard);faces.forEach(f=>f.classList.remove('talking'))}
   // Some devices never report the end of speech.
   const guard=setTimeout(()=>{if(!over){close();end?.()}},(text.split(' ').length*.7/p.rate+6)*1000)
-  leave(close);faces.forEach(f=>f.classList.add('talking'))
-  narrator.speak(text,()=>{if(over)return;close();fail?.();end?.()},p,cut=>{if(over)return;close();if(!cut)end?.()})
+  leave(()=>{close();tape.stop()});faces.forEach(f=>f.classList.add('talking'))
+  const device=()=>{if(over)return;tape.stop();narrator.speak(text,()=>{if(over)return;close();fail?.();end?.()},p,cut=>{if(over)return;close();if(!cut)end?.()})}
+  if(tape.has(file))tape.play(file,slow?.7:exam?1:Math.min(1.25,p.rate+.1),()=>{if(over)return;close();end?.()},device,()=>{if(!over)close()})
+  else device()
  }
  function box(pre,len,label){
   const w=node('span','cw',pre),f=node('input')
@@ -48,14 +55,14 @@ const tasks=(()=>{
   w.append(f);return {w,f}
  }
  // ---- Fill in the Blanks ----
- function blanks({mock,n=8,at=.5,done,exit}){
+ function blanks({mock,n=8,at=.5,lv,done,exit}){
   const pool=detData.blanks.map(([text,l,ar,flag],i)=>({i,text,l:+l,ar,flag,a:text.match(/\{(\w+)\}/)[1]})),used=new Set(),marks=[],trail=[]
   let i=0,right=0
   const show=()=>{
-   if(i===n)return done(estimate(marks,at),{raw:right+' من '+n,trail})
+   if(i===n)return done(estimate(marks,at),{raw:right+' من '+n,trail,ids:[...used]})
    const now=marks.length?estimate(marks,at):at,want=i===Math.min(2,n-2)?'s':i===Math.min(4,n-1)?'c':''
    // Every set has at least one clue word item and one fixed word pair.
-   const x=pool[fresh('blanks',pool,{at:now,level:q=>q.l,ok:q=>!used.has(q.i)&&(!want||q.flag===want)})]
+   const get=want=>fresh('blanks',pool,{at:now,level:q=>q.l,ok:q=>!used.has(q.i)&&within(lv,q.l)&&(!want||q.flag===want)}),first=get(want),x=pool[first<0?get(''):first]
    used.add(x.i)
    const cut=Math.max(1,Math.floor(x.a.length/2)),[before,after]=x.text.split(/\{\w+\}/),{w,f}=box(x.a.slice(0,cut),x.a.length-cut)
    frame(T.blanks[1],'<p class="ask">أكمل الكلمة الناقصة</p><div class="passage one" dir="ltr" lang="en"></div>',{id:'blanks',mock})
@@ -90,8 +97,8 @@ const tasks=(()=>{
    })
   })
  }
- function cloze({mock,at=.5,done,exit}){
-  const [title,text,level]=bankX.cloze[fresh('cloze',bankX.cloze,{at,level:x=>x[2]})]
+ function cloze({mock,at=.5,lv,id,among,done,exit}){
+  const no=fresh('cloze',bankX.cloze,{at,id,level:x=>x[2],ok:(x,i)=>among?among.includes(i):within(lv,x[2])}),[title,text,level]=bankX.cloze[no]
   frame(T.cloze[1],'<p class="ask">اكتب الحروف الناقصة في كل كلمة</p><h3 dir="ltr" lang="en"></h3><div class="passage" dir="ltr" lang="en"></div>',{id:'cloze',mock})
   lab.querySelector('h3').textContent=title
   const host=lab.querySelector('.passage'),fields=[]
@@ -114,20 +121,21 @@ const tasks=(()=>{
    for(const {f,w,t} of fields){const ok=same(t.pre+t.rest.toLowerCase(),t.pre+f.value.trim().toLowerCase());if(ok)right++;f.disabled=true;w.classList.add(ok?'good':'bad');if(!ok&&!mock)w.append(node('b','',t.pre+t.rest))}
    const share=right/fields.length;logPlay(share>=.8)
    // At the right level a learner completes about three words in four, so aim slightly below the text.
-   done(estimate([[hard[level]-.1,share,6,0]],at),{raw:right+' من '+fields.length+' كلمة',trail:[[names[level],share>=.75]]})
+   done(estimate([[hard[level]-.1,share,6,0]],at),{raw:right+' من '+fields.length+' كلمة',trail:[[names[level],share>=.75]],ids:[no]})
   }
  }
  // ---- Listen and Type ----
- function dictation({mock,n=5,at=.5,done,exit}){
-  const marks=[],trail=[],scores=[];let i=0
+ function dictation({mock,n=5,at=.5,lv,done,exit}){
+  const marks=[],trail=[],scores=[],ids=[];let i=0
   const show=()=>{
-   if(i===n)return done(estimate(marks,at),{raw:Math.round(mean(scores)*100)+'% تطابق',trail})
-   const [text,l]=bankX.dictation[fresh('dictation',bankX.dictation,{at:marks.length?estimate(marks,at):at,level:x=>+x[1]})]
+   if(i===n)return done(estimate(marks,at),{raw:Math.round(mean(scores)*100)+'% تطابق',trail,ids})
+   const no=fresh('dictation',bankX.dictation,{at:marks.length?estimate(marks,at):at,level:x=>+x[1],ok:(x,i)=>!ids.includes(i)&&within(lv,+x[1])}),[text,l]=bankX.dictation[no],file='d'+no
+   ids.push(no)
    frame(T.dictation[1],'<p class="ask">اكتب الجملة التي تسمعها، مع علامات الترقيم</p><div class="pair" id="gBtns"></div><div id="write"></div><div id="diff"></div>',{id:'dictation',mock})
    $('step').textContent=(i+1)+' من '+n
    let left=3,over=false
    const fail=()=>{if($('drillMsg'))$('drillMsg').textContent='النطق غير متاح على هذا الجهاز. يمكنك تخطّي الجملة.'}
-   const hear=slow=>{if(!left)return;left--;label();say(text,{exam:mock,slow,fail})}
+   const hear=slow=>{if(!left)return;left--;label();say(text,{exam:mock,slow,fail,file})}
    const play=action('',()=>hear(),'hear',$('gBtns')),calm=mock?null:action('🐢 أبطأ',()=>hear(true),'hear',$('gBtns'))
    const label=()=>{play.textContent=left?'🔊 اسمع • بقي '+left:'انتهت مرات الاستماع';play.disabled=!left;if(calm)calm.disabled=!left}
    const t=area($('write'),240);t.rows=3
@@ -136,14 +144,14 @@ const tasks=(()=>{
    leaveButton(exit)
    const stop=timer(Date.now()+60000,60,()=>check())
    function check(skipped){
-    if(over)return;over=true;stop();narrator.stop()
+    if(over)return;over=true;stop();hush()
     const r=dictate(text,skipped?'':t.value)
     // Missing one word in ten still shows weak listening, so closeness is squared.
     marks.push([hard[l]-.05,r.p>=.97?1:r.p**2,1.6,0]);trail.push([names[l],r.p>=.85]);scores.push(r.p);logPlay(r.p>=.9)
     i++;if(mock)return show()
     t.disabled=true;send.remove();skip.remove()
     showDiff($('diff'),r.ops);note(r.p>=.9,'التطابق '+Math.round(r.p*100)+'%');for(const x of r.tips)$('drillMsg').append(node('p','',x))
-    action('🔊 اسمعها وأنت تقرأ',()=>say(text),'hear',$('drillMsg'))
+    action('🔊 اسمعها وأنت تقرأ',()=>say(text,{file}),'hear',$('drillMsg'))
     action(i===n?'النتيجة':'التالي',show,'primary',$('drillMsg')).focus({preventScroll:true})
    }
    hear();t.focus({preventScroll:true})
@@ -184,17 +192,17 @@ const tasks=(()=>{
   }
   return {grade,lock(core){host.onpointerdown=host.onclick=host.onkeydown=null;const [a,b]=find(core);spans.forEach((s,i)=>{if(i>=a&&i<=b)s.classList.add('right')})}}
  }
- function reading({mock,at=.5,kind,secs,done,exit}){
-  const p=bankX.reading[fresh('reading',bankX.reading,{at,level:x=>x.level,ok:x=>!kind||x.kind===kind})]
+ function reading({mock,at=.5,kind,secs,lv,id,done,exit}){
+  const no=fresh('reading',bankX.reading,{at,id,level:x=>x.level,ok:x=>(!kind||x.kind===kind)&&within(lv,x.level)}),p=bankX.reading[no]
   secs||=p.kind==='n'?480:420
   const until=Date.now()+secs*1000,steps=['gaps','missing','find0','find1','idea','title'],marks=[],trail=[],b=hard[p.level]
   const asks={gaps:'أكمل الجمل: اختر الكلمة الأنسب لكل فراغ',missing:'أكمل النص: أي جملة تناسب الفراغ؟',idea:'ما الفكرة التي يعبّر عنها النص؟',title:'ما أفضل عنوان للنص؟'}
   const full=p.text.map(t=>t.replace(/\{(\d)\}/g,(_,k)=>p.gaps[k][0]).replace('{gap}',p.missing[0]))
   let step=0,over=false,points=0
   const end=()=>{
-   if(over)return;over=true;narrator.stop()
+   if(over)return;over=true;hush()
    while(marks.length<6){const k=marks.length;marks.push([b,0,k?1.2:2.4,0])}
-   done(estimate(marks,at),{raw:(Math.round(points*10)/10)+' من 6 مهمّات',trail})
+   done(estimate(marks,at),{raw:(Math.round(points*10)/10)+' من 6 مهمّات',trail,ids:[no]})
   }
   const show=()=>{
    if(step===6)return end()
@@ -236,11 +244,12 @@ const tasks=(()=>{
  }
  // ---- Interactive Listening: complete the scenario, respond, then summarize ----
  const flaws={r:'هذا الرد لا يجيب عن الكلام.',s:'هذا الرد يخالف الموقف.',p:'الضمير هنا يعود لشخص آخر.',f:'الأسلوب لا يناسب هذا الشخص.',x:'هذا الرد يضيف معلومة غير صحيحة.'}
- function listening({mock,at=.5,who,done,exit}){
-  const c=bankX.listening[fresh('listening',bankX.listening,{ok:x=>!who||x.who===who})]
+ function listening({mock,at=.5,who,id,done,exit}){
+  const no=fresh('listening',bankX.listening,{id,ok:x=>!who||x.who===who}),c=bankX.listening[no]
+  tape.warm(['l'+no,...c.turns.map((_,k)=>'l'+no+'-'+k)])
   const face=(c.who==='professor'?'p':'')+c.voice,secs=390,until=Date.now()+secs*1000,b={professor:.74,student:.64,staff:.58}[c.who]
   const marks=[],trail=[],log=[];let i=0,right=0,filled=0,late=false
-  const scenario=()=>say(c.story,{who:'f',exam:mock,fail:()=>{const el=$('story');if(el){el.hidden=false;el.textContent=c.story}}})
+  const scenario=()=>say(c.story,{who:'f',exam:mock,file:'l'+no,fail:()=>{const el=$('story');if(el){el.hidden=false;el.textContent=c.story}}})
   const head='<div class="caller">'+scenes.portrait(face)+'</div>'
   function complete(){
    frame(T.listening[1],head+'<p class="ask">اسمع الموقف ثم أكمل الجمل. تُقبل كلماتك الخاصة.</p><div id="gBtns"></div><p class="prompt" id="story" dir="ltr" lang="en" hidden></p><div class="fills" dir="ltr" lang="en"></div>',{id:'listening',mock})
@@ -251,7 +260,7 @@ const tasks=(()=>{
    const stop=timer(until,secs,()=>{late=true;send()}),btn=action(mock?'التالي':'تحقّق',()=>send(),'primary');leaveButton(exit)
    scenario()
    function send(){
-    if(over)return;over=true;stop();btn.remove();narrator.stop()
+    if(over)return;over=true;stop();btn.remove();hush()
     for(const {row,f,answer,ideas} of fields){
      const words=wordsOf(f.value),s=words.length?ideas.filter(k=>has(k,words)).length/ideas.length:0
      filled+=s/fields.length;marks.push([b-.08,s,.8,0]);f.disabled=true
@@ -278,11 +287,11 @@ const tasks=(()=>{
     $('step').textContent='٢ • الرد '+(i+1)+' من '+c.turns.length;$('gBtns').replaceChildren()
     lab.querySelector('.ask').textContent=line?'اختر أفضل رد':'أنت تبدأ المحادثة. اختر الجملة الأنسب.'
     const said=line&&bubble('them','🔊 …')
-    if(line){busy=true;lab.querySelector('.portrait').classList.add('on');say(line,{who:face,exam:mock,end:()=>{busy=false},fail:()=>{said.textContent=line}})}
+    if(line){busy=true;lab.querySelector('.portrait').classList.add('on');say(line,{who:face,exam:mock,file:'l'+no+'-'+i,end:()=>{busy=false},fail:()=>{said.textContent=line}})}
     const options=shuffle([[answer,''],...wrong.map(w=>/^[rspfx]\|/.test(w)?[w.slice(2),w[0]]:[w,'r'])])
     for(const [o,code] of options){
      const x=action(o,()=>{
-      if(used)return;used=true;narrator.stop();busy=false
+      if(used)return;used=true;hush();busy=false
       const ok=o===answer;if(ok)right++;logPlay(ok);marks.push([b,ok?1:0,1,1/options.length]);trail.push(['رد '+(i+1),ok])
       if(said)said.textContent=line
       const mine=bubble('me '+(ok?'ok':'fixed'),(ok?'✓ ':'')+answer)
@@ -297,7 +306,7 @@ const tasks=(()=>{
   }
   function recap(){
    compose({id:'listening',title:T.listening[1],step:'٣ • الملخص',ask:'لخّص المحادثة بجمل كاملة: من؟ ولماذا؟ وماذا اتفقا؟',secs:75,target:50,keys:c.keys,mock,limit:900,answer:c.summary,label:'ملخص نموذجي',chips:[['من ولماذا','I spoke to '],['المشكلة','The main issue was that '],['الاقتراح','It was suggested that '],['الاتفاق','In the end, we agreed to ']],q:'Summarize the conversation.',
-    done:(s,info)=>done(.85*estimate(marks,at)+.15*s,{...info,raw:'ردود صحيحة '+right+' من '+c.turns.length,trail,summary:s})})
+    done:(s,info)=>done(.85*estimate(marks,at)+.15*s,{...info,raw:'ردود صحيحة '+right+' من '+c.turns.length,trail,summary:s,ids:[no]})})
   }
   complete()
  }
@@ -318,7 +327,7 @@ const tasks=(()=>{
   t.setRangeText(gap+text,t.selectionStart,t.selectionEnd,'end');t.dispatchEvent(new Event('input'));t.focus()
  }
  const opinion=[['رأيك','In my view, '],['السبب','The main reason is that '],['مثال','For instance, '],['الرأي الآخر','Admittedly, '],['النتيجة','As a result, '],['الخاتمة','For these reasons, ']]
- function compose({id,title,step='',prompt,image='',ask,secs,prep=0,target,keys,mock,draft,chips=opinion,answer,label,q=prompt,limit=4000,exit,done}){
+ function compose({id,title,step='',prompt,image='',ask,secs,prep=0,target,keys,topic,mock,draft,chips=opinion,answer,label,q=prompt,limit=4000,exit,done}){
   frame(title,image+(prompt?'<div class="prompt" dir="ltr" lang="en"></div>':'')+'<p class="ask"></p><div id="write"></div>',{id,mock})
   if(prompt)lab.querySelector('.prompt').textContent=prompt
   $('step').textContent=step
@@ -333,8 +342,8 @@ const tasks=(()=>{
   function send(){
    if(over)return
    over=true;halt();btn.remove();out?.remove();t.disabled=true;draft?.clear();$('drillMsg').textContent=''
-   const r=rate(t.value,{target,keys});logPlay(r.pct>=.6)
-   if(!mock){lab.querySelector('.chips')?.remove();feedback(lab,r,{answer,label});improve(lab,t.value,r,{target,keys})}
+   const r=rate(t.value,{target,keys,topic});logPlay(r.pct>=.6)
+   if(!mock){lab.querySelector('.chips')?.remove();feedback(lab,r,{answer,label});improve(lab,t.value,r,{target,keys,topic})}
    done(r.pct,{text:t.value,q,raw:r.n+' كلمة'})
   }
  }
@@ -352,9 +361,19 @@ const tasks=(()=>{
   },'',wrap)
  }
  const photoChips=[['عام','This picture shows '],['في المقدّمة','In the foreground, '],['في الخلفية','In the background, '],['تفصيل','who is wearing '],['تخمين','They seem to be ']]
- function photo({mock,step,done,exit}){
-  const p=bankX.photos[fresh('photo',bankX.photos)]
-  compose({id:'photo',title:T.photo[1],step,image:scenes.draw(p.scene),ask:'صِف الصورة بجملة كاملة أو أكثر',secs:60,target:40,keys:p.keys,mock,limit:900,chips:photoChips,answer:p.model,q:'Photo: '+p.scene,exit,done})
+ // Real photographs, as in the test. When one cannot be loaded, a drawing takes its place.
+ function picture(title,id,run){
+  const all=bankX.photos,drawn=()=>{const no=fresh('photo',all,{ok:x=>x.scene});run(all[no],no,scenes.draw(all[no].scene))}
+  const no=fresh('photo',all,{id,ok:x=>x.photo}),p=all[no]
+  if(!p?.photo)return p?run(p,no,scenes.draw(p.scene)):drawn()
+  page(title,'<p role="status">جارٍ تحميل الصورة…</p>')
+  const img=new Image();let over=false
+  const settle=ok=>{if(over)return;over=true;clearTimeout(late);ok?run(p,no,shot(p)):drawn()},late=setTimeout(()=>settle(false),12000)
+  leave(()=>{over=true;clearTimeout(late)});img.onload=()=>settle(true);img.onerror=()=>settle(false);img.src=source(p)
+ }
+ const source=p=>'/photos/'+p.photo+'.webp?v='+bankX.art,shot=p=>p.photo?'<img class="scene shot" src="'+source(p)+'" alt="صورة لتصفها">':scenes.draw(p.scene)
+ function photo({mock,step,id,done,exit}){
+  picture(T.photo[1],id,(p,no,image)=>compose({id:'photo',title:T.photo[1],step,image,ask:'صِف الصورة بجملة كاملة أو أكثر',secs:60,target:40,keys:p.keys,mock,limit:900,chips:photoChips,answer:p.model,q:'Photo: '+(p.photo||p.scene),exit,done:(s,info)=>done(s,{...info,ids:[no]})}))
  }
  // Drafts survive closing the page, so a long text is never lost.
  function draft(key,i){
@@ -362,21 +381,27 @@ const tasks=(()=>{
   return {saved:old?.i===i?old.draft:'',store:text=>plus.edit(p=>{p.runs[key]={i,draft:text}}),clear:()=>plus.edit(p=>{delete p.runs[key]})}
  }
  const resumed=(key,list)=>{const old=plus.read().runs[key];return old?.draft&&list[old.i]?old.i:-1}
- function writing({mock,done,exit}){
-  const key=mock?'draftMock':'draftFree',old=resumed(key,bankX.writing),i=old<0?fresh('writing',bankX.writing):old,[prompt,other,themes]=bankX.writing[i]
-  compose({id:'writing',title:T.writing[1],step:'الجزء 1 من 2',prompt,ask:'اكتب جوابك. الهدف نحو ١٢٠ كلمة',prep:30,secs:300,target:120,mock,draft:draft(key,i),answer:i===4?bankX.essay:'',exit,done:(first,a)=>{
+ // An unfinished text is offered again, unless one question was asked for. That one gets a draft of its own.
+ function begun(key,kind,list,id,ok){
+  const old=resumed(key,list)
+  if(list[id]){fresh(kind,list,{id});return [id,old<0||old===id?key:key+id]}
+  return [old<0?fresh(kind,list,{ok}):old,key]
+ }
+ function writing({mock,id,done,exit}){
+  const [i,key]=begun(mock?'draftMock':'draftFree','writing',bankX.writing,id),[prompt,other,themes,best]=bankX.writing[i],topic=grader.topic([prompt,...themes.map(t=>t[0])])
+  compose({id:'writing',title:T.writing[1],step:'الجزء 1 من 2',prompt,ask:'اكتب جوابك. الهدف نحو ١٢٠ كلمة',prep:30,secs:300,target:120,topic,mock,draft:draft(key,i),answer:i===4?bankX.essay:best||'',exit,done:(first,a)=>{
    // The second question is about a side of the topic that the first answer left out.
    const said=wordsOf(a.text),gaps=themes.map(([w,q])=>[w.split('|').filter(k=>has(k,said)).length,q]).sort((x,y)=>x[0]-y[0]),follow=a.text.trim()?gaps[0][1]:other
    const second=()=>{
-    compose({id:'writing',title:T.writing[1],step:'الجزء 2 من 2',prompt:follow,ask:'سؤال متابعة عن جانب لم تذكره. الهدف نحو ٧٠ كلمة بأفكار جديدة',secs:180,target:70,mock,exit,done:(p,b)=>done(.62*first+.38*p,{text:a.text+'\n\n'+b.text,q:prompt+' / '+follow,raw:a.raw+' + '+b.raw})})
+    compose({id:'writing',title:T.writing[1],step:'الجزء 2 من 2',prompt:follow,ask:'سؤال متابعة عن جانب لم تذكره. الهدف نحو ٧٠ كلمة بأفكار جديدة',secs:180,target:70,topic,mock,exit,done:(p,b)=>done(.62*first+.38*p,{ids:[i],text:a.text+'\n\n'+b.text,q:prompt+' / '+follow,raw:a.raw+' + '+b.raw})})
     if(a.text.trim()){const d=node('details','hint');d.append(node('summary','','جوابك الأول'),mark(node('p','',a.text),'a'));lab.querySelector('.ask').before(d)}
    }
    if(mock)second();else{action('سؤال المتابعة',second,'primary');lab.lastElementChild.scrollIntoView({block:'nearest'})}
   }})
  }
- function wsample({mock,done,exit}){
-  const key=mock?'draftSampleMock':'draftSample',old=resumed(key,bankX.samples),i=old<0?fresh('sample',bankX.samples):old
-  compose({id:'wsample',title:T.wsample[1],prompt:bankX.samples[i],ask:'اكتب عن الموضوع. الهدف ١٢٠ إلى ١٥٠ كلمة',prep:30,secs:300,target:130,mock,draft:draft(key,i),exit,done})
+ function wsample({mock,id,done,exit}){
+  const [i,key]=begun(mock?'draftSampleMock':'draftSample','sample',bankX.samples,id)
+  compose({id:'wsample',title:T.wsample[1],prompt:bankX.samples[i],ask:'اكتب عن الموضوع. الهدف ١٢٠ إلى ١٥٠ كلمة',prep:30,secs:300,target:130,topic:grader.topic([bankX.samples[i]]),mock,draft:draft(key,i),exit,done:(p,info)=>done(p,{...info,ids:[i]})})
  }
  // ---- speaking ----
  // Speech goes to the browser's recogniser when it has one. Otherwise only a private recording is made.
@@ -426,7 +451,7 @@ const tasks=(()=>{
  }
  const listenBack=url=>{const host=$('playback');if(!host)return;const a=document.createElement('audio');a.controls=true;a.src=url;host.append(node('p','note','اسمع تسجيلك. يبقى داخل هذه الصفحة فقط ولا يُحفظ.'),a)}
  const skipLabel='تخطّي • لا أستطيع الكلام الآن'
- function speech({id,title,prompt,points,image='',prep=20,secs=90,target=130,keys,map,mock,answer,q=prompt,done,exit}){
+ function speech({id,title,prompt,points,image='',prep=20,secs=90,target=130,keys,topic,map,mock,answer,no,q=prompt,done,exit}){
   frame(title,image+(prompt?'<div class="prompt card" dir="ltr" lang="en"></div>':'')+(mock?'':'<div class="map"></div>')+'<p class="ask"></p><div id="heard" class="heard" dir="ltr" lang="en"></div><div id="playback"></div>',{id,mock})
   if(prompt){const card=lab.querySelector('.card');card.append(node('b','',prompt));if(points){const ul=node('ul');for(const x of points)ul.append(node('li','',x));card.append(ul)}}
   // In practice, a map of the answer lights up as time passes.
@@ -441,39 +466,41 @@ const tasks=(()=>{
   rec.ready=listenBack
   function begin(){
    if(rec.began||over)return
-   halt();narrator.stop();line.textContent='● تكلّم الآن…';btn.textContent='أنهيت الكلام';btn.className='record';btn.onclick=()=>stop()
+   halt();hush();line.textContent='● تكلّم الآن…';btn.textContent='أنهيت الكلام';btn.className='record';btn.onclick=()=>stop()
    rec.start();const from=Date.now(),bar=$('left')
    halt=countdown(from+secs*1000,n=>{tick(n);bar.value=n/secs;const gone=secs-n;let on=true;for(const [el,to] of stages){el.className=gone>=to?'past':on?'now':'';if(gone<to)on=false}},()=>stop())
   }
   function stop(){
    if(over)return;over=true;halt();rec.stop();btn.remove();skip.remove()
-   const finish=p=>{if(answer&&!mock)model(lab,answer);done(p,{text:rec.text,q,raw:rec.manual?'تقييم ذاتي':wordsOf(rec.text).length+' كلمة'})}
+   const finish=p=>{if(answer&&!mock)model(lab,answer);done(p,{text:rec.text,q,ids:[no],raw:rec.manual?'تقييم ذاتي':wordsOf(rec.text).length+' كلمة'})}
    if(rec.manual||!rec.text.trim()){line.textContent=rec.manual?'انتهى التسجيل.':'لم يلتقط المتصفح كلاماً واضحاً.';return self(finish)}
-   const r=rate(rec.text,{target,keys,speech:true,secs:Math.max(rec.secs,secs*.5),gaps:rec.gaps});logPlay(r.pct>=.6)
+   const r=rate(rec.text,{target,keys,topic,speech:true,secs:Math.max(rec.secs,secs*.5),gaps:rec.gaps});logPlay(r.pct>=.6)
    if(!mock){line.textContent='هذا ما التقطه المتصفح من كلامك';feedback(lab,r,{speech:true})}
    finish(r.pct)
   }
  }
  function talkphoto(o){
-  const p=bankX.photos[fresh('photo',bankX.photos)]
-  speech({...o,id:'talkphoto',title:T.talkphoto[1],image:scenes.draw(p.scene),keys:p.keys,target:120,map:[['مشهد عام',15],['الأشخاص',45],['المكان والخلفية',70],['تخمين وختام',90]],answer:p.model,q:'Photo: '+p.scene})
+  picture(T.talkphoto[1],o.id,(p,no,image)=>speech({...o,no,id:'talkphoto',title:T.talkphoto[1],image,keys:p.keys,target:120,map:[['مشهد عام',15],['الأشخاص',45],['المكان والخلفية',70],['تخمين وختام',90]],answer:p.model,q:'Photo: '+(p.photo||p.scene)}))
  }
  function speak(o){
-  const c=bankX.speaking[fresh('speak',bankX.speaking)]
-  speech({...o,id:'speak',title:T.speak[1],prompt:c.q,points:c.points,map:[['افتتاح',10],...c.points.map((_,k)=>['النقطة '+(k+1),Math.round(10+(k+1)*70/c.points.length)]),['ختام',90]]})
+  const no=fresh('speak',bankX.speaking,{id:o.id}),c=bankX.speaking[no]
+  speech({...o,no,id:'speak',title:T.speak[1],prompt:c.q,points:c.points,topic:grader.topic([c.q,...c.points]),answer:c.model,map:[['افتتاح',10],...c.points.map((_,k)=>['النقطة '+(k+1),Math.round(10+(k+1)*70/c.points.length)]),['ختام',90]]})
  }
  function ssample(o){
-  speech({...o,id:'ssample',title:T.ssample[1],prompt:bankX.samples[fresh('sample',bankX.samples)],prep:30,secs:180,target:260,map:[['مقدّمة',25],['الفكرة الأولى + مثال',85],['الفكرة الثانية + مثال',145],['خلاصة',180]]})
+  const no=fresh('sample',bankX.samples,{id:o.id}),q=bankX.samples[no]
+  speech({...o,no,id:'ssample',title:T.ssample[1],prompt:q,topic:grader.topic([q]),prep:30,secs:180,target:260,map:[['مقدّمة',25],['الفكرة الأولى + مثال',85],['الفكرة الثانية + مثال',145],['خلاصة',180]]})
  }
  // A spoken interview: two topics, and each question depends on how the last answer went.
- function talk({mock,topics=2,per=3,at=.5,done,exit}){
-  const who=pick(['f','m']),got=[],total=topics*per,small=['I see.','That is interesting.','Thank you.','Good to know.','Right.']
-  let topic,n=0,last=at
+ // The real test asks three or four questions about each topic.
+ function talk({mock,per=[3,3],id,at=.5,done,exit}){
+  const who='f',got=[],used=[],plan=per.flatMap((n,t)=>Array.from({length:n},(_,k)=>[t,k])),total=plan.length
+  let topic,no,n=0,last=at
   function ask(){
    if(n===total)return finish()
-   const k=n%per;if(!k)topic=bankX.talk[fresh('talk',bankX.talk)]
-   const q=k?topic.next[k-1][last>=.55?1:0]:topic.open
-   const lead=k?pick(small):n?'Thank you. Now I would like to talk about '+topic.name+'.':'Hello! Let us talk about '+topic.name+'.'
+   const [t,k]=plan[n];if(!k){no=fresh('talk',bankX.talk,{id:[id].flat()[t],ok:(x,i)=>!used.includes(i)});used.push(no);topic=bankX.talk[no]}
+   const up=last>=.55?1:0,q=k?topic.next[k-1][up]:topic.open,file='t'+no+'-'+(k?k+'eh'[up]:n?'b':'a')
+   if(k<per[t]-1)tape.warm(['t'+no+'-'+(k+1)+'e','t'+no+'-'+(k+1)+'h'])
+   const lead=k?bankX.small[(no+k-1)%bankX.small.length]:n?'Thank you. Now I would like to talk about '+topic.name+'.':'Hello! Let us talk about '+topic.name+'.'
    frame(T.talk[1],'<div class="caller big">'+scenes.portrait(who)+'</div><p class="ask">اسمع السؤال. يُقال مرة واحدة.</p><div class="prompt" id="said" dir="ltr" lang="en" hidden></div><div id="heard" class="heard" dir="ltr" lang="en"></div>',{id:'talk',mock})
    lab.querySelector('.portrait').classList.add('on');$('step').textContent='السؤال '+(n+1)+' من '+total;$('said').textContent=q
    const line=lab.querySelector('.ask'),rec=recorder(t=>{if($('heard'))$('heard').textContent=t}),show=()=>{if($('said'))$('said').hidden=false}
@@ -485,7 +512,7 @@ const tasks=(()=>{
    leaveButton(exit)
    if(!n)action(skipLabel,()=>{if(over)return;over=true;halt();done(null)},'muted')
    // As in the real test, the clock starts when the question ends, whether or not you pressed record.
-   say(lead+' '+q,{who,exam:mock,fail:show,end:()=>{if(over||!btn.isConnected)return;btn.disabled=false;line.textContent='اضغط «سجّل الآن» وابدأ جوابك فوراً.';halt=timer(Date.now()+35000,35,stop)}})
+   say(lead+' '+q,{who,exam:mock,file,fail:show,end:()=>{if(over||!btn.isConnected)return;btn.disabled=false;line.textContent='اضغط «سجّل الآن» وابدأ جوابك فوراً.';halt=timer(Date.now()+35000,35,stop)}})
    function stop(){
     if(over)return;over=true;halt();rec.stop()
     const r=rec.began&&!rec.manual?rate(rec.text,{target:50,speech:true,secs:30,gaps:rec.gaps}):{pct:0,crit:{},tips:[],facts:[]}
@@ -493,7 +520,7 @@ const tasks=(()=>{
    }
   }
   function finish(){
-   const spoken=got.filter(x=>!x.silent),info={q:got.map(x=>x.q).join(' / '),text:got.map(x=>x.text).filter(Boolean).join('\n\n'),raw:spoken.length+' من '+total+' أجوبة'}
+   const spoken=got.filter(x=>!x.silent),info={ids:used,q:got.map(x=>x.q).join(' / '),text:got.map(x=>x.text).filter(Boolean).join('\n\n'),raw:spoken.length+' من '+total+' أجوبة'}
    const share=spoken.length/total
    frame(T.talk[1],'<p class="ask">انتهت المحادثة</p><div class="penList talked" id="list" dir="ltr"></div>',{mock})
    $('left').remove()
@@ -513,5 +540,5 @@ const tasks=(()=>{
   if(!mock){page(T.select[1],'<div id="missed"></div>');if(missed.length){const host=$('missed');host.className='penList';host.append(node('h3','','راجع هذه الكلمات'));for(const [w,m] of missed){const row=node('p');row.append(mark(node('bdi','',w),w),' — ',drill.raw(node('b','',m),m));host.append(row)}}}
   done(p,{raw:r+' من '+of,trail})
  }})
- return {select,blanks,cloze,dictation,reading,listening,photo,writing,talkphoto,speak,talk,wsample,ssample,recorder,say,fresh,timer,frame,damage}
+ return {select,blanks,cloze,dictation,reading,listening,photo,writing,talkphoto,speak,talk,wsample,ssample,recorder,say,fresh,timer,frame,damage,shot}
 })()

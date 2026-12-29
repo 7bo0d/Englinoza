@@ -219,3 +219,8 @@
 استكشف الدروس == Explore the lessons
 الدرس التالي == Next lesson
 مصادر الأمثلة والمفردات == Sources of the examples and vocabulary
+قسم الاستعداد لاختبار Duolingo == The Duolingo test section
+كل أسئلته من كتابتنا على شكل الاختبار الحقيقي، ولا ننقل أسئلة رسمية. الصور فوتوغرافية حقيقية برخصة مفتوحة CC0، وهذه == We wrote all of its questions in the form of the real test, and we do not copy official ones. The photos are real photographs under the open licence CC0. Here are the
+أسماء المصوّرين والروابط == names of the photographers and the links
+أما أصوات المحادثات والإملاء فمولّدة بالذكاء الاصطناعي ببرنامج == The voices in the conversations and the dictation were made by AI with
+المفتوح المصدر، وليست أصوات أشخاص حقيقيين. == , which is open source. They are not the voices of real people.

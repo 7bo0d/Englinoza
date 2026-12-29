@@ -1,0 +1,253 @@
+// Listen and Type. sentence|level 1-4. Written for WordHop.
+The soup is on the stove.|1
+My sister doesn't like cold weather.|1
+Where did you put my blue jacket?|1
+We're going to the market this afternoon.|1
+There is a small garden behind the house.|1
+Please close the window before you leave.|1
+He bought three tickets for the concert.|1
+I've never been to the mountains.|1
+What time do you usually get up?|1
+They live in a quiet street near the park.|1
+Can I have a glass of water, please?|1
+The baby has been sleeping since noon.|1
+Our neighbours have two dogs and a cat.|1
+She didn't answer the phone last night.|1
+How many brothers and sisters do you have?|1
+The train to the city leaves in ten minutes.|1
+I'm looking for a present for my mother.|1
+It was too cold to swim in the lake.|1
+Let's meet in front of the cinema at six.|1
+Your keys are on the table next to the lamp.|1
+My uncle drives a taxi in the evenings.|1
+We had fish and rice for dinner yesterday.|1
+Do you want to sit by the window?|1
+The bank is closed on Friday afternoons.|1
+He's wearing a grey suit and black shoes.|1
+I can't find the book you gave me.|1
+It takes twenty minutes to walk to school.|1
+She sent me a postcard from Italy.|1
+Is this seat free, or is someone sitting here?|1
+The doctor told him to drink more water.|1
+We need some milk, eggs and butter.|1
+My phone fell into the river last summer.|1
+Turn left at the corner and go straight on.|1
+Her birthday is on the third of April.|1
+Why are you laughing at me?|1
+The bus was so full that I had to stand.|1
+They've painted their front door green.|1
+Would you like tea or coffee?|1
+I usually read for an hour before I go to sleep.|1
+The shop on the corner sells fresh bread.|1
+He forgot his umbrella on the train again.|1
+There aren't any apples left in the basket.|1
+Could you speak a little louder, please?|1
+We watched a funny film about a penguin.|1
+My grandfather was born in a small village.|1
+She has worked at the same hospital for years.|1
+The children are building a house out of boxes.|1
+Don't forget to call me when you arrive.|1
+How much does this pair of shoes cost?|1
+It's going to rain, so take your coat.|1
+The teacher wrote the answer on the board.|1
+I met an old friend on the way home.|1
+Are you ready to order, or do you need more time?|1
+We always visit my grandparents at the weekend.|1
+The cat is hiding under the sofa.|1
+He plays football every Tuesday and Thursday.|1
+She's the best cook in our family.|1
+Could you show me the way to the post office?|1
+The lift isn't working, so we'll take the stairs.|1
+I left my glasses in the car.|1
+Nobody knows where the old map is.|1
+My brother is taller than my father.|1
+You can pay by card or in cash.|1
+The museum opens an hour later on Sundays.|1
+Have you ever ridden a camel?|1
+The library will be closed for repairs until the end of March.|2
+If I were you, I would talk to the manager first.|2
+She has been offered a job in another city.|2
+We were about to leave when the phone rang.|2
+Could you explain how this machine works?|2
+Although it was late, the streets were full of people.|2
+The company has decided to open a second office.|2
+I wish I had learned to play an instrument.|2
+He told us that the meeting had been cancelled.|2
+You don't have to finish everything by tomorrow.|2
+The film wasn't as good as the book it was based on.|2
+They have been arguing about the same thing for weeks.|2
+Unless we hurry, we'll miss the beginning of the play.|2
+The new student speaks four languages fluently.|2
+My luggage was sent to the wrong airport.|2
+What would you do if you lost your passport?|2
+The bridge was built by volunteers in less than a year.|2
+She prefers working at night because it's quieter.|2
+The doctor suggested taking a short walk every day.|2
+You should have seen the look on his face.|2
+Most of the furniture was made by my grandfather.|2
+The more you practise, the easier it becomes.|2
+He was so nervous that he forgot his own address.|2
+I'm used to getting up early, so it doesn't bother me.|2
+The exhibition attracted more visitors than expected.|2
+Do you mind if I open the window for a moment?|2
+Passengers are asked to keep their bags with them.|2
+We haven't heard from her since she moved abroad.|2
+The recipe says that the dough should rest for an hour.|2
+As soon as the sun came out, the snow began to melt.|2
+Neither of them wanted to admit the mistake.|2
+The road to the village is often blocked in winter.|2
+She was the only person who remembered my birthday.|2
+It doesn't matter whether you write with a pen or a pencil.|2
+The price includes breakfast, but not the bus from the airport.|2
+Had you ever tried this dish before?|2
+Many families have moved out of the city centre.|2
+The children were told to wait outside the office.|2
+He spends more money on books than on clothes.|2
+In spite of the rain, the match went ahead.|2
+Our flight has been delayed by at least two hours.|2
+Do you know who is responsible for the garden?|2
+I'd be grateful if you could reply by Friday.|2
+The dentist said that I should come back in six months.|2
+She learned the poem by heart in a single evening.|2
+Before we moved in, the house had been empty for years.|2
+There's no point in waiting; the last bus has gone.|2
+The nurse asked me to roll up my sleeve.|2
+They finally found the dog in the neighbour's kitchen.|2
+We ran out of petrol twenty kilometres from the coast.|2
+The invitation says that guests should wear something red.|2
+Everyone was surprised when the quiet boy won the race.|2
+Isn't that the woman who used to teach us music?|2
+He promised to return the money, but he never did.|2
+The village is famous for its cheese and its old mill.|2
+You'd better take a map in case your phone stops working.|2
+The tickets were sold out within a few minutes.|2
+She asked whether there was a cheaper room available.|2
+All of the windows face the sea except one.|2
+We were given a warm welcome by the whole village.|2
+How often should these plants be watered?|2
+The letter, which had no stamp, arrived a month late.|2
+I've been trying to reach you all morning.|2
+The older students help the younger ones with their homework.|2
+He hasn't decided what he wants to study yet.|2
+The survey revealed that most employees prefer flexible working hours.|3
+Had I known about the strike, I would have taken the car.|3
+The university has introduced stricter rules on the use of phones during exams.|3
+It is often assumed that expensive products are more reliable.|3
+The author spent a decade collecting the stories in this volume.|3
+Not until the lights came on did we realize how late it was.|3
+The region depends heavily on tourism, particularly during the summer months.|3
+Researchers are investigating whether music can reduce anxiety before surgery.|3
+The proposal was rejected on the grounds that it would cost too much.|3
+Having finished her degree, she took a year off to travel.|3
+The number of applications has risen sharply over the past decade.|3
+Whoever left this bag here should collect it from the reception desk.|3
+The government is under pressure to improve conditions in rural schools.|3
+What the city needs is not more roads but better public transport.|3
+The painting had been hidden behind a wall for almost a century.|3
+He insisted that the documents be returned immediately.|3
+Many of the traditional houses are threatened by rising sea levels.|3
+The findings suggest that short breaks improve concentration.|3
+She was awarded a prize for her contribution to medical research.|3
+Few people are aware that the law was changed last year.|3
+The lecture will be followed by a discussion with the audience.|3
+In contrast to her sister, she avoided public attention.|3
+The factory, which once employed thousands, now stands empty.|3
+Children who read regularly tend to have a larger vocabulary.|3
+Provided that the weather stays dry, the work will be completed by June.|3
+The witnesses gave completely different descriptions of the driver.|3
+Only by working together can we solve a problem of this size.|3
+The island's economy has recovered more quickly than experts predicted.|3
+The committee is expected to announce its decision next week.|3
+They were accused of ignoring the safety regulations.|3
+The translation is accurate, but it lacks the humour of the original.|3
+Some of the most important discoveries were made by accident.|3
+There is little evidence that the campaign has changed people's habits.|3
+The old bridge could no longer support the weight of modern traffic.|3
+She managed to convince the bank that the business was worth supporting.|3
+The conference attracted specialists from more than sixty countries.|3
+Because of a shortage of staff, two departments had to be combined.|3
+His first novel, written at the age of nineteen, was never published.|3
+Consumers are increasingly concerned about how their food is produced.|3
+The museum has recently acquired a collection of medieval maps.|3
+If the experiment had been repeated, the error would have been discovered.|3
+The journalist refused to reveal the source of her information.|3
+Hardly had we sat down when the fire alarm went off.|3
+The survival of the species depends on the protection of its habitat.|3
+He would rather resign than apologize for something he didn't do.|3
+The new system is supposed to be simpler, yet nobody understands it.|3
+A considerable amount of energy is wasted by poorly insulated buildings.|3
+The students were encouraged to question everything they had read.|3
+It took the team eleven months to restore the damaged ceiling.|3
+The company blamed the delay on problems with its suppliers.|3
+Several passengers complained that they hadn't been informed in time.|3
+The river changes its course so often that maps are soon out of date.|3
+Her latest work combines traditional patterns with modern materials.|3
+The decision to close the library was met with strong opposition.|3
+Despite years of research, the cause of the disease remains unknown.|3
+Volunteers have planted more than ten thousand trees along the motorway.|3
+The professor's explanation was so clear that nobody had any questions.|3
+Employees who feel appreciated are less likely to leave their jobs.|3
+The judge asked the witness to describe exactly what he had seen.|3
+Even the smallest change in temperature can affect the result.|3
+Scientists disagree about when the first humans reached the continent.|3
+The orchestra will perform three pieces that have never been recorded.|3
+Rather than giving up, she turned the setback into an opportunity.|3
+The city plans to convert the abandoned railway into a public park.|3
+The report concludes that the accident could have been prevented.|3
+Were the glacier to melt completely, the valley below would lose its main source of water.|4
+The committee acknowledged that its earlier recommendations had been based on incomplete data.|4
+Seldom has a single photograph had such a profound influence on public opinion.|4
+Critics have dismissed the theory as speculative, yet no one has managed to disprove it.|4
+The manuscript, long believed to be lost, was discovered in the attic of a rural monastery.|4
+Whether the reforms will succeed depends largely on the willingness of local authorities to cooperate.|4
+The philosopher argued that freedom without responsibility is merely another form of chaos.|4
+Contrary to popular belief, the great wall is not visible from the moon with the naked eye.|4
+An overwhelming majority of delegates voted in favour of postponing the negotiations.|4
+The phenomenon had been observed for centuries before anyone offered a plausible explanation.|4
+So persuasive was her argument that even her opponents began to reconsider their position.|4
+The inquiry revealed a pattern of negligence that extended over several decades.|4
+Languages that are no longer taught to children will inevitably disappear within a few generations.|4
+The architect was commissioned to design a building that would withstand severe earthquakes.|4
+It is imperative that the samples be stored at a constant temperature.|4
+What distinguishes the two species is not their appearance but the way in which they communicate.|4
+The minister's resignation, though hardly unexpected, plunged the government into a crisis.|4
+Under no circumstances should the equipment be operated without adequate supervision.|4
+Her memoir offers a rare glimpse into the daily life of a diplomat during the war.|4
+The economic benefits of the project must be weighed against its environmental consequences.|4
+Scarcely had the treaty been signed when both sides accused each other of violating it.|4
+Much of what we regard as instinct is, in fact, the result of early experience.|4
+The court ruled that the contract was invalid because it had been signed under pressure.|4
+Historians are reluctant to draw conclusions from a single, possibly unreliable source.|4
+The substance, harmless in small quantities, becomes highly toxic when it is heated.|4
+By questioning the obvious, she exposed assumptions that had gone unnoticed for years.|4
+The discrepancy between the two measurements can be attributed to a faulty instrument.|4
+Few writers have captured the loneliness of modern cities as vividly as he did.|4
+The legislation is intended to protect consumers from misleading advertisements.|4
+Had the warning been taken seriously, the consequences might have been far less devastating.|4
+The expedition was abandoned after an unexpected storm destroyed most of its supplies.|4
+Those who oppose the plan maintain that it would merely shift the problem elsewhere.|4
+The sculpture provoked such controversy that it had to be removed from the square.|4
+An experienced negotiator listens for what is deliberately left unsaid.|4
+The virus mutates so rapidly that vaccines have to be updated every year.|4
+In the absence of written records, archaeologists must rely on fragments of pottery.|4
+The company's reluctance to admit its mistake ultimately damaged its reputation.|4
+No sooner had the exhibition opened than the queues stretched around the building.|4
+The study challenges the conventional view that intelligence is fixed at birth.|4
+Although widely admired today, the composer was virtually ignored during his lifetime.|4
+The distinction between necessity and luxury has become increasingly blurred.|4
+Farmers in the region have revived an ancient technique for conserving rainwater.|4
+The committee's report, published after months of delay, raises more questions than it answers.|4
+Such was the demand for the vaccine that hospitals had to introduce waiting lists.|4
+Even seasoned observers were taken aback by the speed of the collapse.|4
+The poem's apparent simplicity conceals a remarkably intricate structure.|4
+Unless emissions are reduced drastically, coastal cities will face frequent flooding.|4
+The witness contradicted herself repeatedly, which undermined the credibility of her statement.|4
+Technological progress does not automatically translate into a higher quality of life.|4
+The ruins were so thoroughly overgrown that the explorers walked straight past them.|4
+Regardless of the outcome, the trial will have far-reaching implications for the industry.|4
+The curator deliberately arranged the portraits so that they appear to be looking at one another.|4
+It was not the discovery itself but its timing that made the scientist famous.|4
+The settlement flourished until its harbour gradually filled with sand.|4
+Participants were unaware that their reactions were being measured by a hidden camera.|4
+The proposal, however ambitious, fails to address the underlying cause of the shortage.|4
+The mathematician spent years searching for a proof that turned out to be surprisingly short.|4

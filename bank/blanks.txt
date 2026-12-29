@@ -1,0 +1,295 @@
+// Fill in the Blanks. sentence with {word}|level 1-4|meaning|s = a synonym or opposite is the clue, c = a fixed word pair
+My sister is tall, but my brother is quite {short}.|1|قصير|s
+The soup is too hot, so wait until it is {cooler}.|1|أبرد|s
+We had to {borrow} some money from my uncle.|1|نقترض|
+Do not forget to {brush} your teeth before bed.|1|تنظّف|c
+The shop {opens} at nine and closes at six.|1|يفتح|s
+I was so {tired} that I fell asleep on the bus.|1|متعب|
+Could you {speak} more slowly, please?|1|تتكلّم|
+She {bought} a new dress for the wedding.|1|اشترت|
+The {kitchen} is the warmest room in the house.|1|المطبخ|
+He plays the {guitar} in a small band.|1|الغيتار|
+My {grandmother} tells the best stories.|1|جدّتي|
+The bus was {empty}, so we could sit anywhere.|1|فارغ|
+We {spent} two weeks at the seaside last summer.|1|قضينا|
+It was {raining}, so I took my umbrella.|1|تمطر|
+The opposite of {difficult} is easy.|1|صعب|s
+Please {write} your name at the top of the page.|1|اكتب|
+The children made a big {snowman} in the garden.|1|رجل ثلج|
+I usually have {breakfast} at seven in the morning.|1|الفطور|c
+She was {happy} to see her old friends again.|1|سعيدة|
+You need a {passport} to travel to another country.|1|جواز سفر|
+The {hospital} is next to the fire station.|1|المستشفى|
+He {drives} to work because there is no bus.|1|يقود السيارة|
+Our {teacher} gave us a lot of homework.|1|معلّمنا|
+The {weekend} is too short; I need three free days.|1|عطلة الأسبوع|
+My father is a {doctor} and works at night.|1|طبيب|
+She has long, {curly} hair and green eyes.|1|مجعّد|
+The {kettle} is on, so the tea will be ready soon.|1|غلّاية الماء|
+We live on the fifth {floor}, and there is no lift.|1|طابق|
+The cat is sleeping {under} the table.|1|تحت|
+I need a {stamp} for this letter.|1|طابع بريدي|
+He is good at {drawing} animals.|1|رسم|
+Can you {answer} the phone, please?|1|تردّ على|c
+The {museum} is free on the first Sunday of the month.|1|المتحف|
+There are twelve {months} in a year.|1|أشهر|
+She cut the cake into eight {pieces}.|1|قطع|
+It is dangerous to swim here because the water is {deep}.|1|عميقة|
+My {cousin} is my uncle's son.|1|ابن عمّي|
+The {library} has more than ten thousand books.|1|المكتبة|
+He was {angry} because I had broken his glasses.|1|غاضباً|
+Turn {right} at the bank, not left.|1|يميناً|s
+They {arrived} at the airport two hours early.|1|وصلوا|
+A {baker} gets up very early to make bread.|1|خبّاز|
+The {bridge} over the river is two hundred years old.|1|الجسر|
+I cannot find my {glasses}, and I cannot read without them.|1|نظّارتي|
+The film was so {funny} that we laughed all evening.|1|مضحكاً|
+Please be {quiet}; the baby is asleep.|1|هادئاً|
+My phone is not {working}, so I cannot call you.|1|يعمل|
+We {planted} two apple trees behind the house.|1|زرعنا|
+The {farmer} sells his vegetables at the market.|1|المزارع|
+She {forgot} her keys and could not open the door.|1|نسيت|
+You should drink more {water} when it is hot.|1|ماء|
+The room was dark, so he turned on the {light}.|1|الضوء|c
+I would like a {ticket} to the city centre, please.|1|تذكرة|
+He has {travelled} to more than twenty countries.|1|سافر|
+My bag is {heavy} because it is full of books.|1|ثقيلة|
+Which {season} do you prefer, summer or winter?|1|فصل|
+The dog {barked} all night, and nobody could sleep.|1|نبح|
+She {smiled} at me and said good morning.|1|ابتسمت|
+We are going to {paint} the walls white.|1|نطلي|
+The {price} of bread has gone up again.|1|سعر|
+There is a {beautiful} view from the top of the hill.|1|جميل|
+I have a bad {headache}, so I am going to lie down.|1|صداع|
+The box is too {small} for all these toys.|1|صغير|
+He {invited} fifty people to his party.|1|دعا|
+Wash your {hands} before you eat.|1|يديك|c
+The {ground} was wet after the rain.|1|الأرض|
+She {teaches} mathematics at a secondary school.|1|تدرّس|
+The knife is very {sharp}, so be careful.|1|حادّة|
+They got {married} in a small village church.|1|تزوّجا|c
+I {agree} with you; that is a good idea.|1|أوافق|c
+My favourite {subject} at school was geography.|1|مادّة|
+The {plane} landed safely in spite of the wind.|1|الطائرة|
+He wore a {warm} coat because it was snowing.|1|دافئاً|
+It is a small {island} without any cars.|1|جزيرة|
+She was {born} in Lebanon but grew up in France.|1|وُلدت|
+The meeting was {cancelled} because too many people were ill.|2|أُلغي|
+He {apologized} for being late and sat down quickly.|2|اعتذر|
+The {advantage} of the train is that you can read on the way.|2|ميزة|
+Most of the {inhabitants} of the village are farmers.|2|سكّان|
+She {suddenly} stood up and left the room without a word.|2|فجأة|
+You should {avoid} driving through the centre at five o'clock.|2|تتجنّب|
+The {customers} complained about the slow service.|2|الزبائن|
+It is {impossible} to finish this work in one hour.|2|مستحيل|
+We {recommend} booking your room at least a month in advance.|2|ننصح|
+The {environment} suffers when we throw away so much plastic.|2|البيئة|
+He made a great {effort} to learn everybody's name.|2|جهداً|c
+Her {behaviour} at the dinner was very strange.|2|تصرّفها|
+The government will {increase} taxes on cigarettes.|2|تزيد|
+My {neighbours} are noisy, but they are always friendly.|2|جيراني|
+The story takes {place} in a small town in Peru.|2|تدور|c
+He {explained} the rules of the game twice.|2|شرح|
+I am looking {forward} to meeting your family.|2|أتطلّع إلى|c
+The two brothers are {completely} different from each other.|2|تماماً|
+The factory was closed, and hundreds of workers {lost} their jobs.|2|فقدوا|c
+She has a lot of {experience} in teaching small children.|2|خبرة|
+We were {disappointed} because the concert was so short.|2|خائبي الأمل|
+The company {offers} its employees free language courses.|2|تقدّم|
+There has been a {significant} rise in prices this year.|2|كبير|
+The guide {warned} us not to leave the path.|2|حذّرنا|
+You must {follow} the instructions step by step.|2|تتبع|c
+The police are looking for a {witness} who saw the accident.|2|شاهد|
+It took her three months to {recover} from the operation.|2|تتعافى|
+The {temperature} fell below zero during the night.|2|درجة الحرارة|
+Fresh vegetables are an important part of a {healthy} diet.|2|صحّي|c
+He {pretended} to be asleep when his mother came in.|2|تظاهر|
+The new road will {connect} the two largest cities.|2|يربط|
+They could not {afford} a hotel, so they slept in a tent.|2|يتحمّلوا كلفة|
+The {audience} clapped for ten minutes after the show.|2|الجمهور|
+She {encouraged} me to apply for the position.|2|شجّعتني|
+A {balanced} diet contains fruit, vegetables and protein.|2|متوازن|c
+The photograph was {taken} in front of the old theatre.|2|التُقطت|c
+The {majority} of the students voted for a longer break.|2|أغلبية|
+I would {rather} stay at home than go out tonight.|2|أفضّل|c
+He is very {generous} and always pays for everybody.|2|كريم|
+The {journey} across the desert lasted eleven days.|2|الرحلة|
+The doctor {advised} him to stop smoking.|2|نصحه|
+Bad weather {prevented} the ship from leaving the harbour.|2|منع|
+We need to find a {solution} to this problem quickly.|2|حلّ|c
+She speaks French {fluently} because she lived in Paris.|2|بطلاقة|
+The old theatre was {destroyed} by a fire in 1920.|2|دُمّر|
+Every member of the team has a different {responsibility}.|2|مسؤولية|
+The teacher was very {patient} and answered every question.|2|صبوراً|
+You can {improve} your pronunciation by reading aloud.|2|تحسّن|
+It is {forbidden} to take photographs inside the temple.|2|ممنوع|
+The {average} age of the players is only twenty-two.|2|متوسّط|c
+Her parents {allowed} her to travel alone for the first time.|2|سمحوا|
+Nobody was {injured} in the accident, fortunately.|2|مصاباً|
+The film is {based} on a true story.|2|مبني|c
+The {distance} between the two villages is five kilometres.|2|المسافة|
+He could hardly {breathe} because of the smoke.|2|يتنفّس|
+The children are {curious} and ask questions all day long.|2|فضوليون|
+We had a long {discussion} about the future of the club.|2|نقاش|
+The letter was {delivered} to the wrong address.|2|سُلّمت|
+Many birds {migrate} to warmer countries in winter.|2|تهاجر|
+The {opposite} side of the street was in the shade.|2|المقابل|
+She {solved} the puzzle in less than two minutes.|2|حلّت|c
+The hotel is {suitable} for families with small children.|2|مناسب|
+He does not have enough {confidence} to speak in public.|2|ثقة|
+Please {confirm} your appointment by sending a message.|2|أكّد|
+The {original} painting is in Madrid; this is only a copy.|2|الأصلية|s
+The path was {narrow}, so we walked one behind the other.|2|ضيّقاً|
+They {gathered} wood and made a fire on the beach.|2|جمعوا|
+The {purpose} of the visit was to sign the agreement.|2|الغرض|
+Her {knowledge} of plants is impressive.|2|معرفتها|
+He {rarely} eats meat, perhaps twice a year.|2|نادراً|
+The new law will come into {force} in January.|3|حيّز التنفيذ|c
+The {demand} for electric cars is growing faster than the supply.|3|الطلب|s
+The two reports {differ} in several important details.|3|يختلفان|
+Scientists are still {uncertain} about the origin of the virus.|3|غير متأكّدين|
+The company was accused of {concealing} the truth from the public.|3|إخفاء|
+The number of visitors has {declined} steadily since 2019.|3|انخفض|
+She was {determined} to finish the race despite the pain.|3|مصمّمة|
+The museum {acquired} the painting at an auction in Vienna.|3|اقتنى|
+The view of the majority is not always right; a {minority} may see more clearly.|3|أقلّية|s
+The road is closed, so you will have to take an {alternative} route.|3|بديل|c
+The {collapse} of the bridge shocked the whole country.|3|انهيار|
+His theory was {rejected} at first but later widely accepted.|3|رُفضت|s
+The results {exceeded} even our most optimistic expectations.|3|تجاوزت|c
+The course provides an {overview} of modern history.|3|لمحة عامة|
+Employees are {entitled} to thirty days of holiday a year.|3|يحقّ لهم|
+The plant {thrives} in warm and humid conditions.|3|يزدهر|
+The new rules apply to everyone without {exception}.|3|استثناء|c
+The {abandoned} factory is now home to dozens of artists.|3|المهجور|
+Her speech left a lasting {impression} on the audience.|3|انطباعاً|c
+The government has {launched} a campaign against smoking.|3|أطلقت|c
+The {shortage} of nurses is putting hospitals under pressure.|3|النقص|
+The evidence was {insufficient}, so the suspect was released.|3|غير كافية|
+The old customs have {vanished} almost without a trace.|3|اختفت|
+The region is rich in {natural} resources such as gas and copper.|3|طبيعية|c
+He {inherited} the farm from his grandparents.|3|ورث|
+The negotiations reached a {deadlock}, and both sides went home.|3|طريق مسدود|
+They managed to {persuade} the council to change its mind.|3|إقناع|
+The {maintenance} of the old castle costs a fortune.|3|صيانة|
+The experiment must be carried out under {controlled} conditions.|3|مضبوطة|c
+She has {contributed} several articles to the magazine.|3|ساهمت بـ|
+The new measures are intended to {combat} corruption.|3|مكافحة|c
+A {thorough} investigation revealed several mistakes.|3|دقيق وشامل|c
+The bank {approved} the loan within two days.|3|وافق على|
+His {reputation} as an honest lawyer spread quickly.|3|سمعته|
+The painting is {valued} at more than two million.|3|تُقدّر قيمتها|
+The island is {accessible} only by boat.|3|يمكن الوصول إليها|
+The committee {postponed} the decision until the autumn.|3|أجّلت|
+The two cultures have {influenced} each other for centuries.|3|أثّرتا في|
+There is a growing {awareness} of the dangers of plastic.|3|وعي|
+The novel {portrays} life in a poor district of the capital.|3|تصوّر|
+Many species cannot {adapt} to such rapid changes.|3|تتكيّف|c
+The {obvious} answer is not always the correct one.|3|الواضح|
+The storm caused {widespread} damage along the coast.|3|واسعة النطاق|c
+The minister refused to {comment} on the rumours.|3|يعلّق|
+A good argument must be supported by {relevant} examples.|3|ذات صلة|
+The hikers were {exhausted} after fourteen hours of walking.|3|منهكين|
+The {ancient} walls have survived several earthquakes.|3|القديمة|
+Prices {fluctuate} according to the season.|3|تتقلّب|
+The school has a strict {policy} on mobile phones.|3|سياسة|
+The scientist {devoted} her life to the study of bees.|3|كرّست|c
+The {previous} owner had painted all the doors black.|3|السابق|
+The museum is currently under {construction}.|3|البناء|c
+The medicine {relieves} pain within twenty minutes.|3|يخفّف|c
+He has a {tendency} to exaggerate when he is nervous.|3|ميل|
+The treaty {established} peace between the two kingdoms.|3|أرست|
+The {genuine} coin is heavier than the fake one.|3|الأصلية|s
+The delay was {caused} by a fault in the engine.|3|بسبب|
+The city has {expanded} rapidly over the past decade.|3|توسّعت|
+Fire {spread} quickly through the wooden buildings.|3|انتشر|
+We must {distinguish} between facts and opinions.|3|نميّز|c
+The {remaining} tickets will be sold at the door.|3|المتبقّية|
+The lawyer {examined} every page of the contract.|3|فحص|
+The {consumption} of sugar has doubled in thirty years.|3|استهلاك|
+She {hesitated} for a moment before she signed the letter.|3|تردّدت|
+The village was completely {isolated} by the snow.|3|معزولة|
+The discovery of penicillin was partly {accidental}.|3|مصادفة|
+The bridge is not {strong} enough to bear the weight of a lorry.|3|قوياً|
+The {estimated} cost of the project is ten million.|3|التقديرية|c
+The film received {mixed} reviews from the critics.|3|متباينة|c
+He {acknowledged} that he had made a serious mistake.|3|أقرّ|
+The company plans to {reduce} its emissions by half.|3|تقليل|
+The region has a long {tradition} of making pottery.|3|تقليد|
+Critics described the building as ugly, whereas residents found it {charming}.|3|ساحراً|s
+The gap between rich and poor has {widened} since then.|3|اتّسعت|c
+Her explanation was brief but perfectly {adequate}.|3|كافياً|
+The senator's remarks {provoked} an angry reaction.|4|أثارت|c
+The drug has been {withdrawn} from the market for safety reasons.|4|سُحب|c
+The two accounts are strikingly {similar}, which suggests a common source.|4|متشابهتان|
+The author's style is {concise}; not a single word is wasted.|4|موجز|s
+Far from being harmless, the substance proved to be highly {toxic}.|4|سامّة|s
+The reform was intended to {eradicate} poverty within a generation.|4|القضاء على|
+The witness's testimony was {inconsistent} with the physical evidence.|4|غير متّسقة|
+The government has {imposed} severe restrictions on imports.|4|فرضت|c
+The proposal met with {fierce} opposition from local residents.|4|شرسة|c
+The committee's decision was {unanimous}; nobody voted against it.|4|بالإجماع|s
+Her {meticulous} notes allowed us to reconstruct the whole experiment.|4|الدقيقة|
+The novel {explores} the tension between duty and desire.|4|تستكشف|
+What was once a {thriving} port is now almost deserted.|4|مزدهراً|s
+The findings {undermine} the assumption that bigger is always better.|4|تقوّض|
+A {comprehensive} study would have to include rural schools as well.|4|شاملة|
+The company is on the {verge} of bankruptcy.|4|حافّة|c
+The artist remained {obscure} until long after his death.|4|مغموراً|
+The {prevailing} opinion is that the treaty has failed.|4|السائد|
+He was {acquitted} because the evidence was purely circumstantial.|4|بُرّئ|
+The new regulations will {inevitably} lead to higher costs.|4|حتماً|
+The soil has been {depleted} by decades of intensive farming.|4|استُنزفت|
+Her {eloquent} speech moved even her fiercest critics.|4|البليغ|
+The lecture shed new light on a {notoriously} complex topic.|4|بشكل معروف سلباً|
+The two parties finally reached a {compromise} that satisfied nobody.|4|تسوية|c
+The museum's collection is {unrivalled} in its breadth.|4|لا نظير لها|
+The disease can remain {dormant} for years before symptoms appear.|4|كامناً|
+The ruling set a {precedent} for similar cases.|4|سابقة قانونية|c
+Investors were {misled} by overly optimistic forecasts.|4|ضُلّلوا|
+The species is {confined} to a few remote valleys.|4|محصور|
+The minister sought to {downplay} the seriousness of the crisis.|4|التقليل من شأن|
+The findings should be interpreted with {caution}.|4|بحذر|c
+The policy has had several {unintended} consequences.|4|غير مقصودة|c
+The poet's work {defies} simple classification.|4|يستعصي على|
+A {subtle} change in tone can alter the meaning of a sentence.|4|طفيف|
+The tax places a disproportionate {burden} on small businesses.|4|عبئاً|c
+The professor's lectures are both {rigorous} and entertaining.|4|دقيقة وصارمة|
+The city's {infrastructure} is no longer able to cope with the traffic.|4|البنية التحتية|
+The debate has become increasingly {polarized} in recent years.|4|مستقطباً|
+The excavation {yielded} hundreds of bronze objects.|4|أسفر عن|
+They were forced to {relinquish} control of the company.|4|التخلّي عن|
+The film offers a {nuanced} portrait of a difficult man.|4|دقيقة الفروق|
+The treaty was signed but never {ratified} by parliament.|4|صُودق عليها|
+The virus is {transmitted} through contaminated water.|4|ينتقل|
+Her research {encompasses} both biology and philosophy.|4|يشمل|
+Such practices are {detrimental} to public health.|4|ضارّة|
+The judge dismissed the claim as entirely {groundless}.|4|لا أساس لها|
+Many of the reforms were purely {superficial} and changed very little.|4|سطحية|
+The committee will {scrutinize} every item of the budget.|4|تدقّق|
+The merger would create a virtual {monopoly} in the market.|4|احتكاراً|
+The company's profits have {soared} while wages have stagnated.|4|ارتفعت بشدّة|s
+His theory rests on a {flawed} interpretation of the data.|4|معيب|
+The author draws an {analogy} between the brain and a computer.|4|تشبيهاً|c
+The city was {ravaged} by war and rebuilt from scratch.|4|دمّرتها|
+Attempts to {suppress} the protest only strengthened it.|4|قمع|s
+The refugees were granted {asylum} in a neighbouring country.|4|اللجوء|c
+The museum has {preserved} the room exactly as the writer left it.|4|حفظ|
+The committee remains deeply {divided} over the issue.|4|منقسمة|c
+The river {meanders} through the valley before it reaches the sea.|4|يتعرّج|
+The symptoms are often {mistaken} for those of a common cold.|4|يُخلط بينها|c
+The new evidence {corroborates} the statement of the first witness.|4|يؤيّد|
+Her promotion was the {culmination} of twenty years of hard work.|4|تتويج|
+The island's economy is heavily {reliant} on tourism.|4|معتمد|c
+The disagreement stems from a {fundamental} difference in values.|4|جوهري|c
+The speaker {digressed} so often that we lost the thread.|4|استطرد|
+Few politicians are {immune} to flattery.|4|محصّنون|c
+The regime sought to {legitimize} its power through elections.|4|إضفاء الشرعية على|
+The team worked {tirelessly} to restore the electricity.|4|بلا كلل|
+The report paints a {bleak} picture of the future.|4|قاتمة|c
+The ancient text was {deciphered} by a self-taught scholar.|4|فُكّت رموزه|
+The company has been {embroiled} in a legal dispute for years.|4|متورّطة|
+It would be {premature} to draw conclusions at this stage.|4|سابقاً لأوانه|
+The sculpture is a {tribute} to the victims of the flood.|4|تكريم|c
+The two scholars have {conflicting} views on the origin of the text.|4|متضاربة|c
+Regular exercise can {mitigate} the effects of stress.|4|يخفّف|

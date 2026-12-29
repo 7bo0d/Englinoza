@@ -94,11 +94,18 @@ const det=(()=>{
    ['المفردات من A1 إلى C1 • جولات بنتيجة ٨ فأكثر',vocab,all,'/levels/'],
    ['القواعد حتى C1 • قواعد أتقنتها',grammar.topics.filter(t=>t.level!=='C2'&&grammar.best(t.id)>=8).length,20,'/grammar/'],
    ['الألعاب • ميدالية فضّية فأعلى في كل لعبة',games.strong(),games.total,'/games/'],
-   ['أنواع أسئلة الاختبار • ميدالية ذهبية في كل نوع',good,ids.length,'#types'],
+   ['أنواع أسئلة الاختبار • ميدالية ذهبية في كل نوع',good,ids.length,'/det/?task=types'],
    ['اختباران كاملان بتقدير ١٣٠ فأكثر',Math.min(2,p.mocks.filter(m=>m.full&&m.score>=130).length),2,'/det/?task=mock']
   ]
  }
  const ready=()=>{const r=roadmap();return Math.floor(100*mean(r.map(([,n,g])=>n/g)))}
+ // The larger question bank. Its sentences and invented words continue the short lists of this file, so the
+ // positions in saved mistakes stay the same.
+ let bankFile
+ const load=()=>bankFile??=fetch('/bank.json').then(r=>{if(!r.ok)throw Error('bank');return r.json()}).then(b=>{
+  detData.blanks.push(...b.blanks);detData.easyFake.push(...b.fakes.easy);detData.fake.push(...b.fakes.middle);detData.hardFake.push(...b.fakes.hard);return b
+ }).catch(err=>{bankFile=null;throw err})
+ const lacks=keys=>keys.some(k=>k.startsWith('f:')&&+k.slice(2)>=detData.blanks.length)
  function open(task){
   if(!window.whExam){
    page('الاستعداد لاختبار Duolingo','<p>لم يكتمل تحميل هذا القسم. تأكد من الاتصال بالإنترنت ثم حاول مرة أخرى.</p>')
@@ -107,5 +114,5 @@ const det=(()=>{
   window.whExam({$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,
    leave:fn=>{const old=stopMedia;stopMedia=()=>{fn();old()}}}).open(task)
  }
- return {T,ids,open,select,item,trained,total:ids.length,ready,roadmap,scale,mean,estimate,recent,stats,tier,tick,best:()=>Math.max(0,...plus.read().mocks.map(m=>m.score))}
+ return {T,ids,open,load,lacks,select,item,trained,total:ids.length,ready,roadmap,scale,mean,estimate,recent,stats,tier,tick,best:()=>Math.max(0,...plus.read().mocks.map(m=>m.score))}
 })()

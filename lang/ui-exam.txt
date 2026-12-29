@@ -454,3 +454,67 @@
 الترابط == Coherence
 الطلاقة == Fluency
 {} + {} == {} + {}
+// The large question bank, numbered tests and the review
+جارٍ تحميل الأسئلة… == Loading the questions…
+جارٍ التحميل… == Loading…
+لم نتمكن من تحميل الأسئلة. تأكد من الاتصال بالإنترنت ثم حاول مرة أخرى. == We could not load the questions. Check your internet connection and try again.
+لم نجد في جوابك أي كلمة من موضوع السؤال. تأكد أنك تجيب عن المطلوب. == We found no word from the topic in your answer. Make sure you answer the question.
+جارٍ تحميل الصورة… == Loading the photo…
+صورة لتصفها == A photo to describe
+نصاً == passages
+صورة == photos
+سؤالاً == questions
+موضوعاً == topics
+{} نصاً == {} passages
+{} صورة == {} photos
+{} سؤالاً == {} questions
+{} موضوعاً == {} topics
+{} محادثة == {} conversations
+{} جملة == {} sentences
+أكثر من {} كلمة == More than {} words
+أكثر من {} == More than {}
+تلقائي == Automatic
+سهل == Easy
+صعب == Hard
+الكل == All
+مع طالب == With a student
+مع أستاذ == With a professor
+مع موظف == With a member of staff
+نموذج {} == Test {}
+الاختبارات == Tests
+التدريب == Practice
+الأدوات == Tools
+تابع {} • أكملت {} من {} جزءاً == Continue {} • {} of {} parts done
+ابدأ {} • اختبار كامل، ساعة إلى ساعة وربع == Start {} • full test, 60 to 75 minutes
+{} اختباراً كاملاً بترتيب الاختبار الحقيقي وأوقاته. لكل نموذج نصوصه ومحادثاته وصوره ومواضيعه، ولا يتكرر شيء منها في نموذج آخر. أما الكلمات والجمل فتتكيّف مع مستواك. == {} full tests in the order and with the timing of the real test. Each one has its own passages, conversations, photos and topics, and none of them appears in another test. The words and sentences adapt to your level.
+أكملت {} من {} == {} of {} done
+أفضل تقدير == Best estimate
+من غير المحادثة == Without speaking
+نتائج اختباراتك الكاملة، من الأقدم إلى الأحدث == Your full test results, from the oldest to the latest
+اختر نوعاً واحداً وتدرّب عليه. الشريط يبيّن كم أنجزت من أسئلته. == Choose one type and practise it. The bar shows how many of its questions you have done.
+تقديرك {} == Your estimate: {}
+أنجزت {} == {} done
+المحادثات == Conversations
+📚 اختر برقم السؤال == 📚 Choose a question by number
+اختر أي رقم. العلامة ✓ لما أنجزته، والإطار المتقطّع لما حفظناه لنموذج لم تأخذه بعد. == Choose any number. ✓ marks what you have done, and a dashed frame marks what we are keeping for a test you have not taken yet.
+أنجزت {} من {} == {} of {} done
+أنجزته == done
+رقم {} == Number {}
+التالي: رقم {} == Next: number {}
+📚 كل الأرقام == 📚 All numbers
+عندك اختبار غير مكتمل: {}، أكملت منه {} من {} جزءاً. أكمله أولاً حتى تحصل على تقديره. == You have an unfinished test: {}, with {} of {} parts done. Finish it first to get its estimate.
+الاختبار الكامل == Full test
+تابع الاختبار المفتوح == Continue the open test
+احذفه وابدأ {} == Delete it and start {}
+واحد وعشرون جزءاً بترتيب الاختبار الحقيقي وأوقاته: لا تلميحات، ولا تصحيح أثناء الحل، والصوت بسرعته الطبيعية. يستغرق ساعة إلى ساعة وربع، وبعده تراجع كل سؤال وجوابه. == Twenty-one parts in the order and with the timing of the real test: no hints, no corrections while you work, and audio at normal speed. It takes 60 to 75 minutes, and afterwards you can review every question and its answer.
+أخذت هذا النموذج من قبل، وأفضل تقدير لك فيه {}. == You have taken this test before. Your best estimate in it is {}.
+كل النماذج == All tests
+تقرير {} == Report: {}
+📖 راجع الأسئلة والأجوبة الصحيحة == 📖 Review the questions and the right answers
+مراجعة الأسئلة == Question review
+افتح أي جزء لترى أسئلته وأجوبتها الصحيحة. هنا تتعلم من الاختبار أكثر مما تتعلم من الدرجة. == Open any part to see its questions and the right answers. You learn more from this than from the score.
+الفراغات == Gaps
+الجملة الناقصة == Missing sentence
+فكرة النص == Main idea
+العنوان == Title
+التقرير == Report

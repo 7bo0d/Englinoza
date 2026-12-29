@@ -1,0 +1,211 @@
+// Interactive Reading, narrative passages. Written for WordHop. Same format as reading-facts.txt.
+
+# 2|The clock that ran backwards
+Mr Salim had repaired clocks for forty years, but he had never seen one like this. The young woman put it on the table and {explained/ordered/invited/hoped} the problem: the hands moved backwards. It had {belonged/happened/listened/travelled} to her grandfather, and she did not want to {lose/teach/meet/spend} it. “Can you make it normal?” she asked.
+He promised to try and told her to come back on Friday. That evening he opened the clock and looked at it through his glass. {gap} Someone had built it like this on purpose, with great care.
+On Friday, the woman found the clock on the wall, still running backwards. Opposite it, Mr Salim had hung a large mirror. “Look in there,” he said. In the mirror, the clock showed exactly the right time. Then she remembered. Her grandfather had been a barber, and his customers had always sat with their backs to the wall. She began to laugh, paid for the mirror and took both of them home.
++ To his surprise, nothing inside it was broken.|His shop was on a busy street near the station.|The weather had been cold all week.|He had learned his job from his uncle.
+? What had the woman’s grandfather done for a living? = Her grandfather had been a barber
+? What did the repairer add to solve the mystery? = Mr Salim had hung a large mirror
+! An object that seems broken may have been made for a special purpose.|Old clocks are too expensive to repair.|Barbers should buy modern clocks.|A repairer solves a problem by explaining that old clocks always run backwards after a while.
+* The right time in the mirror|How to become a barber|A clock without hands|The woman who was always late
+
+# 2|The last loaf
+The bakery closed at six, and it was already five to. Lina was cleaning the {shelves/songs/roads/pages} when an old man came in, shaking the rain from his coat. Only one loaf was {left/lost/late/less}. He counted his coins twice, blushed and said that he had {changed/broken/opened/finished} his mind. Lina understood at once.
+“It is a pity,” she said. “That loaf is from this morning, and we have to throw it away.” {gap} The man looked at her for a moment, smiled and accepted the bag.
+He came back the next day, and the day after that, always at five to six. He never asked for anything, but he always found something to repair: a loose door, a dark lamp, a chair with three legs. When the owner of the bakery finally asked who the man was, Lina did not know what to say. “He is our carpenter,” she answered. “We pay him in bread.”
++ This was not true, because the bread had come out of the oven an hour before.|The bakery was famous for its chocolate cake.|Outside, the rain had finally stopped.|Lina had already put on her coat, because she wanted to meet her friends at the cinema at half past six.
+? Why did the old man not buy the loaf at first? = He counted his coins twice, blushed and said that he had changed his mind
+? When did the man usually visit the bakery? = always at five to six
+! A small kindness, given with respect, can lead to a lasting friendship.|Bread should be sold at a lower price in the evening.|Carpenters earn less money than bakers.|An old man takes advantage of a young woman’s kindness and never pays for what he receives.
+* Paid in bread|The best cake in town|A bakery for sale|How to repair a chair
+
+# 2|A dog with a ticket
+Every weekday at 7.40, a brown dog got on the number 12 bus. He sat {quietly/angrily/loudly/badly} near the back door and got off at the park. At four in the afternoon, he {took/made/kept/gave} the same bus home. The driver, a cheerful man called Pavel, had stopped {asking/raining/buying/feeling} whose dog it was. The passengers simply called him Twelve.
+One Monday, a new driver was sitting at the wheel. “No animals without an owner,” he announced, and he pointed at the door. {gap} The new driver looked at the faces in front of him and closed the door with the dog still inside.
+A week later, the bus company sent a letter to the newspaper. It said that rules were rules, but that every rule could have one exception. Inside the envelope was a small plastic card with a photograph of a brown dog. The card was valid for life. Pavel hung it around the dog’s neck himself, and Twelve, who had never cared about rules, went to sleep before the next stop.
++ Then a schoolgirl stood up and said that the dog was with her, and one by one, all the passengers said the same.|The park was larger than any other in the city.|The number 12 bus was painted green and white.|The street was full of cars, and it took the bus more than ten minutes to reach the next traffic light.
+? What did the company send together with its letter? = a small plastic card with a photograph of a brown dog
+? How did the dog get his name? = The passengers simply called him Twelve
+! A community persuaded a company to make an exception for a much-loved dog.|Dogs are safer than cats on public transport.|A driver lost his job because of a dog.|Newspapers rarely print good news.
+* The passenger who never paid|How to train a dog|A day in the park|The end of the number 12 bus
+
+# 2|The wrong umbrella
+It was raining when Daniel left the café, so he took his black umbrella from the stand by the door. At home, he {noticed/forgot/waited/agreed} a small silver button on the handle. His own umbrella had no button. He had taken somebody {else’s/more’s/other/another} umbrella by {mistake/chance/night/hand}.
+He went straight back, but the café was already closed. Before he hung the umbrella up to dry, he pressed the button out of curiosity. {gap} It said: “If you are reading this, you are honest enough to look. Please bring it back on Tuesday. I will be at the table by the window.”
+On Tuesday, a grey-haired woman was waiting there with his umbrella in her hand. She told him that this was the ninth time her umbrella had been taken and the ninth time it had come back. She had begun with the notes after her husband died, because Tuesdays had become so quiet. “Now sit down,” she said, “and tell me who you are.” Daniel, who had planned to stay for a minute, stayed until it was dark.
++ The end of the handle opened, and a small piece of paper fell out.|The rain became stronger during the night.|Black umbrellas are more popular than red ones.|The café served excellent coffee and cakes.
+? Why had the woman started to leave messages? = because Tuesdays had become so quiet
+? How many times had people returned the umbrella before? = the ninth time it had come back
+! A lonely woman found an unusual way to meet honest people.|People should write their names on their umbrellas.|Cafés should close later when it rains.|A woman gives away umbrellas because she wants to find the person who once stole hers in the café.
+* Tuesdays at the window table|How to choose an umbrella|The thief in the café|A very wet summer
+
+# 2|The game in the park
+Every Sunday, two old men played chess under the same tree. They never {spoke/ate/paid/slept}. One of them always wore a blue hat, and the other always {brought/caught/taught/thought} a bag of nuts, which he put between them. Maya, who was ten years old, liked to stand next to the table and {watch/wear/wash/wait} the game.
+One Sunday, the man with the nuts did not come. The man in the blue hat put out the pieces as usual and sat alone for an hour. {gap} He looked at her in surprise and then pointed to the empty chair.
+She lost in six minutes. The following week, she lost in ten. By the end of the summer, she could play for almost an hour. Then, one morning in September, the second man returned. He was thinner and walked with a stick. Maya stood up at once, but he shook his head, put his bag of nuts on the table and sat down beside her. “I have been in hospital,” he said slowly. “Go on. I want to see how he loses.”
++ At last, Maya took a deep breath and moved a white pawn two squares forward.|The tree was more than a hundred years old.|Her parents were sitting on the grass nearby.|The two men had known each other since their school days, although nobody in the park was aware of it.
+? Where had the second man been during the summer? = I have been in hospital
+? How did the first man invite Maya to play? = pointed to the empty chair
+! A child kept an old friendship alive by joining a silent game.|Chess is too difficult for young children.|Old people should spend more time indoors.|A girl learns to play chess so well that two experienced players no longer want to compete with her.
+* An empty chair under the tree|How to win at chess|The man who sold nuts|A rainy Sunday
+
+# 2|The letter to number nine
+Rosa had been a postwoman for only three weeks when she found the letter. It had fallen behind a wooden cupboard in the post office, and the stamp was {older/colder/faster/taller} than she was. The address was still {clear/clean/clever/close}: 9 Mill Street. Her boss told her to throw it away, but Rosa put it in her bag. A letter, she thought, is a {promise/passenger/practice/price}.
+There was no number nine in Mill Street any more. A supermarket stood in its place. {gap} The owner knew everybody, he said, and he gave her an address on the other side of the town.
+A woman of about seventy opened the door. She read the name on the envelope and had to sit down. Forty-six years earlier, her best friend had moved to Canada and had never written, or so she had believed. The two of them had quarrelled about something very small. Rosa left her alone with the letter. A month later, a postcard from Toronto arrived at the post office. On the back were only two words: “Thank you.”
++ Rosa asked in every shop in the street until a shoemaker recognized the name.|Supermarkets are usually cheaper than small shops.|The post office closed at five on Saturdays.|The old houses had been destroyed one after another, and most of the families had moved to the city centre.
+? What had the woman believed for many years? = her best friend had moved to Canada and had never written
+? What did Rosa’s boss want her to do? = throw it away
+! A determined postwoman delivers a lost letter and brings two friends together again.|Letters are safer than telephone calls.|A supermarket was built in the wrong place.|Two friends who had quarrelled forgave each other because a postwoman had invented a letter for them.
+* Forty-six years late|A new life in Canada|The oldest stamp in the world|Shopping in Mill Street
+
+# 3|The translator’s silence
+The two businessmen had been shouting for ten minutes, and Hana had {translated/transported/transformed/transferred} every word. That was her job. She was good at it because she never {added/admired/adopted/adored} anything and never left anything out. Then the older man leaned back and said, in a voice that was almost {calm/cheap/round/early}, something that could not be repeated in any language.
+Hana opened her mouth and closed it again. If she translated the insult, the factory would never be built, and four hundred people would not get the jobs they had been promised. {gap} “He says that he is tired,” she told the other man, “and that he would like some tea.”
+There was a long pause. The younger man nodded; he was tired too. Tea was brought, and somebody asked about the photographs on the wall. By evening, the contract had been signed. As they were leaving, the older man took Hana aside. “I understand more of your language than people think,” he said quietly. She waited for him to say more, but he only bowed. She left the profession a year later. She had been praised for that day so often that she could no longer be sure what her work was.
++ If she did not, she would break the only rule she had ever believed in.|The factory was going to produce parts for bicycles.|She had studied languages at a famous university.|The meeting room was on the top floor of the hotel.
+? What did the older man reveal at the end of the day? = I understand more of your language than people think
+? Why did Hana finally give up her job? = she could no longer be sure what her work was
+! A translator saves an agreement by breaking her own rule, and pays a personal price.|Good translators should never drink tea at work.|Businessmen should learn foreign languages at school.|A translator loses her job because she refuses to repeat an insult during an important meeting.
+* What she chose not to say|How to sign a contract|Four hundred new jobs|A dictionary of insults
+
+# 3|The unpainted wall
+When the new school was finished, there was enough paint for every wall except one. The headteacher {apologized/advertised/argued/appeared} to the parents and promised to find the money by spring. In the meantime, the grey wall {faced/forced/fixed/filled} the playground, and everybody agreed that it was {ugly/useful/honest/polite}.
+In November, a boy who hardly ever spoke drew a small door on it with chalk. The teacher on duty saw him, but she said nothing. {gap} By the end of the week, there was a street, a harbour, a moon and a cat that was larger than all the houses.
+Rain washed the picture away again and again, and each time a different one took its place. When spring came, the paint arrived too: forty litres of cheerful yellow. The headteacher called the pupils together and asked who would like to help. Nobody raised a hand. Then the boy who hardly ever spoke said, quite loudly, “It isn’t finished.” The yellow paint was used for the bicycle shed. The wall is still grey, and visitors are always taken to see it first.
++ The next morning, someone had added a window, and someone else had drawn a tree.|The playground was closed when there was snow.|Chalk is made from a soft white stone.|On rainy days, the children had to stay in the classroom and play quiet games until the lesson began.
+? What did the school finally do with the yellow paint? = used for the bicycle shed
+? What regularly destroyed the children’s drawings? = Rain washed the picture away again and again
+! An unfinished wall became valuable because it gave pupils a place to create.|Schools should be painted in cheerful colours.|A headteacher spent the school’s money badly.|A headteacher teaches her pupils that a clean yellow wall is worth more than a hundred drawings.
+* The wall that nobody wanted to paint|How to draw a cat|A new shed for the bicycles|The strictest school in town
+
+# 3|The piano on the third floor
+Nobody could explain how the piano had got there. The stairs were too {narrow/noisy/new/near}, the lift was too small, and the windows did not open wide enough. When the building was sold, the new owner {announced/avoided/admitted/adjusted} that the piano would have to be destroyed. The tenants, who had complained about the music for years, were suddenly {outraged/outdated/outdoor/outgoing}.
+An engineer came to measure it, followed by two removal companies and a professor of history. {gap} The house, he said, had been constructed around it.
+The old plans confirmed his theory. In 1911, a piano maker had bought the land, placed his finest instrument on a platform and ordered the builders to begin. He had wanted to be certain that his heirs would never sell it. They had, of course, sold the house instead. The new owner read the documents twice. Then he had the wall of the third-floor flat removed, put in a dozen chairs and began to charge for concerts. He admits that he still does not care for music. He is simply a man who knows when he has been beaten.
++ It was the professor who finally laughed and put down his notebook.|Pianos should be tuned at least twice a year.|One of the companies was owned by two brothers.|One of the companies offered to come back in the summer, when it would have more people and better tools.
+? What was the piano maker afraid of? = his heirs would never sell it
+? How does the present owner use the third floor? = put in a dozen chairs and began to charge for concerts
+! A piano that could not be moved forced a new owner to change his plans.|Old houses are cheaper than modern ones.|Tenants have the right to play music at night.|Professors know more about buildings than engineers.
+* The house built around a piano|How to move heavy furniture|The professor’s last concert|Noisy neighbours
+
+# 3|The swimmer who turned back
+Thirty kilometres of cold water lay between the island and the coast, and Elena had already crossed twenty-six of them. Her arms had stopped {hurting/hunting/hiding/heating} hours ago, which she knew was a bad sign. From the boat, her coach held up a board on which he had {written/driven/broken/forgotten} the time. If she kept her {pace/place/peace/price}, she would beat the record by nine minutes.
+Then she heard it: a thin, high sound that did not belong to the sea. Fifty metres to her left, a young dolphin was caught in a floating net. {gap} The coach shouted and pointed to the coast, but she had already changed direction.
+It took them twenty minutes to cut the animal free, and touching the boat meant that the attempt no longer counted. Newspapers called her decision heroic. Elena found the word embarrassing. “I was tired,” she told a reporter, “and I was looking for a good reason to stop.” The coach, who had known her since she was eight, did not believe a word of it. The next summer she tried again, in worse weather, and arrived four minutes too late.
++ She would need the knife on the boat to help it.|Dolphins are known for their intelligence.|The record had been set by a swimmer from Denmark.|The water was much warmer near the coast.
+? Why was her attempt no longer valid? = touching the boat meant that the attempt no longer counted
+? How did Elena explain her decision to the press? = I was looking for a good reason to stop
+! An athlete gave up a record to save an animal and refused to be treated as a hero.|Swimming in cold water is bad for the heart.|A coach should always make the final decision.|An athlete breaks a record after she has saved a dolphin, and the newspapers celebrate her courage.
+* Four kilometres from the record|How dolphins learn|The coach who lost his temper|A holiday on the island
+
+# 3|The photograph without a name
+Among the things that Theo {inherited/invented/invaded/inspected} from his aunt was a photograph of a woman on a motorcycle. She was wearing a leather jacket and laughing at someone outside the picture. Nobody in the family {recognized/recommended/recovered/recorded} her. His aunt, a retired tax inspector who had never missed a train or raised her voice, had kept the picture in a {locked/linked/lifted/loaded} drawer.
+Theo posted it on a website for motorcycle enthusiasts, more out of curiosity than hope. {gap} He was ninety-one, and he had taken the photograph himself, in the summer of 1958, somewhere south of Lyon.
+“She rode better than any of us,” the man said on the telephone. “We crossed three countries with one map and no money. Then her father fell ill, and she went home to look after him.” Theo asked what the woman’s name was, although by then he knew the answer. He looked at the picture again. The nose was the same, and so were the hands. It was only the laughter that he had never seen before, and he wished that he had asked her more questions.
++ Three weeks later, he received a message from an old man in Belgium.|Motorcycles were much slower in those days.|His aunt’s flat had already been sold.|Most of the people who used the website were looking for spare parts or for company on long journeys.
+? Why did the woman’s adventure come to an end? = her father fell ill, and she went home to look after him
+? What did Theo regret? = he wished that he had asked her more questions
+! A photograph reveals an adventurous side of a relative who had seemed ordinary.|Tax inspectors are not allowed to travel.|Old photographs should be sold to museums.|A man discovers from an old photograph that his aunt had kept a crime secret for more than sixty years.
+* The aunt I never knew|How to repair a motorcycle|Lyon in the summer|The end of a long marriage
+
+# 3|A bet in the orchard
+Two brothers inherited an orchard, and they could not agree on how to run it. Karim, the elder, wanted to {replace/reply/repeat/reveal} the old trees with a modern variety that produced twice as much fruit. Yusuf wanted to {keep/kick/kill/keen} everything as it was. In the end, they {divided/decorated/delayed/deleted} the land with a rope and agreed to compare the results after ten years.
+For six years, Karim was clearly winning. His apples were large, red and perfectly round, and lorries came to collect them. Yusuf sold his small, crooked fruit at the local market. {gap} Within one summer, Karim’s trees, which were all alike, stood black and bare, while most of Yusuf’s survived.
+Everyone expected Yusuf to celebrate. Instead, he crossed the rope with a bag of young branches from his strongest trees and showed his brother how to join them to the healthy roots of the new ones. The orchard now grows an apple that is neither very large nor very beautiful, but it sells well and rarely falls ill. The rope is still there. The brothers use it to hang up their washing.
++ In the seventh year, a disease arrived in the valley.|The market was held every Thursday morning.|Apples can be stored for several months.|Karim had recently bought a faster tractor.
+? Why did Karim’s trees suffer so much from the disease? = which were all alike
+? What is the rope used for today? = to hang up their washing
+! Combining old and new methods proved better than either one alone.|Modern fruit is always better than traditional fruit.|Brothers should never work together.|Two brothers prove that traditional farming is worthless when a new disease arrives in their valley.
+* Two halves of an orchard|How to sell apples abroad|The brother who moved away|Ten years of bad weather
+
+# 3|Forty minutes early
+Nadia arrived forty minutes early for the most important interview of her life. The waiting room was empty except for a man in overalls who was {struggling/strolling/stretching/striking} with a coffee machine. Water was running across the floor. She {hesitated/hibernated/imitated/irritated} for a second, looked at her new shoes, and then went to help him. Together they found the {leak/leaf/lead/lean}, turned off the water and dried the floor with paper towels.
+“Are you nervous?” he asked, when she told him why she had come. She admitted that she was, and he inquired which question she feared most. “Why I left my last job,” she said. {gap} He listened without interrupting and wished her good luck.
+At ten o’clock, a secretary led her into a large office. Behind the desk sat the man from the waiting room, still in his overalls. “I am sorry about the machine,” he said. “I founded this company, but I have never understood coffee.” Nadia sat down and prepared herself for the first question. He closed the folder in front of him. “I believe you have already answered it,” he said. “When can you start?”
++ Then, because he was a stranger, she told him the whole truth.|The coffee in the waiting room was free.|Her shoes had been a present from her sister.|The man told her that he had also arrived much too early for his own first interview, many years before.
+? What was the man in overalls trying to do when Nadia arrived? = struggling with a coffee machine
+? What position did the man have in the company? = I founded this company
+! Nadia succeeded because of how she behaved when she thought nobody was judging her.|It is rude to arrive too early for an interview.|Coffee machines should be repaired by experts.|A good secretary is worth more than a good boss.
+* The interview before the interview|How to make better coffee|A company in trouble|New shoes for an old job
+
+# 3|The night in the hut
+The snow had started at noon, and by four o’clock the path had {vanished/varnished/varied/ventured}. When the three climbers finally reached the hut, someone was already there: a thin man with a red beard and hardly any {equipment/entertainment/environment/enjoyment}. He had a fire, however, and he shared it {willingly/wrongly/weakly/widely}. They shared their soup in return.
+During the night, the wind tore a shutter from the wall. The man got up and nailed it back without a word, as if he had done it many times. {gap} He only smiled and said that the mountain had been good to him.
+In the morning, the sky was perfectly clear. The man had already left, and there were no footprints in the fresh snow, which made the youngest of them turn pale. The mystery was solved in the village. “A red beard?” said the woman at the shop. “That is Anton. He goes out through the back window and skis down the other side.” She paused. “He built that hut after his brother was lost up there. In bad weather, he always goes up and lights the fire, in case somebody comes.”
++ They asked him how long he had been a climber.|The soup was made from potatoes and onions.|There are eleven huts on that side of the mountain.|One of the climbers was afraid of the dark.
+? Why did Anton build the hut? = after his brother was lost up there
+? What frightened the youngest climber in the morning? = there were no footprints in the fresh snow
+! A man who lost his brother quietly protects others from the same fate.|Climbers should never sleep in the mountains.|Ghosts are often seen in lonely places.|Three climbers are saved by a stranger who later turns out to be the brother of the shopkeeper.
+* A fire in case somebody comes|The best ski slopes for beginners|Soup for three|How to grow a beard
+
+# 3|The understudy
+For eleven months, Clara had sat in the dark behind the stage and {whispered/whistled/wandered/wondered} every line of a part that was not hers. She was the understudy: if the great Vera Lind fell ill, Clara would {replace/repair/respect/request} her. But Vera Lind was never ill. She was {famous/fatal/fragile/faulty} for it.
+On the last evening of the season, ten minutes before the curtain rose, the star called Clara to her dressing room. She was sitting in front of the mirror in her coat. “I have a terrible headache,” she said. {gap} Clara looked at her, and Vera Lind looked at the clock. “Nine minutes,” she added.
+The critics were in the audience that night, because it was the last performance. Their articles were enthusiastic, and by Christmas Clara had a leading role of her own. Years later, when she received an important prize, she told the story of the headache. The old actress was sitting in the third row. She was asked whether it was true. “I have never had a headache in my life,” said Vera Lind. “But somebody once had one for me.”
++ She did not look like a person in pain.|The theatre had been built in the previous century.|Clara had grown up in a small fishing village.|The theatre was completely full, and some people had waited for hours in the rain in order to get a ticket.
+? Why did Vera Lind help the younger actress? = somebody once had one for me
+? Why were journalists present on that evening? = because it was the last performance
+! An established actress secretly gives a younger one her chance, as someone once did for her.|Actors should not work when they are ill.|Critics are often unfair to young performers.|A young actress steals the leading role after she has spread a lie about an older colleague.
+* The most useful headache|How to remember your lines|The theatre that closed forever|A prize for the best critic
+
+# 4|The mapmaker’s error
+In the winter of 1874, a mapmaker named Josef Brandt invented a village. He did it out of {caution/caption/fiction/friction}, not mischief: rival publishers copied his maps, and an imaginary place would {expose/expand/exclude/exhaust} them. He called it Lindau am Berg, set it beside a real stream and gave it eighty-four inhabitants. The trap worked {splendidly/scarcely/sparsely/supposedly}. Within five years, three competitors had printed the village too, and all three paid him damages.
+Brandt died a contented man, and the matter should have rested there. {gap} A farmer who had bought land beside the stream consulted the map, saw that his property was in Lindau am Berg, and painted the name over his door. An inn followed, then a chapel.
+When the state sent an official to correct the maps in 1931, he found nineteen houses, a school and a brass band. The mayor received him politely and led him to the cemetery, where the oldest gravestone was dated 1890. The official spent a long evening in the inn. His report, which has been preserved in the archives, consists of a single sentence: “The village exists, and the error is therefore corrected.” It currently has, according to the last census, eighty-four inhabitants.
++ Maps, however, are read by people who trust them.|He was buried in the city where he had been born.|Printing had become considerably cheaper by then.|The stream was too shallow for boats.
+? Why did Brandt put a place that did not exist on his map? = rival publishers copied his maps, and an imaginary place would expose them
+? What did the official decide in the end? = The village exists, and the error is therefore corrected
+! A village invented to catch thieves became real because people believed the map.|Mapmakers should be punished for their mistakes.|Small villages need schools more than inns.|A mapmaker invents a village in order to become rich, but an official discovers his secret in time.
+* The village that began as a lie|How to read an old map|The decline of a small town|A mayor under suspicion
+
+# 4|The auction
+The painting was listed as “Landscape, artist unknown,” and the estimate was so {modest/moist/mobile/moral} that most dealers had not bothered to attend. Irene Vogel had. She had spent thirty years studying one minor painter, and she had recognized his {peculiar/popular/partial/parallel} way of painting water from across the room. She sat in the back row and tried to look {bored/bold/bald/bare}.
+The bidding began at two hundred. A man near the window raised his hand; so did Irene. At nine hundred he was still there, and at two thousand she began to feel faint. {gap} Irene went home without the painting and did not sleep.
+A month later, she received an invitation to the reopening of the town museum. In the main hall hung the landscape, freshly cleaned, and next to it stood the man from the window. He was the museum’s director. “I know nothing about paintings,” he confessed, “but I know who you are. When I saw you pretending to be bored, I decided to keep bidding.” He handed her a small card and a pen. The space for the artist’s name had been left empty. “I was hoping,” he said, “that you would tell us what we have bought.”
++ At three thousand, which was all that she had, he raised his hand once more.|The auction house had been founded by two sisters.|Water is notoriously difficult to paint.|The painting showed a quiet river between two hills, with a small boat on the left and a cloudy sky above.
+? How did the director know that the painting was worth buying? = When I saw you pretending to be bored, I decided to keep bidding
+? What detail made Irene certain about the artist? = his peculiar way of painting water
+! An expert loses an auction but discovers that her knowledge was what the buyer trusted.|Museums should not be allowed to buy paintings at auctions.|It is easy to paint a landscape without training.|Irene regretted studying art for thirty years.
+* The most honest face in the room|How to clean an old painting|A museum without visitors|Thirty years in prison
+
+# 4|The well at the edge of the village
+The well had been dry for as long as anyone could remember, but the villagers still {maintained/mainstreamed/mentioned/minimized} it. Each spring, they repaired the wall, painted the bucket and replaced the rope. When a young engineer named Tomas arrived to install pipes, he found the custom {touching/touchy/tough/thorough} but absurd. “You are {wasting/waiting/washing/wishing} two days a year,” he told the oldest woman in the village, “on a hole.”
+She did not argue. She merely asked him to come and help, since they were short of hands. {gap} A man whose fence had been moved explained himself to the neighbour who had moved it. Two families that had not spoken since a wedding were made to carry the same bucket of lime.
+Tomas’s pipes were finished in June, and for the first time every kitchen had water. That winter, he noticed, people quarrelled more. They no longer met at the spring in the valley, where they had previously fetched their water, and small grievances had time to grow. When he was offered a post in the city, he hesitated until the thaw. Then, to his own astonishment, he found himself on the edge of a dry well with a brush in his hand, asking whose turn it was to paint the bucket.
++ While they worked, he began to notice what the two days were actually for.|He had graduated from a technical college the year before.|The pipes had been delivered on the back of a lorry.|Lime protects a wall against rain and frost.
+? What unexpected effect did the new pipes have? = people quarrelled more
+? Where did the villagers use to get their water? = at the spring in the valley
+! A seemingly useless tradition turned out to hold a community together.|Engineers should not work in small villages.|A well that is dry ought to be closed for safety.|A new water supply brings the people of a village closer together than any old custom had ever done.
+* What the dry well was for|Pipes for every kitchen|How to dig a well|The engineer who hated painting
+
+# 4|The night editor
+At the newspaper, the hours after midnight belonged to Walter Finch. The reporters had gone, the machines were {humming/hunting/hurling/hustling}, and it was his task to {scrutinize/scramble/scatter/scold} every page before it was printed. In twenty-six years he had caught some nine thousand mistakes. He kept a list of them, not out of vanity but as a {reminder/remainder/remedy/remark} that everything can be improved.
+One night in March, he read an article that accused a local doctor of stealing from her patients. The facts had been checked, the lawyers had approved it, and not a comma was out of place. {gap} He read it a fifth time and realized what it was: nobody had asked the doctor for her side of the story.
+Finch had no authority to stop an article. He could only correct it. At ten to two, he therefore deleted a single letter from the headline, so that it made no sense, and let the printers discover it themselves. By the time the error had been explained, it was too late to include the page. The next day the doctor was finally telephoned, and the accusation fell apart within an hour. In Finch’s list, there is an entry for that night. It is the only mistake in it that he ever made on purpose.
++ Nevertheless, something about it disturbed him.|He usually drank three cups of tea during the night.|The doctor’s practice was in a quiet street near the river.|The photograph on the page showed a tall woman with grey hair who was standing in front of a hospital.
+? What was wrong with the article? = nobody had asked the doctor for her side of the story
+? How did Finch prevent the article from appearing? = deleted a single letter from the headline
+! A careful editor makes a deliberate error to prevent an injustice.|Newspapers should be printed during the day.|Doctors are often accused of crimes they have committed.|A good headline is more important than a good article.
+* The one mistake he meant to make|Nine thousand cups of tea|A doctor on trial|How newspapers are delivered
+
+# 4|The forger’s apprentice
+Old Matteo could {imitate/initiate/intimidate/irrigate} any signature in the city, and for thirty years he had lived comfortably from this doubtful talent. When his eyesight began to {deteriorate/determine/detach/devote}, he looked for an apprentice and found Luca, a boy of sixteen with steady hands and an {empty/early/eager/equal} stomach. The boy learned quickly. Too quickly, Matteo sometimes thought.
+For his final test, Luca had to copy the signature of a certain judge. He worked on it for a week. {gap} Matteo held the sheet against the light, compared every curve and declared that he could see no difference.
+“There is none,” said Luca. “It is his. I went to see him.” He had told the judge everything, except for one name, and had asked for a signature as proof that he had been there. He had also asked for a job. Matteo sat very still. He was waiting, he said later, for the anger to come, but what came instead was relief. The judge’s new clerk was known for his exceptionally beautiful handwriting. Every Sunday he visited an old man who was almost blind and read him the newspaper, including, when it could not be avoided, the news from the courts.
++ When he finally laid the result on the table, it was perfect.|The judge lived in a large house with a garden.|Paper of good quality was hard to find in those days.|Matteo had never been married.
+? How did Luca obtain the perfect signature? = It is his. I went to see him
+? What did Matteo feel when he learned the truth? = what came instead was relief
+! A boy uses his final test to leave a dishonest life, and his teacher is glad.|Forging signatures is an art that should be taught in schools.|Judges are easily deceived by clever criminals.|A boy betrays his old teacher to the police in order to receive a well-paid position at the court.
+* An honest signature|The judge who could not write|How to improve your handwriting|A crime without a victim
+
+# 4|Two chairs on the platform
+The branch line had been closed for eleven years, yet the station clock at Harrow Bridge was always {accurate/accused/acquired/abrupt}. Strangers who asked about it were told that nobody knew who {wound/wore/warned/wrapped} it. This was untrue. Everybody knew, and everybody had independently decided that it was none of a stranger’s {business/bargain/budget/burden}.
+On the first Sunday of each month, Edith Crane walked down the overgrown path with a key, a cloth and a folding chair. {gap} She wound the clock, polished the bell and sat for exactly forty minutes, which was how long her husband, the last stationmaster, used to be allowed for lunch.
+When a company proposed to turn the building into holiday flats, the council expected no objections. At the public meeting, a hundred and twelve people stood up, one after another, and each of them claimed to be the person who wound the clock. The minutes of the meeting record this without comment. The company withdrew, citing “unusual local circumstances.” On the following Sunday, Edith came down the path as usual. There was already a chair on the platform. By spring there were so many that latecomers had to stand.
++ A second chair was waiting there already, chained to a post, and nobody ever sat on it.|The railway had once carried coal to the coast.|Holiday flats had become popular in the region.|The path had once been used by hundreds of passengers a day, but now it was covered with grass and flowers.
+? How did the residents show their support at the meeting? = each of them claimed to be the person who wound the clock
+? Why did Edith always stay for forty minutes? = how long her husband, the last stationmaster, used to be allowed for lunch
+! A community quietly protects a widow’s ritual and then openly joins it.|Railway lines should be reopened in rural areas.|A council made a large profit from holiday flats.|Clocks in public places are rarely correct.
+* The clock that everyone wound|A timetable for beginners|The price of a holiday flat|How the railway reached the coast

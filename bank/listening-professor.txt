@@ -1,0 +1,700 @@
+// Interactive Listening with a professor. Written for WordHop.
+// # voice|Arabic scene == English scene, then the scenario that is read aloud.
+// - start of a sentence > model ending > ideas that must appear (a|b means either one)
+// @ what the partner says (empty when you start)   = best reply   r/s/p/f/x weaker replies, coded as in the task
+// $ summary   % ideas for marking the summary
+
+# m|تريد من أستاذك أن يعيد شرح نتيجة اختبارك. == You want your professor to go over your test result.
+You received your chemistry test back this morning, and your mark is lower than you expected. You think that one of your answers, question four, was marked wrong by mistake. You go to Professor Grant after class to ask about it politely.
+- You received your > chemistry test back > chemistry;test|exam|result
+- Your mark is > lower than you expected > low|lower|worse|bad
+- You think there is a mistake in > question four > four|4|fourth
+@
+= Excuse me, Professor Grant. Could I ask you about my test?
+f| Professor, you marked my test wrong.
+s| Excuse me, when will we get our tests back?
+x| Excuse me, you asked to see me about my essay.
+@ Of course. Is there a particular question you would like to discuss?
+= Yes, question four. I think my answer might be correct, but it was marked wrong.
+s| Yes, question four. You gave me full marks for it, but I think that my answer was actually wrong.
+s| Yes, I got more points than I deserve.
+p| Yes, he thinks that your answer is wrong.
+@ Let me see. Your formula is right, but you forgot to write the units.
+= I see. So the calculation itself is correct?
+s| I see. So the units were right, and only the formula and the calculation were wrong?
+s| So I should have used another formula?
+x| But you told us that we did not need any units.
+@ Exactly. I can give you half of the points back, but not all of them.
+= That seems fair to me. Thank you for looking at it again.
+f| Only half? That is ridiculous.
+x| That seems fair to me. You promised all of us half of the points before the test, didn’t you?
+x| Thank you for giving me full marks.
+@ You’re welcome. If you like, you can check the other questions with my assistant.
+= That would be useful. When is your assistant available?
+p| That would be useful. When does your assistant want me to correct the tests of the other students?
+p| Thank you. When am I available?
+s| No, thank you. I have not taken the test yet.
+$ A student asked Professor Grant about question four of a chemistry test, because the mark was lower than expected. The professor explained that the formula was right but the units were missing, and he gave half of the points back. He also suggested going over the other questions with his assistant.
+% chemistry|test|exam;question|four;units|formula;half|points|marks;assistant;professor|grant
+
+# f|تعتذر لأستاذتك لأنك لن تحضر عرضك التقديمي بسبب سفر عائلي. == You cannot give your presentation on time because of a family trip.
+You are supposed to give a presentation in your sociology class next Thursday. However, your sister is getting married in another city on that day. You want to ask Professor Ortiz whether you could present on a different date.
+- You have to give a presentation in your > sociology class > sociology|class
+- On Thursday, your sister is > getting married in another city > married|marry|marrying|wedding
+- You want to ask for > a different date > date|day|time
+@
+= Hello, Professor Ortiz. May I talk to you about my presentation?
+f| Hi there! Guess what, I am not coming on Thursday.
+s| Hello, Professor Ortiz. How was my presentation?
+s| Hello, Professor Ortiz. May I talk to you about the presentation that I gave last Thursday?
+@ Certainly. You’re on the list for next Thursday, aren’t you?
+= Yes, but unfortunately I have a problem with that date.
+s| No, I gave mine last week.
+s| Yes, and I am really looking forward to it, because that is the best possible date for me.
+p| Yes, they are on the list, too.
+@ Oh, what seems to be the problem?
+= My sister is getting married in another city that day.
+x| I have been ill since last Thursday.
+p| My sister is giving a presentation in another city that day, and she needs your advice.
+p| Your sister is getting married, isn’t she?
+@ How lovely! Well, we could move you, but every place on the following Thursday is taken.
+= Perhaps I could swap with another student?
+s| Then I will present at the wedding.
+r| Yes, it is a lovely place.
+f| Then you have to find another solution.
+@ That would work, as long as both of you agree. Whom do you have in mind?
+= Leo presents a week later. I will ask him today.
+x| Leo presents a week later. He told you yesterday that he would rather not present at all.
+x| Leo has already told you that he agrees.
+p| She will ask me today, I think.
+@ Good. Send me a short email once it’s settled, please.
+= I will. Thank you for being so flexible.
+r| It was a short but settled email.
+f| Fine. Do not forget to answer it.
+s| I will send you the presentation by post.
+$ A student cannot give a sociology presentation next Thursday because of a sister’s wedding in another city. Professor Ortiz said that the following Thursday was full but allowed the student to swap with someone else. The student will ask Leo and then confirm the change by email.
+% presentation;sister|wedding|married;thursday|date;swap|change|exchange;leo|student|classmate;email
+
+# m|تريد الانضمام إلى مشروع بحث يعمل عليه أستاذك. == You would like to join your professor's research project.
+You are a second-year student of psychology. Professor Kim is studying how music affects memory, and he is looking for two assistants. You play the violin and would love to take part, but you have no experience in research. You visit him in his office.
+- Professor Kim is studying how music > affects memory > memory|remember
+- He is looking for > two assistants > two|2;assistant|assistants|helpers|people
+- You have no > experience in research > experience;research
+@
+= Good afternoon, Professor Kim. I am here about your project on music and memory.
+s| Good afternoon. I am here to buy a violin.
+f| So, I heard you need people. I am in.
+r| Good afternoon, Professor Kim. I listened to some wonderful music on the way to your office.
+@ Ah, good! What made you interested in it?
+= I play the violin, and I have always wondered why some melodies are so easy to remember.
+s| I have always wondered why nobody can remember melodies, and I have never played an instrument.
+s| I have never liked music, to be honest.
+p| He plays the violin and wonders about melodies.
+@ That’s a question we’re asking, too. Have you worked in a laboratory before?
+= Not yet, but I learn quickly, and I took the course on research methods.
+x| Yes, I have worked with you for two years.
+s| Yes, I have worked in several laboratories, so I do not need any training for this project.
+p| Not yet, but you will learn it quickly.
+@ That’s a good start. The work takes about six hours a week, mostly on Fridays.
+= Fridays suit me well, since I have no classes then.
+s| I would rather work on Fridays than on Fridays.
+r| Six hours are three hundred and sixty minutes.
+f| Six hours? That is far too much for me.
+@ Excellent. Could you send me a short letter about your interests by Monday?
+= Of course. Should I mention my musical training as well?
+p| Of course. Should Professor Kim mention his musical training in the letter as well, or is that private?
+x| I sent it to you last month, as you asked.
+f| I would prefer not to write anything.
+@ Definitely. It could be very useful when we choose the pieces.
+= Wonderful. I look forward to hearing from you.
+r| The pieces were broken, unfortunately.
+s| Then I will not mention it.
+p| Wonderful. She looks forward to choosing you.
+$ A psychology student asked Professor Kim about joining a project on music and memory. The student has no laboratory experience but plays the violin and has taken a course on research methods. The work takes six hours a week, mostly on Fridays, and the student has to send a letter about their interests by Monday.
+% music;memory;assistant|assistants|join|project;violin|musical;friday|fridays|hours;letter|monday
+
+# f|لا تفهم كيف تكتب المراجع في بحثك وتطلب المساعدة. == You do not understand how to cite sources in your essay.
+You are writing your first essay for a history course. Professor Bell returned your draft with the comment “sources missing.” You used three books and a website, but you are not sure how to cite them. You go to her office hour.
+- You are writing an essay for > a history course > history
+- The comment said that > the sources were missing > source|sources|references|citations;missing|not there
+- You used three books and > a website > website|site|web|internet
+@ Come in! I suppose you’re here about the draft I returned.
+= Yes. You wrote that my sources were missing, and I am not sure how to add them.
+s| Yes, I am here to collect my draft for the first time.
+s| Yes. You wrote that I had used too many sources, and I am not sure which of them I should remove.
+f| Yes, and I did not like your comment at all.
+@ I see. Did you use any books, or is it all your own opinion?
+= I used three books and one website, but I did not mention them in the text.
+s| It is all my own opinion, because I did not read anything.
+s| I used the notes from your lecture and nothing else, so there is really nothing that I could add.
+p| She used three books, but you did not mention them.
+@ Then the problem is easy to solve. Every time you use an idea, add the author and the year.
+= Even if I put the idea into my own words?
+s| So if I put an idea into my own words, I do not have to mention the author or the year?
+s| So I only need to write the title of my essay?
+x| But you said that ideas do not belong to anyone.
+@ Yes, even then. And at the end, you add a list with all the details.
+= Is there a guide that shows how to write the list?
+r| The end of the book was sad.
+s| Then I do not need the authors’ names.
+p| Is there a guide who can show him the way?
+@ There is, on the library website. The librarians also offer a workshop tomorrow at three.
+= Perfect. I will go to the workshop and send you a new version on Friday.
+s| Perfect. I will send you the new version today, and then I will go to the workshop next month.
+x| Thank you for teaching the workshop yourself.
+f| I hope that it will not be a waste of my time.
+$ A student visited Professor Bell because the sources were missing in a history essay. She explained that the author and the year must be given for every idea, even when it is paraphrased, and that a list of details belongs at the end. She recommended the library’s guide and a workshop the next day, and the student promised a new version on Friday.
+% essay|draft|history;source|sources|cite|references;author|year;list|guide|website;workshop|library|librarians;friday|version
+
+# m|تسأل أستاذك عن أفضل طريقة للاستعداد لامتحان نهائي مفتوح الكتاب. == You ask your professor how to prepare for an open-book exam.
+Your final exam in law will be an open-book exam, which means that you may bring your notes. You have never taken this kind of exam before. You are worried that it could be harder than it sounds. After the lecture, you ask Professor Shaw for advice.
+- Your final exam will be in > law > law|legal
+- During the exam, you may use > your notes > note|notes|book|books
+- You are worried that the exam could be > harder than it sounds > hard|harder|difficult
+@
+= Professor Shaw, could I ask you something about the final exam?
+f| Professor Shaw, tell me what is in the exam.
+s| Professor Shaw, could you tell me my exam results?
+r| Professor Shaw, the lecture is finally over.
+@ Sure. What would you like to know?
+= I have never taken an open-book exam. How should I prepare for it?
+s| I know everything already, thank you.
+r| I have taken many exams in my life, and I usually feel nervous on the evening before them.
+p| He has never opened a book in his life.
+@ Many students make the same mistake. They think they don’t need to study.
+= So there will not be enough time to look everything up?
+s| So I can start studying during the exam?
+s| So we will have more than enough time to look up every single answer in our books?
+x| Yes, you told us not to study at all.
+@ Precisely. You’ll have two hours for three long cases, so you must know where to find things.
+= Would it help to make a short index of my notes?
+s| Would it help to leave my notes at home, so that I am not distracted during the exam?
+s| Then I will bring no notes at all.
+p| Would it help if you made an index for them?
+@ That’s an excellent idea. Four or five pages with key terms would be ideal.
+= Thank you. I will also practise with an old case and watch the time.
+x| Thank you. You also said that there would be four or five cases, so I will need more time.
+f| Four or five pages? You must be joking.
+x| Good, then you will write the index for me.
+$ A student asked Professor Shaw how to prepare for an open-book exam in law. He warned that there would be too little time to look everything up, because there are three long cases in two hours. The student suggested making a short index of the notes, and the professor recommended four or five pages with key terms.
+% open|book|notes;exam|law;professor|shaw;time|hours|cases;index|key terms|pages;practise|practice|prepare
+
+# f|تريد التسجيل في مقرر ممتلئ. == You want to enrol in a course that is already full.
+You need a course in statistics to finish your degree next summer. The course is taught by Professor Novak, but the website says that it is full. You hope that she can make an exception, so you speak to her before the first class.
+- You need a course in > statistics > statistics|statistic
+- You want to finish your degree > next summer > summer
+- The website says that the course is > full > full|closed|no places|no space
+@
+= Good morning, Professor Novak. I am not on your list yet, but I hope to join your course.
+f| Good morning. Put me on your list, please.
+s| Good morning. I would like to leave your course.
+s| Good morning, Professor Novak. I am already on your list, but I would like to change to another course.
+@ I’m afraid it’s full. There are only thirty seats in this room.
+= I understand. The problem is that I need this course to graduate next summer.
+r| I understand. I always try to sit in the first row, because I can see the board better from there.
+s| That is fine, I will take it after I graduate.
+p| I understand. They need you to graduate next summer.
+@ I see. Is there no other course that would count?
+= I am afraid not. Statistics is required, and it is only offered once a year.
+x| I am afraid there is one, but the teacher told me that your course was much easier.
+s| Yes, there are many, but I like this room.
+x| You told me yesterday that there was none.
+@ Well, some students usually leave after the first week. You could sit in until then.
+= That would be great. Should I do the homework as well?
+r| I sat in the first row last year.
+f| A whole week? I need an answer now.
+s| No, thank you. I would rather wait for next year.
+@ Please do. And write your name on the waiting list at the office.
+= I will go there straight after class. Thank you for giving me a chance.
+s| I will go there next month, once I know whether I really want to take this course or not.
+s| I will write it on the board instead.
+p| She will go there after your class.
+$ A student needs a statistics course to graduate next summer, but the course is full. Professor Novak explained that some students usually leave after the first week and allowed the student to attend until then. The student should do the homework and join the waiting list at the office.
+% statistics;full|seats|places;graduate|degree|summer;week|attend|sit;waiting list|list;homework|office
+
+# m|تستشير أستاذك بين التدريب العملي والدراسة في الخارج. == You ask your professor to help you choose between an internship and studying abroad.
+You study architecture and have received two offers for next spring. One is an internship with a well-known firm in your city. The other is a semester at a university in Lisbon. You must decide by the end of the month, so you ask Professor Webb for his opinion.
+- You are a student of > architecture > architecture|architect
+- One of the offers is an internship, and the other is > a semester in Lisbon > semester|study|studying|university;lisbon|portugal|abroad
+- You have to decide by > the end of the month > month
+@ You look worried. Is everything all right?
+= I am fine, but I have to make a difficult choice, and I would value your opinion.
+s| I am a little worried about you, because you have to make a difficult choice by the end of the month.
+f| Mind your own business, please.
+s| Everything is perfect. I have already decided.
+@ I’m happy to help, if I can. What are the options?
+= I could do an internship here in the city or spend a semester in Lisbon.
+s| I could work for a well-known firm in Lisbon or spend another semester at this university.
+x| You offered me a job in your firm, remember?
+p| You could go to Lisbon or work for me.
+@ Both sound excellent. Which would be harder to do later in your life?
+= Probably the semester abroad. I can apply for internships after I graduate.
+s| Probably the internship. I could still study abroad as a student after I have finished my degree.
+s| Neither of them, because both are cancelled.
+p| Probably his internship, since he is still young.
+@ That may be your answer. What’s holding you back?
+= The cost, mainly. The internship is paid, and Lisbon would be expensive.
+s| The cost, mainly. The semester abroad is paid, whereas the internship would be very expensive.
+s| Nothing. Lisbon is free, and I am rich.
+x| Your letter said that I am not allowed to go.
+@ Have you looked at the travel grants? The deadline is the fifteenth.
+= I did not know about them. I will read about the grants tonight.
+r| The fifteenth is a Tuesday, I believe.
+f| Of course I have. I am not stupid.
+s| Yes, but I have already paid for the internship.
+$ An architecture student asked Professor Webb for advice about two offers for the spring: a paid internship in the city or a semester in Lisbon. He pointed out that studying abroad would be harder to do later. The student was worried about the cost, so the professor recommended applying for a travel grant before the fifteenth.
+% internship;lisbon|abroad|semester;architecture|professor|webb;cost|expensive|money|paid;grant|grants;decide|choice|choose|later
+
+# f|تعطّل حاسوبك وفقدت جزءاً من واجبك. == Your computer broke down and you lost part of your assignment.
+You have to hand in a programming assignment at midnight. This afternoon, your laptop stopped working, and you lost the last part of your work. You have an older copy, which is about half finished. You call Professor Dunn to explain the situation.
+- You have to hand in the assignment > at midnight > midnight|tonight|12|twelve
+- You lost > the last part of your work > part|half|some;work|assignment|code|program
+- Your older copy is > about half finished > half|50
+@ Hello, this is Professor Dunn speaking.
+= Good afternoon, Professor. This is one of your programming students. I have a problem with tonight’s assignment.
+f| Hey, it’s me. My laptop is dead.
+s| Good afternoon. I am calling to sell you a laptop.
+s| Good afternoon, Professor. I am calling because I have just finished tonight’s assignment, and I am very pleased.
+@ I’m sorry to hear that. What has happened?
+= My laptop stopped working this afternoon, and I lost the last part of my work.
+s| My laptop stopped working last month, but I bought a new one and copied all of my work to it.
+s| Nothing has happened. I have finished everything.
+p| Your laptop stopped working, so I lost it.
+@ Do you have any copy at all?
+= Yes, an older one, but it is only about half finished.
+s| Yes, I have a copy of the complete assignment, and it is exactly the same as the one I lost.
+s| No, I have nothing to show you at all.
+x| Yes, you have the complete version already.
+@ All right. Send me the older version tonight, so that I can see what you’ve done.
+= I will send it right away. Would I be able to complete it later?
+f| But it looks terrible. I would rather not.
+r| Tonight is the shortest night of the year.
+s| I will send you the finished version tonight.
+@ You may have until Wednesday, but I’ll take off five per cent. That’s the rule.
+= That is reasonable. I will use a university computer and save a copy online this time.
+f| Five per cent? But it was not my fault!
+s| That is reasonable. I will hand in the older version on Thursday, so that you can take off nothing.
+x| Thank you for not taking off any points.
+$ A student called Professor Dunn because a laptop had stopped working and part of a programming assignment was lost. The professor asked for the older, half-finished version that night and gave the student until Wednesday to complete it, although five per cent would be taken off. The student plans to use a university computer and save copies online.
+% laptop|computer;assignment|programming|work;lost|stopped|broke;older|copy|version|half;wednesday;five|per cent|percent|points
+
+# m|تناقش مع أستاذك موضوع بحث واسعاً أكثر من اللازم. == Your research topic is too broad, and you discuss it with your professor.
+You are planning a ten-page paper for a course in environmental studies. You want to write about water, but your friends say that the topic is too broad. You have an appointment with Professor Hayes to make it more specific.
+- The paper should be > ten pages long > ten|10
+- You want to write about > water > water
+- Your friends think that the topic is > too broad > broad|big|general|wide|large
+@ So, tell me what your paper is going to be about.
+= I would like to write about water, but I am afraid the topic is too broad.
+s| I would like to write about old pipes in my home town, but I am afraid the topic is too narrow.
+s| I have no idea, because I have not chosen a course.
+x| You told me to write about forests.
+@ Your fear is justified. You could fill a library with that. What interests you most about it?
+= I am fascinated by the way cities lose water through old pipes.
+r| I am fascinated by libraries, because you can find books about almost every topic in them.
+s| Nothing. I find water rather boring.
+p| He is fascinated by libraries.
+@ That’s much better. Do you have a particular city in mind?
+= My home town, perhaps. It loses almost a third of its water.
+s| All the large cities in the world, perhaps. I would like to compare every one of them.
+s| Yes, the whole world.
+p| Your home town, because you grew up there.
+@ Excellent. Now turn it into a question that you can answer in ten pages.
+= How about this: why has my town not replaced its old pipes?
+r| Ten pages are not enough for a question.
+s| How about this: what is water?
+f| Can you do that for me?
+@ I like it. It’s narrow, and you can find real documents. Where will you start?
+= I will contact the water company and look for articles in the local newspaper.
+s| I will start with the conclusion, because I already know why the town has replaced all of its pipes.
+x| You promised to give me the documents.
+s| I will start with the history of the oceans.
+$ A student discussed a ten-page paper with Professor Hayes, because water was too broad as a topic. Together they narrowed it down to the question why the student’s home town has not replaced its old pipes, although it loses almost a third of its water. The student will contact the water company and read local newspaper articles.
+% water;broad|narrow|specific|general;pipes|old;town|city;question|paper|ten;company|newspaper|articles
+
+# f|تطلب من أستاذتك السماح لك بتسجيل المحاضرات صوتياً. == You ask your professor for permission to record her lectures.
+You have moved to a new country to study biology. The lectures of Professor Adler are interesting, but she speaks fast, and you miss some of the details. You would like to record the lectures so that you can listen to them again at home. You ask her for permission.
+- You study > biology in a new country > biology
+- You miss some details because > the professor speaks fast > fast|quickly|quick
+- You would like to > record the lectures > record|recording|tape
+@
+= Excuse me, Professor Adler. I really enjoy your lectures, but may I ask you a favour?
+f| Professor Adler, you speak much too fast.
+s| Excuse me, Professor Adler. I would like to drop biology.
+s| Excuse me, Professor Adler. I would like to give a lecture about biology, but may I ask you a favour?
+@ Thank you, that’s kind of you. What is it?
+= Would it be all right if I recorded them, just for my own use?
+p| Would it be all right if you recorded my lectures and listened to them again at home?
+s| Could you please record a song for me?
+p| Would it be all right if they recorded us?
+@ May I ask why you need a recording? Aren’t the slides enough?
+= The slides are helpful, but English is not my first language, and I miss some details.
+s| The slides are the real problem. Your English is easy to follow, but the slides are full of mistakes.
+x| You said that the slides were wrong.
+p| The slides miss you, and English helps them.
+@ I understand completely. I studied abroad myself. Please go ahead, but don’t share the files.
+= Of course not. I will delete them after the exam.
+s| Of course not. I will only send them to the students who could not come to the lecture.
+s| Great, I will put them on the internet tonight.
+f| Why should you care what I do with them?
+@ That’s fine. Also, stop me whenever I’m too fast. You won’t be the only one who’s grateful.
+= Thank you, I will try to be brave enough to do that.
+r| I am the only child in my family.
+f| Yes, you really need to slow down.
+s| No, I would never ask a question again.
+$ A biology student from another country asked Professor Adler for permission to record her lectures, because she speaks fast and some details are difficult to catch. The professor, who had studied abroad herself, agreed on the condition that the files are not shared. She also encouraged the student to stop her whenever she speaks too quickly.
+% record|recording;lectures|biology;fast|quickly|details;permission|agreed|allowed;share|files|delete;language|abroad|country
+
+# m|تسأل أستاذك إن كان تخصّص الفلسفة يفيد في سوق العمل. == You ask your professor whether a degree in philosophy leads to a job.
+You love your philosophy courses and would like to make philosophy your main subject. Your parents are worried that you will not find a job. You talk to Professor Lindqvist, who also advises students about their careers.
+- You would like to make philosophy > your main subject > main|major;subject|major|degree
+- Your parents are worried that > you will not find a job > job|work|career
+- Professor Lindqvist also gives advice about > careers > career|careers|jobs
+@ I hear you’re thinking about majoring in philosophy. That’s good news!
+= I would love to, but my parents are worried about my chances of finding a job.
+s| I would love to, but my parents want me to study philosophy, and I would rather find a job.
+s| No, I would like to stop studying philosophy.
+p| Yes, my parents would love to study it.
+@ They’re not the first. Do you know what our former students do?
+= Not really. I imagine that most of them become teachers.
+x| Yes, you have already told me that every one of them became a teacher at this university.
+x| You told me that none of them have jobs.
+p| Yes, you became one of my students.
+@ Some do, but many work in law, technology or public service. They’re hired because they can argue clearly.
+= That is encouraging. Is there anything I should study alongside philosophy?
+s| That is discouraging. So I should not expect to find a job in law, technology or public service?
+s| So all of them became teachers after all.
+f| That sounds rather unlikely to me.
+@ A practical subject helps, such as economics or computer science. And try to do an internship.
+= I took a course in economics last year and enjoyed it, so that could be a good combination.
+r| The combination of the lock is secret.
+s| I would prefer something practical, such as poetry.
+x| Yes, you have already found an internship for me.
+@ It certainly could. We’re also having an evening with former students on the ninth. Bring your parents!
+= What a good idea. They would like to hear it from someone else.
+s| What a good idea. My parents were students here, so they could speak on that evening themselves.
+s| I am sorry, but I am not a former student.
+f| My parents have better things to do.
+$ A student who wants to major in philosophy told Professor Lindqvist that their parents were worried about jobs. He explained that former students work in law, technology and public service because they can argue clearly. He recommended adding a practical subject such as economics, doing an internship and bringing the parents to an evening with former students on the ninth.
+% philosophy;parents|worried;job|jobs|career;economics|practical|computer;internship;former|evening|ninth
+
+# f|تعتذر لأن مجموعتك فقدت عضواً قبل موعد المشروع. == A member has left your group just before a project is due.
+You are working on a marketing project with two other students. One of them, Paul, left the university last week, and his part of the project is missing. The project is due in ten days. You ask Professor Reyes what your group should do.
+- You are working on a project in > marketing > marketing
+- Paul has > left the university > left|leave|gone|quit
+- The project is due in > ten days > ten|10
+@
+= Professor Reyes, I wanted to let you know that our group has lost a member.
+f| Professor Reyes, Paul is really unreliable.
+s| Professor Reyes, I would like to leave the university.
+s| Professor Reyes, I wanted to let you know that we have finished our project ten days early.
+@ Oh, I wasn’t aware of that. Who has left?
+= Paul has. He left the university last week, and his part is missing.
+s| Paul has. He finished his part last week, and then he left for a short holiday with his family.
+s| Nobody has. We are still three people.
+p| You have. You left the university last week.
+@ I see. Which part was he responsible for?
+= The survey of customers. We have the questions, but nobody has done the interviews.
+s| The conclusion. The interviews are finished, but nobody has written down what they mean.
+x| You said that you would do the interviews.
+s| He had finished everything before he left.
+@ Ten days isn’t long. How many interviews had you planned?
+= Forty, but with only two of us, I doubt that we can manage that.
+s| Forty, and since there are only two of us now, we would like to do at least sixty of them.
+s| None, because our project has no survey.
+p| Forty, but they doubt that you can manage.
+@ Then do twenty, and explain in the report why the sample is smaller. That’s honest and realistic.
+= That would make it possible. Will it affect our mark?
+r| The sample was free of charge.
+s| Good, then we will do sixty.
+f| Finally, a sensible suggestion.
+@ Not if the analysis is good. Come back on Friday if you run into difficulties.
+= Thank you, Professor. We will start the interviews tomorrow.
+r| I run three times a week.
+x| Thank you for giving us another month.
+s| We will wait until Paul returns.
+$ A marketing group lost a member, Paul, who left the university without finishing his part, the customer survey. The project is due in ten days. Professor Reyes advised the two remaining students to do twenty interviews instead of forty and to explain the smaller sample in the report. Their mark will not suffer if the analysis is good.
+% marketing|project|group;paul|member|left;survey|interviews;twenty|forty|fewer|smaller;ten|days;report|explain|analysis|mark
+
+# m|تتحدث مع أستاذك عن خوفك من الكلام داخل الصف. == You tell your professor that you are afraid of speaking in class.
+In your literature seminar, participation counts for thirty per cent of the grade. You always prepare well, but you feel nervous when you have to speak in front of others. So far, you have not said a word. You decide to talk to Professor Moreau about it.
+- Participation counts for > thirty per cent of the grade > thirty|30
+- You feel nervous when you > have to speak in front of others > speak|speaking|talk|talking
+- So far, you have > not said a word > not|nothing|silent|never
+@
+= Do you have a moment, Professor Moreau? It is about the seminar.
+s| Do you have a moment? I would like to join your seminar.
+f| We need to talk, Professor Moreau.
+r| Do you have a novel, Professor Moreau?
+@ Of course. I’ve noticed that you’re rather quiet.
+= That is exactly why I am here. I prepare every text, but I get nervous when I have to speak.
+s| That is why I am here. I enjoy speaking in front of others, but I never have time to prepare.
+s| Really? I thought I talked too much.
+p| That is why you are here. You never prepare.
+@ You’re not alone, believe me. Would it be easier if you knew the question in advance?
+= Much easier. Then I could think about my answer at home.
+s| Not really. I always know the answer before the class begins, so the question makes no difference.
+s| No, I would rather be surprised.
+x| Yes, you have already sent me the questions.
+@ Then I’ll email you one question before each class, and you’ll open the discussion.
+= Opening the discussion sounds frightening, but at least I would get it over with early.
+r| Opening the window sounds like a good idea, because it is always so warm in that room.
+f| No way. That is your job.
+p| Then you will be nervous before each class.
+@ That’s the idea. And how about discussing the text with one classmate first?
+= I could ask Ines. We often sit next to each other.
+p| I could ask Ines to speak to you about it. She gets nervous when she sits next to me.
+s| I would rather discuss it with nobody.
+x| Yes, Ines told me that you asked her.
+@ Perfect. Let’s try it for three weeks and then talk again.
+= Thank you, Professor. I feel better already.
+r| Three weeks are twenty-one days.
+f| If you insist.
+s| Good, then I will stay silent for three weeks.
+$ A student told Professor Moreau that speaking in the literature seminar made them nervous, although participation counts for thirty per cent of the grade. The professor offered to send one question by email before each class, so that the student could prepare an answer and open the discussion. The student will also practise with a classmate, Ines, and they will review the plan after three weeks.
+% nervous|afraid|shy|quiet;speak|speaking|participation|discussion;question|email;classmate|ines;three weeks|weeks;seminar|literature|class
+
+# f|تسأل أستاذتك عن رحلة ميدانية ومتطلباتها. == You ask your professor about a field trip.
+Your geology class is going on a field trip to a volcano in May. Professor Tanaka mentioned it briefly at the end of the lecture. You want to go, but you do not know how much it costs or what to bring. You also have a bad knee, so you are worried about long walks.
+- The class is going to visit > a volcano > volcano
+- You do not know how much the trip > costs > cost|costs|price|pay
+- You are worried about long walks because > you have a bad knee > knee|leg|injury
+@ Is there anything unclear about today’s lecture?
+= The lecture was clear, thank you. I have a few questions about the trip in May.
+s| The lecture was a little confusing. You spoke about the trip for an hour and forgot the volcano.
+s| Yes, I did not know that the class was about geology.
+f| No, but you forgot to tell us about the trip.
+@ Oh, yes, I rushed through that. What would you like to know?
+= First of all, how much will it cost?
+s| First of all, where is the volcano on the moon?
+r| I would like to know how to cook.
+p| First of all, how much did she pay you?
+@ The department pays for the bus and the hotel. You only pay for your meals.
+= That is generous. And how far will we have to walk each day?
+s| That is generous. So the department pays for our meals, and we only pay for the bus and the hotel?
+s| So I have to pay for the hotel myself?
+x| Yes, you told me that everything was free.
+@ About eight kilometres, and part of it is quite steep. Is that a problem?
+= It might be. I have a bad knee, so I have to be careful.
+s| Not at all. I love steep paths, and eight kilometres are nothing for somebody as fit as I am.
+s| Not at all. I run marathons every week.
+p| It might be. She has a bad knee.
+@ Then you could go up by car with our driver and meet us at the top.
+= That would be perfect. I would hate to miss the crater.
+s| That would be perfect. Then I could stay at the bottom and wait until the others come back.
+f| I am not a child. I can walk.
+s| Then I will stay at home, as you suggested.
+@ Good. I’ll add you to the list. You’ll get an email about the equipment next week.
+= Thank you, Professor Tanaka. I am really looking forward to it.
+r| I listed all my equipment in May.
+x| Thank you. I received the email last week.
+s| Thank you, but please do not add me.
+$ A geology student asked Professor Tanaka about a field trip to a volcano in May. The department pays for the bus and the hotel, and students only pay for their meals. Because the student has a bad knee and the walk is eight kilometres long, the professor suggested going up by car with the driver. An email about the equipment will follow.
+% trip|volcano;may|geology;meals|pays|cost|hotel|bus;knee;car|driver;walk|kilometres|steep|email
+
+# m|ترجمت قصيدة وتريد رأي أستاذك فيها. == You have translated a poem and want your professor's opinion.
+In your spare time, you have translated a poem from your language into English. A student magazine would like to publish it, but the editor wants a professor to check it first. You ask Professor Quinn, who teaches poetry, to read it.
+- You have translated > a poem into English > poem|poetry
+- A magazine would like to > publish it > publish|print
+- The editor wants a professor to > check it first > check|read|review|look
+@
+= Professor Quinn, may I ask you for a small favour? It is not about the course.
+f| Professor Quinn, you have to read this.
+s| Professor Quinn, may I ask you to explain the homework?
+s| Professor Quinn, may I ask you a question about the poem that you translated for our course?
+@ That sounds mysterious. Go on.
+= I have translated a poem, and a student magazine wants to publish it.
+s| I have written a poem in English, and a magazine would like me to translate it into my language.
+s| I would like you to translate a poem for me.
+p| You have translated a poem, and I will publish it.
+@ Congratulations! And where do I come in?
+= The editor would like a professor to check it. Would you be willing to read it?
+s| The editor would like you to translate it again. Would you be willing to do that by the twentieth?
+f| You just have to say that it is good.
+x| They have already printed your name under it.
+@ I’d be glad to. But I don’t speak your language, so I can only judge the English.
+= That is fine. I can give you a word-for-word version as well.
+r| My language has twenty-eight letters.
+s| Then please check whether the original is correct.
+f| That is a pity. I will ask somebody better.
+@ That would help me a lot. How soon does the editor need it?
+= By the twentieth, but I would like some time to make changes.
+p| By the twentieth, but the editor says that you will need some time to learn my language first.
+s| Yesterday, so there is no hurry.
+p| They need me by the twentieth.
+@ Then let’s meet next Tuesday and go through it line by line.
+= That is more than I had hoped for. Thank you very much.
+r| The line was very long on Tuesday.
+s| I would rather meet on the twenty-first.
+x| Thank you for writing it for me.
+$ A student asked Professor Quinn to check a translated poem that a student magazine wants to publish. The professor does not speak the original language, so the student will also provide a word-for-word version. The editor needs the text by the twentieth, and they will go through it line by line next Tuesday.
+% poem|poetry;translated|translation|translate;magazine|publish|editor;check|read;tuesday|line;twentieth|word-for-word|version
+
+# f|تطلب تأجيل موعد الإشراف لأن المكتبة لم توفّر المصادر. == You report to your supervisor that your thesis is behind schedule.
+You are writing your final thesis about traditional houses. You should have finished the second chapter by now, but an important archive was closed for repairs. Professor Lang, your supervisor, has invited you to a meeting to see how you are getting on.
+- Your thesis is about > traditional houses > traditional|old;house|houses
+- You have not finished > the second chapter > second|2|two;chapter
+- The archive was > closed for repairs > closed|shut
+@ Good to see you. How is the thesis coming along?
+= The first chapter is finished, but I am behind with the second one.
+s| The second chapter is finished, and I have already started to write the conclusion of my thesis.
+s| Everything is finished. I am ready to hand it in.
+f| Not great, but whatever.
+@ What has slowed you down?
+= The archive with the old building plans has been closed for repairs since October.
+s| The archive with the old building plans is open day and night, so I have had too much to read.
+x| You told me to take a break in October.
+p| Your archive has been closed because of my chapter.
+@ That’s unfortunate. Do you know when it will open again?
+= In three weeks, they say. In the meantime, I could write the chapter on materials.
+s| In three weeks, they say. Until then, I will take a holiday, because there is nothing else to do.
+s| It never closed, as far as I know.
+p| In three weeks, they will write the chapter for you.
+@ Very sensible. The order in which you write doesn’t matter. Have you thought of visiting some houses?
+= Yes, two owners have already agreed to let me measure their homes.
+s| Yes, but all of the owners have refused, so I will describe the houses without seeing them.
+s| No, traditional houses have nothing to do with my topic.
+f| I do not have time for visits.
+@ Marvellous. Take plenty of photographs. Shall we meet again in a month?
+= Gladly. By then, I hope to have two more chapters.
+r| Yes, there are twelve months in a year.
+s| No, I would like to meet you last week.
+x| Yes, you promised to write one of the chapters.
+$ A student told Professor Lang that the thesis about traditional houses was behind schedule, because an archive with old building plans had been closed since October. The student will write the chapter on materials first and measure two houses whose owners have agreed. They will meet again in a month.
+% thesis;houses|traditional;archive|closed|plans;chapter|second|materials;month|meet;measure|visit|photographs|owners
+
+# m|تسأل أستاذك عن فرصة للعمل كمدرّس مساعد لطلاب السنة الأولى. == You ask about working as a tutor for first-year students.
+You passed your mathematics exam with the best grade in the class. The department is looking for tutors who can help first-year students twice a week. You enjoy explaining things, but you are not sure whether you are allowed to apply, because you are only in your second year. You ask Professor Osei.
+- You had the best grade in > mathematics > math|maths|mathematics
+- Tutors help first-year students > twice a week > twice|two|2
+- You are not sure whether you can apply because > you are only in your second year > second|2nd|two
+@ Well done on the exam! That was an impressive result.
+= Thank you very much. Actually, I wanted to ask you about the job as a tutor.
+s| Thank you very much. Actually, I wanted to ask you whether you know a good tutor for me.
+f| I know. I was the best, as usual.
+s| Thank you, but I have not taken the exam.
+@ Ah, you’ve seen the notice. Are you interested?
+= Very much. But I am only in my second year. Would that be a problem?
+s| Very much. I am already in my final year, so I hope that I am not too old for the job.
+s| No, I need a tutor myself.
+x| Yes, you have already given me the job.
+@ Not at all. What we need is patience. Have you ever taught anyone?
+= I have helped my younger cousins with their homework for years.
+s| I have never taught anyone, because I lose my patience as soon as somebody makes a mistake.
+s| Yes, I taught at this university before I was born.
+p| Have you helped them with their homework, too?
+@ That’s perfect. The groups meet on Monday and Wednesday evenings. Does that fit your timetable?
+= Mondays are fine. On Wednesdays, I finish at six, so I could come a little later.
+s| Mondays are fine. On Wednesdays, I have to be at work from five o’clock until midnight, though.
+s| Yes, I am never free in the evening.
+f| Evenings? I would rather not.
+@ We start at half past six, so there’s no conflict. Please fill in this form.
+= I will bring it back tomorrow. Do you need anything else from me?
+r| Half past six is before seven.
+s| Then I will not be able to come on Wednesdays.
+p| She will bring me the form tomorrow.
+$ A second-year student with an excellent mathematics result asked Professor Osei about a job as a tutor. The professor said that patience mattered more than the year of study, and the student had experience helping younger cousins. The groups meet on Monday and Wednesday evenings at half past six, and the student will return the form the next day.
+% tutor|tutoring|job;mathematics|math|maths;second|year|first;monday|wednesday|evenings;form;cousins|patience|experience
+
+# f|ترى أن موضوع النقاش يخالف قناعتك وتطلب تبديل دورك. == You have to defend an opinion you do not share in a class debate.
+In your politics class, there will be a debate about whether voting should be required by law. Professor Haddad has asked you to speak in favour of the idea, but you are strongly against it. You would like to change sides. You talk to her after class.
+- The debate is about whether > voting should be required by law > vote|voting|elections;law|required|must|compulsory|obligatory
+- You were asked to speak > in favour of the idea > favour|favor|for|support
+- You would like to > change sides > change|switch|swap|other
+@
+= Professor Haddad, I have a question about next week’s debate.
+s| Professor Haddad, I enjoyed yesterday’s debate.
+f| Professor Haddad, you gave me the wrong side.
+r| Professor Haddad, I will vote next year.
+@ Yes? You’re on the team that supports the law, if I remember correctly.
+= That is right. The trouble is that I strongly disagree with it.
+s| No, I am on the team that is against it.
+s| That is right. I am completely convinced by it, so I would like to speak for a little longer.
+p| That is right. You disagree with us, don’t you?
+@ And why do you think I chose you for that side?
+= Perhaps because you want us to understand arguments that are not our own?
+x| Perhaps because you once told the class that you were strongly against this law yourself?
+x| Because you told me that I could choose.
+f| I have no idea. It makes no sense.
+@ Exactly. It’s easy to defend what you already believe. Can you think of one good argument for it?
+= Well, if everybody had to vote, politicians would have to listen to poor people, too.
+s| Well, if everybody had to vote, people who know nothing about politics would decide the elections.
+s| Yes, people should stay at home if they like.
+p| Well, she can think of one good argument.
+@ You see? That’s stronger than anything I’ve heard so far.
+= All right, I will stay on the team. It might even be fun.
+s| All right, but I would still like to change sides, because I cannot think of a single argument.
+s| Good, then I will join the other team.
+f| You have not heard much, then.
+$ A student asked Professor Haddad to change sides in a debate about whether voting should be required by law, because the student was against the idea. The professor explained that defending a different opinion helps people to understand it. After finding a strong argument in favour, the student decided to stay on the team.
+% debate;voting|vote;law|required;sides|side|change|team;argument|arguments|opinion;stay|decided|agreed
+
+# m|رُفض طلبك لمنحة دراسية وتريد أن تعرف السبب. == Your application for a scholarship was rejected, and you want to know why.
+You applied for a scholarship in engineering, but you received a letter saying that you had not been chosen. The letter gave no reasons. Professor Ellis was a member of the committee. You want to improve your application and try again next year.
+- You applied for a scholarship in > engineering > engineering
+- The letter did not > give any reasons > reason|reasons|explain|why
+- You want to > try again next year > again|next year|reapply
+@ I’m glad you came. I imagine you’re disappointed about the scholarship.
+= A little, yes. But I would like to know how I could do better next year.
+f| Of course I am. The decision was unfair.
+s| Not at all. I am delighted that I was chosen.
+s| Not really. I did not expect to be chosen, because I had sent my application much too late.
+@ That’s the right attitude. Your grades were among the best, you know.
+= That is good to hear. So what was missing?
+s| That is good to hear. So the committee rejected me because my grades were not good enough?
+s| So my grades were the reason for the decision?
+x| Yes, you told the whole class about them.
+@ Your personal statement. It listed your achievements, but it didn’t say why you want to be an engineer.
+= I see. I thought that the committee would prefer facts.
+s| I see. I should have written more about my achievements and less about my reasons, then.
+s| But I do not want to be an engineer.
+p| I see. You thought that I would prefer facts.
+@ We do like facts, but we also want to know the person. What first made you want to build things?
+= When I was ten, my grandfather and I built a small water pump for his garden.
+r| Things are built in factories.
+s| Nothing special. I have never built anything.
+p| When he was ten, he built you a garden.
+@ That’s your opening sentence! Write that down, and show me the new version in autumn.
+= I will. Thank you for being so open with me, Professor Ellis.
+x| I will. Thank you for telling me that I will certainly receive the scholarship next year.
+f| You could have told me that earlier.
+x| I will send it to the newspaper, as you asked.
+$ A student whose application for an engineering scholarship had been rejected asked Professor Ellis how to improve it. The grades were excellent, but the personal statement did not explain why the student wants to be an engineer. The professor suggested beginning with the story of building a water pump with a grandfather and offered to read a new version in autumn.
+% scholarship;engineering|engineer;statement|personal|application;grades|facts|reason|why;grandfather|pump|story;autumn|next year|version
+
+# f|تسأل أستاذتك كيف توفّق بين المختبر ومباريات فريقك. == You ask your professor how to combine lab work with your team's matches.
+You play for the university’s volleyball team, and this semester three important matches are on the same days as your physics laboratory. You are not allowed to miss more than one session. You ask Professor Iyer whether you could do the experiments at another time.
+- You play for the > volleyball team > volleyball
+- Three matches are on the same days as > your physics laboratory > physics;lab|laboratory|experiment|experiments
+- You may not miss more than > one session > one|1
+@
+= Hello, Professor Iyer. I am in your Tuesday laboratory group, and I need your advice.
+s| Hello, Professor Iyer. I would like to play volleyball with you.
+f| Hello. I will not be coming on Tuesdays anymore.
+s| Hello, Professor Iyer. I am in your Thursday laboratory group, and I would like to leave the course.
+@ Hello. Yes, I recognize you. What’s the matter?
+= I play volleyball for the university, and three of our matches are on Tuesdays.
+s| I play volleyball for the university, and all of our matches are at the weekend from now on.
+s| My team is in another country, so I will miss everything.
+p| You play volleyball on Tuesdays, don’t you?
+@ And you may only miss one session. That does sound difficult.
+= Would it be possible to join the Thursday group in those weeks?
+s| Would it be possible to miss all three sessions, since volleyball is more important to me?
+f| Can you not just change the rule?
+s| Would it be possible to join the team instead of the laboratory?
+@ The Thursday group is large, but one more person won’t hurt. Do you have the exact dates?
+= Yes, the fourth, the eighteenth and the twenty-fifth of next month.
+r| Yes, dates are very sweet.
+s| No, there are no matches this semester.
+x| Yes, you wrote them on the board for me.
+@ The eighteenth is the exam week, so there’s no laboratory anyway. That leaves two.
+= Even better. Then I will come on Thursday in those two weeks.
+s| Even better. Then I will miss the laboratory on Thursday and play volleyball on Tuesday.
+s| Then I will miss three sessions after all.
+p| Even better. Then she will come on Thursday.
+@ Fine. Please remind my assistant the day before, so that he can prepare your place.
+= I will write to him each time. Thank you so much for your help!
+r| My place is at the front.
+f| Can you not remind him yourself?
+x| I will tell him that you cancelled the exam.
+$ A volleyball player told Professor Iyer that three matches were on the same days as the physics laboratory, although students may miss only one session. The professor allowed the student to join the Thursday group in two of those weeks, since there is no laboratory in the exam week. The student has to remind the assistant the day before.
+% volleyball|team|matches;physics|laboratory|lab;thursday|group;miss|session|sessions;assistant|remind;two|three|weeks

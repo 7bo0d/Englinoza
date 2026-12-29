@@ -43,6 +43,7 @@ const cloud=(()=>{
  }
  // whPlus holds grammar, games, exam practice, certificates and the mistakes list.
  // Records keep the best number, editable maps follow whichever device changed an entry.
+ const bits=(a,b)=>Array.from({length:Math.max(a.length,b.length)},(_,i)=>((parseInt(a[i],16)||0)|(parseInt(b[i],16)||0)).toString(16)).join('')
  function mergePlus(base,here,there){
   if(!here)return there??null
   if(!there)return structuredClone(here)
@@ -56,7 +57,8 @@ const cloud=(()=>{
    const before=base[part]||{},mine=here[part]||{},to=out[part]??={}
    for(const k of new Set([...Object.keys(before),...Object.keys(mine)])){
     if(eq(before[k],mine[k]))continue
-    if(k in mine)to[k]=mine[k];else delete to[k]
+    // done… lists hold one bit for each finished question, so both devices keep theirs.
+    if(k in mine)to[k]=part==='me'&&/^done/.test(k)&&typeof to[k]==='string'&&typeof mine[k]==='string'?bits(mine[k],to[k]):mine[k];else delete to[k]
    }
   }
   out.certs={...here.certs,...out.certs}

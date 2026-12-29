@@ -1,0 +1,655 @@
+// Interactive Listening between two students. Written for WordHop. Same format as listening-professor.txt.
+
+# f|تنظّم مجموعة دراسة قبل الامتحانات. == You want to start a study group before the exams.
+The exam in microbiology is in three weeks, and you find it hard to study alone. You would like to start a small study group. Your classmate Priya got the best mark in the last test, so you want to invite her first. You meet her on the way to the bus stop.
+- The exam in microbiology is in > three weeks > three|3
+- You would like to start > a study group > study|group
+- Priya got > the best mark in the last test > best|highest|top;mark|grade|score|result
+@
+= Hey, Priya! Are you taking the bus, too? I wanted to ask you something.
+f| Good evening, Miss Priya. Might I accompany you?
+s| Hey, Priya! Thanks for inviting me to your study group.
+r| Hey, Priya! Buses are usually blue.
+@ Yes, I’ve got ten minutes. What’s up?
+= I am thinking of starting a study group for the microbiology exam. Would you like to join?
+s| I am thinking of leaving the study group, because I would rather learn microbiology alone.
+s| I am thinking of dropping microbiology.
+p| Are they thinking of joining your group?
+@ That sounds good, but the last group I was in just talked about films.
+= I know what you mean. We could agree on one chapter for each meeting.
+s| I know what you mean. Films are a wonderful way to relax, so let’s begin every meeting with one.
+s| Great, then let’s talk about films.
+x| Yes, I was in that group, too.
+@ OK, with a plan like that, I’m in. How many people do you want?
+= Four at most. Otherwise, it gets too noisy.
+s| At least ten. The more people we invite, the easier it will be to find a quiet place.
+s| As many as possible, at least thirty.
+f| That is none of your business.
+@ Agreed. My flatmate Jon is taking the course as well. Shall I ask him?
+= Yes, please. Let’s meet on Thursday at the library, if he can come.
+s| Yes, please. Let’s meet on the day after the exam, when everybody has a little more time.
+s| No, he does not take microbiology.
+p| Yes, please. Let’s meet when she can come.
+$ A student asked Priya to join a study group for the microbiology exam in three weeks. Priya was worried because her last group had only talked about films, so they agreed to prepare one chapter for each meeting and to invite no more than four people. She will ask her flatmate Jon, and they plan to meet on Thursday at the library.
+% study group|group;microbiology|exam;priya|classmate;chapter|plan;four|jon|flatmate;thursday|library
+
+# m|تبحث عن شقة مع زميلك وتختلفان على الاختيار. == You and a friend are choosing a flat together.
+You and your friend Lucas want to share a flat next year. You have seen two places. The first one is close to the university, but it is small and expensive. The second one is larger and cheaper, but it is forty minutes away by bus. You talk about it over lunch.
+- The first flat is close to > the university > university|campus|college
+- The second flat is larger and > cheaper > cheap|cheaper|less
+- The bus from the second flat takes > forty minutes > forty|40
+@ So, which of the two flats did you like better?
+= I prefer the small one, because it is so close to the university.
+s| I prefer the large one, because it is only a short walk from there to the university.
+s| The one that is close, because it is cheap and huge.
+p| Which one did they like better?
+@ Really? I was thinking of the other one. We’d save almost two hundred a month.
+= That is true, but we would spend more than an hour a day on the bus.
+s| That is true, but the first flat is larger, so we would be paying for the extra space.
+s| But the first one is cheaper.
+x| You said that you hated the second one.
+@ I don’t mind that. I can read on the bus.
+= Maybe you can, but my lab sessions often end after ten at night.
+s| Neither do I. My lab sessions end at noon, so I can always take one of the early buses.
+s| Good, because I love travelling late at night.
+f| Then go and live on the bus.
+@ Oh, I hadn’t thought about that. Are there any buses after ten?
+= Only one an hour. What if we looked for something in between?
+r| Buses have four wheels or more.
+s| Yes, there is one every two minutes all night.
+p| Only if he looked for something in between.
+@ Good idea. My cousin rents out a flat near the station. I’ll ask if it’s free.
+= Perfect. The station is only fifteen minutes away. Let me know what your cousin says.
+x| Perfect. Your cousin has already shown me the flat, and I told him that we would take it.
+x| Thanks, I have already paid the rent to your cousin.
+f| Your cousin? Forget it.
+$ Two friends compared two flats. One is close to the university but small and expensive, while the other is larger and cheaper but forty minutes away by bus. Lucas wanted to save money, but his friend often finishes late at night, when there are few buses. They decided to look for something in between, and Lucas will ask his cousin about a flat near the station.
+% flat|flats|apartment|apartments;university|close;cheaper|money|expensive|save;bus|buses|late;cousin|station;between|lucas
+
+# f|زميلتك لم تُكمل حصّتها من العمل الجماعي. == A classmate has not done her part of a group project.
+You are working on a group project about tourism with Sofia. You agreed that she would write the introduction by Sunday. It is now Tuesday, and she has not sent you anything. You do not want to argue with her, but the project is due on Friday. You call her.
+- The group project is about > tourism > tourism|tourist|tourists
+- Sofia should have written the introduction by > Sunday > sunday
+- The project is due on > Friday > friday
+@ Hello? Oh, hi! I know why you’re calling.
+= Hi, Sofia. I just wanted to check how the introduction is going.
+f| Finally! Where is your part?
+s| Hi, Sofia. I have not finished the introduction yet.
+s| Hi, Sofia. I just wanted to tell you that your introduction was even better than my conclusion.
+@ I’m so sorry. My little brother has been ill, and I’ve had to look after him.
+= Oh, I hope he is feeling better. You could have told me, though.
+r| Oh, that is nice. My little brother starts school next year, and he is very excited about it.
+f| That is not my problem, Sofia.
+p| Oh, I hope you are feeling better.
+@ I know, I should have. I’ve written about half a page so far.
+= Shall I finish the introduction, and you do the conclusion later in the week?
+p| Shall I look after your brother, while you write the introduction and the conclusion for me?
+s| Good, so it is completely finished.
+x| You told me that you had written five pages.
+@ Would you really do that? The conclusion is shorter, so I could manage it by Thursday.
+= Of course. Just send me your half page tonight, so that I can build on it.
+r| Thursday is shorter than Friday.
+s| No, I need the conclusion by next month.
+p| Of course. Just let her send you my half page.
+@ I’ll do it right now. Thank you. I owe you one!
+= Do not worry about it. Say hello to your brother from me.
+p| Do not worry about it. Your brother can pay me back when he has finished the introduction.
+f| Yes, you certainly do. Remember that.
+s| Please do not send me anything tonight.
+$ A student called Sofia because her introduction for a group project about tourism was two days late. Sofia explained that she had been looking after her brother, who was ill, and had only written half a page. They agreed that the student would finish the introduction, while Sofia would write the conclusion by Thursday, one day before the project is due.
+% sofia;introduction;brother|ill|sick;conclusion;thursday|friday;project|tourism
+
+# m|تنصح صديقاً يريد ترك الجامعة. == A friend is thinking about leaving university.
+Your friend Ben has just started his second year. He has been tired and unhappy for months. Yesterday, he sent you a message saying that he wanted to leave university. You are sitting with him in the park, and you want to understand what is wrong before you give him any advice.
+- Ben has just started his > second year > second|2
+- For months, he has been > tired and unhappy > tired|unhappy|sad|exhausted
+- He told you that he wanted to > leave university > leave|quit|stop|drop
+@ I guess you read my message.
+= I did, and I was worried. Do you want to tell me what is going on?
+f| Yes. That is the silliest thing I have ever read.
+s| No, I have not received anything from you.
+r| I read a lot in my free time.
+@ I just don’t see the point anymore. I study all day, and I still fail.
+= That sounds exhausting. Which courses are you having trouble with?
+s| That sounds wonderful. I wish that I could study all day and still have such excellent results.
+s| So you are getting excellent grades?
+p| That sounds exhausting. Which courses did I fail?
+@ Mostly accounting. My parents chose it, not me. I wanted to study design.
+= Have you ever told them how you feel about it?
+s| Then you must be happy that your parents allowed you to study exactly what you wanted.
+x| You said that design was your parents’ idea.
+f| Then you should have listened to them.
+@ No. They’d be so disappointed. They’ve paid for everything.
+= They might be, but I think they would rather know the truth. You could also ask about changing courses.
+s| They might be, but it would be better if they heard about it from the university and not from you.
+s| Exactly, so never tell them anything.
+p| I might be, but you would rather know the truth.
+@ Changing? I thought I would have to start all over again.
+= Not necessarily. The student office could tell you which credits you would keep. I can go with you.
+s| Yes, everybody has to start again. That is why it is much better to leave at once and find a job.
+s| Yes, you would have to leave the country.
+x| I have already changed your courses for you.
+@ Would you? Maybe tomorrow morning, then. Thanks for listening.
+= Any time. Let’s meet at nine in front of the office.
+r| I listen to the radio in the morning.
+f| All right, but do not make a habit of it.
+s| Sorry, I cannot go with you.
+$ Ben told a friend that he wanted to leave university, because he was tired and failing accounting, a subject his parents had chosen. He would rather study design but is afraid of disappointing them. The friend encouraged him to talk to his parents and to find out about changing courses. They will go to the student office together the next morning.
+% ben;leave|quit|unhappy|tired;accounting;design|parents;change|changing|course|courses;office|tomorrow|morning|together
+
+# f|تريد أن تبيع كتبك المستعملة لزميلة في السنة الأولى. == A younger student wants to buy your used textbooks.
+You have finished your anatomy course and put a note on the notice board, offering your textbooks for sale. A first-year student named Zara has called you. You are meeting her in the entrance hall. You are asking for sixty pounds for three books, but you would accept a little less.
+- You want to sell > your anatomy textbooks > book|books|textbook|textbooks
+- You are asking for > sixty pounds > sixty|60
+- Zara is a student in > her first year > first|1
+@ Hi, are you the one who’s selling the anatomy books?
+= Yes, that is me. You must be Zara. Here they are, have a look.
+s| Yes, that is me. I am sorry, but I sold all of the anatomy books to somebody else this morning.
+s| No, I am looking for anatomy books myself.
+f| Yes. Do you have the money or not?
+@ They look nearly new! But isn’t this the old edition?
+= It is, but only two chapters have changed. I can show you which ones.
+s| It is, and almost every chapter has changed since then. You will hardly be able to use it.
+s| No, I bought it yesterday in the shop.
+p| It is, but only two of your chapters have changed.
+@ That’s honest of you. Sixty is a bit more than I wanted to spend, though.
+= How much did you have in mind?
+r| I spend most of my time in the library.
+s| Then take them for eighty.
+f| Then you should look somewhere else.
+@ Could you do forty-five? I have to buy a lab coat as well.
+= Let’s say fifty, and I will add my notes for the final exam.
+s| Let’s say sixty-five. And if you want my notes as well, that will be another twenty pounds.
+x| But you promised to pay seventy.
+s| Yes, sixty-five would be perfect.
+@ Your notes? Deal! Is there anything I should know about the exam?
+= Start with the bones early, and do not leave the drawings until the last week.
+s| Do not worry about the bones. Most people learn them in the last week, just before the drawings.
+s| I have never taken the exam.
+x| Yes, there will not be any exam this year.
+$ Zara, a first-year student, met an older student to buy three used anatomy textbooks. The books are an old edition, but only two chapters are different. The seller had asked for sixty pounds, and they agreed on fifty, including the notes for the final exam. The seller also advised Zara to learn the bones early.
+% zara|first-year|first;anatomy|books|textbooks;fifty|sixty|price|pounds;edition|chapters|old;notes|exam;bones|early|advice
+
+# m|تقنع صديقك بالمشاركة معك في سباق خيري. == You try to persuade a friend to take part in a charity run.
+The student union is organizing a run to collect money for a children’s hospital. It is ten kilometres long and takes place in six weeks. You have already signed up. Your friend Mateo has never run a race, but you think that he would enjoy it. You talk to him after football practice.
+- The run collects money for > a children’s hospital > hospital;child|children|kids
+- The run is > ten kilometres long > ten|10
+- It takes place in > six weeks > six|6
+@ What’s that number on your bag? Are you in some kind of race?
+= It is the charity run for the children’s hospital. You should come along!
+s| It is the number of my football shirt. I have never been interested in running, to be honest.
+s| No, I have never signed up for anything.
+f| It would be an honour to have you there, sir.
+@ Me? I get tired when I run to the bus!
+= You play football twice a week, so you are fitter than you think.
+s| You have never done any sport in your life, so I do not think that you should come along.
+s| Then you should not play football with us.
+p| I play football twice a week, so you are tired.
+@ How long is it, anyway?
+= Ten kilometres, but nobody minds if you walk part of the way.
+s| Ten kilometres, and you will be sent home by the doctors if you walk for even a minute.
+s| Only one kilometre, just around the park.
+x| You ran the same distance yesterday.
+@ Ten! And how much time would I have to prepare?
+= Six weeks. We could run together every Sunday and do a little more each time.
+r| I always prepare my own lunch.
+s| None. It takes place tomorrow morning.
+p| Six weeks. They could run without us.
+@ Hmm. And what do I have to pay?
+= The entry costs fifteen, and all of it goes to the hospital.
+s| The entry is free, but the hospital will give fifteen to everybody who reaches the finish.
+s| Nothing at all. The hospital pays you.
+f| Do not be so mean, Mateo.
+@ All right, you’ve convinced me. But if I collapse, you’ll have to carry me.
+= It’s a deal! I will send you the link tonight.
+r| I am carrying two bags already.
+s| What a pity that you do not want to come.
+x| Good, the doctor will run with you.
+$ A student persuaded Mateo to take part in a ten-kilometre charity run for a children’s hospital. Mateo was worried because he gets tired easily, but his friend pointed out that he plays football twice a week and that walking is allowed. They will train together every Sunday for six weeks. The entry fee of fifteen goes to the hospital.
+% mateo;run|race|charity;hospital|children;ten|kilometres|kilometers;sunday|train|together|six;football|tired|walk;fifteen|fee
+
+# f|تعتذر لصديقتك لأنك نسيت عيد ميلادها. == You forgot a friend's birthday and want to apologize.
+Your friend Amelia turned twenty yesterday. You had promised to come to her dinner, but you were so busy with a report that you forgot. This morning, you saw the photographs on your phone. You feel terrible, and you go to see her at the café where she works.
+- Yesterday was Amelia’s > twentieth birthday > birthday|twenty|twentieth|20
+- You forgot the dinner because you were > busy with a report > busy|working;report
+- Amelia works in > a café > cafe|coffee
+@
+= Amelia, I am so sorry about last night. I feel awful.
+s| Amelia, thank you for the lovely dinner last night.
+f| Amelia, please accept my most sincere regrets.
+r| Amelia, last night was quite dark.
+@ We waited for you for almost an hour, you know.
+= I know, and there is no excuse. I was working on a report, and I completely forgot.
+s| I know, but you did not tell me about the dinner until this morning, so I could not come.
+s| But I was there before everyone else.
+x| You told me that the dinner was cancelled.
+@ You could at least have answered your phone.
+= I had switched it off so that I could concentrate. I only saw your messages this morning.
+s| I had switched it off because I wanted to sleep. I saw your messages, but I was too tired.
+f| You are not the only person who calls me.
+s| I did. We talked for half an hour.
+@ Well, I was a bit hurt, but I’m not angry. I know how hard you’ve been working.
+= That is kind of you. Let me make it up to you. Are you free on Saturday?
+s| That is kind of you. Since you are not angry, I think we can simply forget about the dinner.
+s| Good, then I will forget it next year, too.
+p| That is kind of me. Are they free on Saturday?
+@ I finish at four. What did you have in mind?
+= I would like to cook dinner for you. You can choose the menu.
+p| I would like you to cook dinner for my friends. They can choose the menu, if you like.
+s| You could cook dinner for me.
+x| Your boss said that you have to work until ten.
+@ In that case, I want your famous lasagne. And cake!
+= You will get both, and I promise that I will be on time.
+r| Famous people often eat in cafés.
+s| I am sorry, but I cannot cook.
+f| That is a lot of work, just for you.
+$ A student apologized to Amelia for missing her birthday dinner because of a report. Amelia had waited for almost an hour and was hurt, but she was not angry. To make up for it, the student offered to cook dinner for her on Saturday after she finishes work at four. Amelia asked for lasagne and cake.
+% amelia;birthday|dinner;forgot|missed|report|busy;sorry|apologized|apologised;saturday|cook;lasagne|cake
+
+# m|جهاز الطابعة تعطّل وتطلب مساعدة طالب آخر قبل موعد التسليم. == The printer is broken, and you ask another student for help.
+You have to hand in a printed copy of your essay at two o’clock. It is half past one, and the printer in the library is not working. A student at the next table has a sticker of the computer club on his laptop. You ask him whether he can help you.
+- You have to hand in your essay at > two o’clock > two|2
+- The printer in the library is > not working > not working|broken|does not work|doesn’t work
+- The student at the next table belongs to > the computer club > computer;club
+@
+= Sorry to bother you, but do you know anything about this printer?
+f| Hey, you with the laptop, fix this.
+s| Sorry to bother you, but could you read my essay?
+s| Sorry to bother you, but could you explain how I can join the computer club this afternoon?
+@ A little. What’s it doing?
+= It says that there is a paper jam, but I cannot see any paper inside.
+s| It says that there is no paper left, but I can see at least a hundred sheets inside it.
+s| It is printing perfectly, thank you.
+x| You broke it a minute ago, I think.
+@ I’ve seen that before. Have you tried opening the door at the back?
+= I did not even know that there was one. Let me look.
+s| Yes, I opened it twice, and I took out all of the paper, but nothing has changed since then.
+s| Yes, I came in through the back door.
+p| Has he tried opening the door for me?
+@ There’s usually a small piece stuck behind the roller. Do you see it?
+= Yes, here it is! But the light is still red.
+r| I see my friends every weekend.
+s| No, everything works. The light is green.
+f| Of course I see it. I have eyes.
+@ Then switch it off, wait ten seconds, and switch it on again.
+= It is starting again. You have just saved my essay!
+x| It is starting again. You told me to throw the paper away, and that was exactly right.
+s| It is still broken. I will throw it away.
+x| It says that you have to pay for the repair.
+@ No problem. If it happens again, there’s another printer in the science building.
+= That is good to know. Can I buy you a coffee after I hand this in?
+r| Science was my favourite subject at school.
+f| You could have told me that at the beginning.
+s| Yes, I am a student of science, too.
+$ A student had to print an essay before two o’clock, but the library’s printer was not working. A member of the computer club suggested opening the door at the back, where a piece of paper was stuck, and then switching the printer off and on again. It worked, and he also mentioned another printer in the science building. The student offered to buy him a coffee.
+% printer|print|printing;essay;two|library;paper|stuck|back|door;switch|switched|off|on;coffee|science|club
+
+# f|صديقتك تسافر للدراسة وتسألك عن العيش بعيداً عن الأهل. == A friend who is moving abroad asks for your advice.
+You spent last year studying in Germany. Your friend Leila is leaving for Berlin in September, and she has never lived away from her family. She does not speak much German, and she is nervous. You have promised to tell her about your experience.
+- Last year, you studied in > Germany > germany|german
+- Leila is leaving for Berlin in > September > september
+- Leila has never lived > away from her family > away|without|alone;family|parents|home
+@ I’m so excited, but I’m also scared. What was the hardest part for you?
+= The first month, definitely. I missed my family, and everything felt strange.
+s| The last month, definitely. By then, I had made so many friends that I did not want to leave.
+s| Nothing. I have never been to Germany.
+p| The first month, because you missed my family.
+@ And how did you get over that?
+= I joined a choir. It gave me something to do, and I met people who were not students.
+s| I stayed in my room most of the time. It was quiet there, and I did not have to talk to anyone.
+s| I went back home after two weeks and never returned.
+x| You came to visit me every weekend.
+@ That’s clever. But my German is so bad. Will people understand me?
+= Most young people speak English, but they are pleased if you try. Learn a few sentences for the shops.
+s| Hardly anybody speaks English there, so you should learn the whole language before September.
+s| Yes, because nobody there speaks German.
+f| Honestly, your German is hopeless.
+@ I’ll start tonight. What about money? Is it very expensive?
+= The rent is, so apply for a room in a student residence as soon as you can.
+s| The food is, but you do not have to worry about a room. You can look for one when you arrive.
+s| No, everything in Germany is free.
+p| The rent is, so I will apply for your room.
+@ I didn’t know that you had to apply so early. Do you still have the address?
+= Yes, I will send you the website, and I can help you fill in the form.
+r| My address has not changed.
+x| I have already filled in your form and sent it.
+f| Find it yourself. It is not difficult.
+@ You’re the best. I hope you’ll visit me!
+= I would love to. I miss the bread more than anything else!
+r| I visited my dentist last week.
+s| No, thank you. I did not like Germany.
+p| I hope that I will visit me, too.
+$ Leila, who is moving to Berlin in September, asked a friend about living abroad. The friend said that the first month had been the hardest and that joining a choir had helped. The friend advised her to learn a few German sentences for the shops and to apply early for a room in a student residence, and promised to help with the form.
+% leila;berlin|germany|abroad;family|first month|missed;choir|people;german|sentences|english;room|residence|apply|form;september
+
+# m|تخطّط مع زميلك لتوفير المال عبر الطبخ معاً. == You and your roommate want to spend less money on food.
+You share a room with Noah. At the end of every month, both of you run out of money, because you eat in restaurants almost every day. You have read that cooking at home is much cheaper. You want to suggest cooking together, but Noah thinks that he is a terrible cook.
+- At the end of the month, you > run out of money > money
+- You eat in restaurants > almost every day > every day|daily|often|most
+- Noah thinks that he is > a terrible cook > terrible|bad|awful;cook|cooking
+@ I can’t believe it. It’s only the twentieth, and I’m broke again.
+= Me too. Do you know how much we spend on restaurants?
+s| I am not, fortunately. Since I started to cook at home, I have saved nearly half of my money.
+s| Really? I have saved a lot this month.
+f| You should learn to control yourself.
+@ I’d rather not know. Is it bad?
+= Nearly half of our money. If we cooked at home, we could save a lot.
+s| Nearly half of our money. If we ate in restaurants more often, we could save a lot of it.
+s| Almost nothing, because we never eat out.
+p| Nearly half of their money. If you cooked, I could save a lot.
+@ But I can’t cook! Last time, I burnt an egg.
+= Then you could do the shopping and the dishes, and I will do the cooking.
+s| Then we should both learn it together, because I have never cooked anything in my life either.
+s| Perfect, then you will be the cook.
+x| Yes, and you burnt down the kitchen, too.
+@ That’s fair. But I don’t want to eat pasta every night.
+= Do not worry. My mother gave me a book with a hundred cheap recipes.
+r| I have never been to Italy.
+s| Good, because pasta is all we will eat.
+f| You will eat what I give you.
+@ A hundred? OK, let’s try it. When do we begin?
+= Tonight. Let’s make a list, and we can go to the market before it closes.
+p| Tonight. My mother will make a list for us, and then she can go to the market before it closes.
+s| Next year, when we have more money.
+p| Tonight. Let’s make a list, and she can go to the market.
+$ Two roommates run out of money every month because they spend nearly half of it on restaurants. One of them suggested cooking at home, but Noah said that he could not cook. They agreed that Noah would do the shopping and the dishes, while his roommate would do the cooking with a book of cheap recipes. They decided to start that evening.
+% noah|roommates|roommate;money|spend|save;restaurants|eat;cook|cooking;shopping|dishes;recipes|book|tonight|evening|market
+
+# f|زميلتك خائفة من مقابلة عمل وتتدرّبان عليها. == You help a classmate prepare for a job interview.
+Your classmate Grace has an interview for a job at a travel agency tomorrow afternoon. It is her first interview, and she is very nervous. You have had several interviews before. You offer to practise with her this evening.
+- Grace has an interview at > a travel agency > travel|agency
+- The interview is > tomorrow afternoon > tomorrow|afternoon
+- You offered to > practise with her this evening > practise|practice|help|prepare
+@ Thanks for doing this. I’ve been awake since four in the morning!
+= I was the same before my first interview. Let’s start with an easy question.
+s| I have never been nervous before an interview. Perhaps this is simply not the right job for you.
+f| That was rather foolish of you.
+s| Me neither. I have never had an interview.
+@ All right. I’m ready, I think.
+= So, Grace, why would you like to work for our agency?
+r| Ready meals are often unhealthy.
+s| So, Grace, why did you leave our agency?
+p| So, why would I like to work for your agency?
+@ Because I need the money. Oh no, I shouldn’t say that, should I?
+= It is honest, but tell them what you like about the job first.
+s| It is not only honest, it is also exactly what they want to hear. You should begin with that.
+s| Yes, say it several times. They will love it.
+x| You told me that the job was not paid.
+@ Well, I love planning trips. I organized a tour of Greece for eleven friends last summer.
+= That is a perfect example! Mention the number of people and how you solved problems.
+s| That sounds nice, but they want to hear about real work and not about your private holidays.
+s| Do not mention that. It has nothing to do with travel.
+p| That is a perfect example! Mention how I organized it.
+@ And what if they ask me about my weaknesses?
+= Choose a real one, but explain what you are doing to improve.
+s| Tell them that you do not have any. Nobody wants to hire a person who admits a weakness.
+s| Tell them that they have more weaknesses than you.
+f| You have so many. Just pick one.
+@ I sometimes take on too much. I could say that I’ve started using a planner.
+= Excellent. You sound much more confident than ten minutes ago.
+r| Too much sugar is unhealthy.
+s| Then say that you never plan anything.
+x| Yes, they gave you a planner at the interview.
+$ A student helped Grace to prepare for her first job interview at a travel agency. The student advised her to say what she likes about the job rather than that she needs money, and to mention the tour of Greece that she had organized for eleven friends. For the question about weaknesses, Grace plans to say that she takes on too much but has started using a planner.
+% grace;interview;travel|agency|job;greece|tour|trip|friends;weakness|weaknesses|planner;practise|practised|practice|prepare|nervous
+
+# m|زميلك يريد إقناعك بالانتقال معه إلى مقرر آخر. == A friend wants you to take a different course with him.
+You have to choose one more course for the spring. You were going to take ancient history, but your friend Hugo wants you to take photography with him. You do not own a camera, and you are worried that photography will not help your degree in archaeology. You discuss it in the corridor.
+- You were going to take > ancient history > history
+- Hugo wants you to take > photography with him > photography|photo|photos
+- Your degree is in > archaeology > archaeology|archeology
+@ Have you signed up yet? Please say you haven’t.
+= Not yet. I was just about to choose ancient history. Why?
+s| Not yet. I was just about to choose photography, because it would be useful for my degree.
+s| Yes, I signed up for photography yesterday.
+f| That is a very strange question.
+@ Take photography with me instead! It’ll be so much more fun.
+= It sounds fun, but I study archaeology. How would photography help me?
+s| It sounds fun, and it would certainly help me with archaeology. That is why I have already signed up.
+s| I agree, because archaeology is not my subject.
+p| It sounds fun, but you study archaeology.
+@ Are you serious? Archaeologists photograph everything they dig up!
+= That is a good point. I had not looked at it that way.
+r| That is a good point. I have always wanted to see the photographs that you took last summer.
+x| Yes, you have taught me that before.
+s| No, archaeologists are not allowed to take pictures.
+@ So you’ll do it?
+= Maybe. The other problem is that I do not have a camera.
+r| I will do my best to sleep.
+s| Yes, I have three cameras at home.
+p| Maybe. The other problem is that you do not have one.
+@ You don’t need one. The department lends them to students for free.
+= In that case, I will go to the first class and then decide.
+s| In that case, I will buy a camera this afternoon and take ancient history in the spring as well.
+s| What a pity that I would have to buy one.
+f| Why did you not say so earlier?
+@ It’s on Monday at ten, in room 214. You won’t regret it!
+= All right, see you there. But if I fail, you will buy me dinner.
+r| Room 214 is next to room 215.
+s| All right, see you on Friday, then.
+x| Yes, the teacher said that you would fail.
+$ Hugo tried to persuade a friend to take photography instead of ancient history in the spring. The friend was not sure that it would be useful for a degree in archaeology, but Hugo explained that archaeologists photograph everything they find and that the department lends cameras for free. The friend decided to go to the first class on Monday before choosing.
+% hugo;photography;history;archaeology|archeology|degree|useful;camera|cameras|lends|free;monday|class|first|decide
+
+# f|جارتك في السكن ترفع صوت الموسيقى ليلاً. == Your neighbour in the student residence plays loud music at night.
+You live in a student residence. For the last week, your neighbour Chloe has played the drums every night until midnight. You have to get up at six for your work in a bakery. You like Chloe, and you want to solve the problem in a friendly way. You knock on her door.
+- Chloe plays > the drums every night > drums|drum;night|evening
+- You have to get up at > six > six|6
+- You work in > a bakery > bakery|baker
+@ Oh, hi! Come in. Sorry about the mess.
+= Hi, Chloe. No problem. I just wanted to talk to you about the drums.
+f| Your music is terrible, and I have had enough.
+s| Hi, Chloe. I would like to buy your drums.
+s| Hi, Chloe. No problem. I just wanted to tell you that I am moving out at the end of the week.
+@ Oh no, is it too loud? I thought the walls were thicker.
+= It is quite loud, to be honest. I get up at six, so I need to sleep before midnight.
+s| Not at all. I usually go to bed long after midnight, so the drums have never disturbed me.
+s| Not at all. I cannot hear anything.
+p| It is quite loud. You get up at six, don’t you?
+@ I’m really sorry. We have a concert next week, and I have to practise.
+= I understand. Could you perhaps practise in the afternoon instead?
+s| I understand. In that case, you should practise for even longer, and I will find another room.
+s| Then please play until two in the morning.
+x| You said that the concert was last week.
+@ I have classes until six. But I could stop at nine. Would that help?
+= That would help a lot. By nine, I am usually still awake.
+r| Nine people live on this floor.
+f| Nine? That is still far too late.
+s| No, I go to bed at five in the afternoon.
+@ And there’s a music room in the basement. I’ll ask if I can use it.
+= Good idea. If you like, I can ask the caretaker, because I see him every morning.
+p| Good idea. If you like, the caretaker can practise there with you, because he is there every morning.
+s| No, please stay in your room and play.
+p| Good idea. If he likes, you can ask me.
+@ That would be great! And please come to our concert. I’ll get you a ticket.
+= I would love to come. And I will bring you some fresh bread tomorrow.
+r| The ticket machine is broken.
+s| I am afraid that I hate your music.
+f| Only if I do not have to pay for it.
+$ A student who works in a bakery and gets up at six talked to Chloe, a neighbour who plays the drums until midnight. Chloe apologized and explained that she had to practise for a concert. She will stop at nine from now on, and the student will ask the caretaker whether she can use the music room in the basement. Chloe also promised the student a ticket for the concert.
+% chloe|neighbour|neighbor;drums|music|loud|noise;six|sleep|bakery;nine|stop;basement|room|caretaker;concert|ticket
+
+# m|تتفق مع زميلك على موضوع لفيلم وثائقي قصير. == You and a classmate must agree on a topic for a short documentary.
+For your media course, you and Oscar have to make a documentary that is five minutes long. Oscar wants to film the football stadium. You would prefer to film the old man who repairs shoes near the station, because nobody knows his story. You have to tell your teacher your topic by tomorrow.
+- The documentary has to be > five minutes long > five|5
+- Oscar wants to film > the football stadium > football|stadium
+- You would prefer to film a man who > repairs shoes > repair|repairs|fixes|mends;shoes|shoe
+@ I’ve got it! Let’s film the stadium. Everybody loves football.
+= It is a popular topic, but there are hundreds of films about it already.
+f| What a boring idea, Oscar.
+s| It is an unusual topic, and I am sure that nobody has ever made a film about football before.
+s| Good, because I suggested the stadium first.
+@ That’s true. Do you have something better?
+= Do you know the old man who repairs shoes near the station?
+s| Do you know the old man who sells newspapers in the stadium? He repairs shoes in his free time.
+s| No, let’s stay with the stadium.
+p| Do they have something better near the station?
+@ I walk past him every day. What about him?
+= He has been there for fifty years, and he must have amazing stories.
+s| He opened his shop last week, so he does not know very much about the station or the people.
+s| He is a famous football player.
+x| He told you that he does not want to be filmed.
+@ Hmm, that could be more personal. But would he talk to us?
+= I think so. I took my boots to him once, and he did not stop talking.
+r| We talk to each other every day.
+s| No, he has never spoken to anyone.
+p| I think so. You took his boots to me once.
+@ All right, I like it. What about the sound? The station is noisy.
+= We could go early on Sunday, when there are fewer trains.
+s| We could go on Monday morning, when everybody is on the way to work and the station is full.
+s| Then let’s film at rush hour on Monday.
+f| That is your job, not mine.
+@ Good thinking. I’ll bring the microphone, and you ask him for permission.
+= I will do that this afternoon, so we can tell the teacher tomorrow.
+r| I need permission to park my car.
+s| No, I would rather ask the football club.
+x| Yes, the teacher has already given you his answer.
+$ Two classmates chose a topic for a five-minute documentary. Oscar suggested the football stadium, but his partner thought that there were too many films about it and proposed an old man who has repaired shoes near the station for fifty years. Oscar agreed. They will film early on Sunday, when it is quieter, and ask the man for permission first.
+% documentary|film;oscar;stadium|football;shoes|man|repairs;station|fifty;sunday|early|quiet|quieter|noisy;permission
+
+# f|تطلب من زميلك أن يحلّ محلّك في نوبة العمل. == You ask a colleague to take over your shift.
+You work at the reception desk of the university’s sports centre. Your grandmother is coming to visit on Saturday, and you have not seen her for two years. Unfortunately, you have to work on Saturday morning. You ask Victor, another student who works there, whether he could take your shift.
+- You work at the reception of > the sports centre > sports|sport|gym
+- Your grandmother is coming on > Saturday > saturday
+- You have not seen her for > two years > two|2
+@
+= Hi, Victor. Are you doing anything on Saturday morning?
+f| Victor, you are working on Saturday. I have decided.
+s| Hi, Victor. Thanks for taking my shift last Saturday.
+r| Hi, Victor. Saturday is part of the weekend.
+@ I was planning to sleep late, actually. Why do you ask?
+= My grandmother is coming, and I have not seen her for two years. But I have to work.
+s| My grandmother is coming, so I have decided to spend the whole Saturday with her at the sports centre.
+s| No reason. I love working on Saturdays.
+p| Your grandmother is coming, and I have to see her.
+@ Ah, and you’d like me to work instead of you.
+= Only if you can. I would take one of your shifts in return.
+s| Only if you can. I would like to have both the Saturday and the Friday off, if possible.
+s| No, I would like you to visit my grandmother.
+f| Of course. What else did you think?
+@ Hmm. I’m working next Friday evening, and I’d love to go to a party.
+= Friday evening is no problem at all. Let’s swap!
+s| Friday evening is when I go to my grandmother’s, so I am afraid that I cannot help you.
+s| Oh, I am afraid I cannot work next week.
+x| Yes, you have already told the boss about the party.
+@ Great! What time does the Saturday shift start?
+= At eight, but the first visitors rarely come before nine.
+s| At eight, and there are usually so many visitors that you should be there an hour earlier.
+s| At six in the evening.
+p| At eight, but she rarely comes before me.
+@ Fine. We should tell the manager, though.
+= I will write to her now and put your name in the calendar.
+r| The manager has a large desk.
+s| No, let’s keep it a secret from everyone.
+f| You can do that. I am busy.
+$ A student who works at the reception of a sports centre asked Victor to take the Saturday morning shift, because a grandmother the student had not seen for two years is coming to visit. Victor agreed, and in return the student will work for him next Friday evening, when he wants to go to a party. The student will inform the manager.
+% victor;shift|work|swap;saturday;grandmother;friday|party;manager|inform|tell;sports|reception
+
+# m|صديقك فقد هاتفه وتساعده على إيجاده. == A friend has lost his phone, and you help him.
+Your friend Arjun has lost his phone somewhere on campus. He had it at breakfast, but when he wanted to call his mother at noon, it was gone. It contains all his photographs, and he has never saved copies. You meet him in front of the lecture hall. He is very upset.
+- Arjun has lost > his phone > phone|mobile
+- He last had it at > breakfast > breakfast|morning
+- He has never > saved copies of his photographs > copy|copies|saved|backup;photo|photos|photographs|pictures
+@ My phone is gone! I’ve looked everywhere!
+= Calm down. When did you use it for the last time?
+f| You should be more careful with your things.
+r| I have a phone with a large screen.
+s| Great! Where did you find it?
+@ At breakfast, in the cafeteria. I showed a picture to a friend.
+= And where did you go after that?
+r| And who was the friend that you had breakfast with? I do not think that I have met him yet.
+s| So you did not have it at breakfast?
+p| And where did I go after that?
+@ To the library, then to my chemistry class, and then here.
+= Let’s call your number. Someone may have found it.
+s| Let’s call your mother first. She has probably found your phone at home in the meantime.
+s| Then you must have lost it at the cinema.
+x| I was with you in all of those places.
+@ I tried, but it’s on silent. I always switch off the sound in the library.
+= So you still had it in the library! Let’s start there.
+s| So you had already lost it before you went to the library! Let’s go back to the cafeteria.
+s| So you did not go to the library at all.
+f| Well, that was not very clever, was it?
+@ You’re right! I was sitting on the red sofa on the second floor.
+= Phones often slip between the cushions. And if it is not there, we will ask at the desk.
+s| Nobody would find it there. If it is not on the second floor, we will simply buy a new one.
+x| Yes, I saw you put it into your bag there.
+s| Then let’s look on the ground floor.
+@ Thanks. If I find it, I’ll save all my photos somewhere else tonight, I swear.
+= I will show you how to do it automatically. It only takes five minutes.
+r| The photos are very colourful.
+s| Do not worry. You will never lose anything again.
+p| You will show me how to do it tonight.
+$ Arjun lost his phone, which contains photographs that he has never copied. His friend asked him where he had been, and they realized that he must still have had it in the library, because he had switched off the sound there. They decided to search the red sofa on the second floor and then ask at the desk. The friend also promised to show him how to save his photos automatically.
+% arjun;phone;library;sofa|second floor|floor;photos|photographs|pictures|copies|save;silent|sound|desk
+
+# f|تتناقشان في كيفية قضاء عطلة نهاية الفصل. == You and a friend plan a short holiday after the exams.
+Your exams end on the fourteenth of June, and you want to go away for a few days with your friend Ingrid. You would like to go to the mountains, because you need some rest and fresh air. Ingrid loves the sea. Neither of you has much money.
+- Your exams end on > the fourteenth of June > fourteen|fourteenth|14|14th;june
+- You would like to go to > the mountains > mountain|mountains
+- Neither of you has > much money > money
+@ Only two more weeks, and then we’re free! Let’s go to the beach!
+= I was hoping for the mountains, actually. I need some fresh air and silence.
+s| I was hoping for the beach, actually. I love the noise and the crowds in the middle of June.
+s| Yes, I love the beach more than anything.
+f| The beach is for boring people.
+@ The mountains? But I want to swim!
+= There are lakes in the mountains, too. The water is just a bit colder.
+s| There is no water in the mountains, unfortunately. You could swim in the sea next summer.
+s| Then you can swim in the sea there.
+p| There are lakes, too, but he wants to swim.
+@ A bit? It’s freezing! And where would we stay? Hotels are so expensive.
+= My uncle has a small cabin near a lake. He would lend it to us for nothing.
+s| My uncle has a large hotel near the beach, but he would ask us for the full price in June.
+s| We could stay in the most expensive hotel.
+x| You have already booked a hotel for us.
+@ For nothing? Now you’re talking. How would we get there?
+= There is a train to the village, and from there we can walk.
+r| I get up at seven o’clock.
+s| We would have to buy a car first.
+p| There is a train, and from there they can walk.
+@ OK, the mountains this time. But next summer, we’re going to the sea!
+= It’s a promise. I will ask my uncle about the week after the fourteenth.
+p| It’s a promise. I will ask your uncle whether we can use his cabin in the week after the fourteenth.
+s| No, next summer we will go to the mountains again.
+f| We will see. Do not get your hopes up.
+$ Two friends planned a short holiday after their exams, which end on the fourteenth of June. Ingrid wanted to go to the beach, whereas her friend preferred the mountains. They chose the mountains, because there is a lake to swim in and an uncle would lend them his cabin for free. They will travel by train, and next summer they will go to the sea.
+% ingrid;mountains|mountain;beach|sea|swim;cabin|uncle;free|money|expensive;exams|june|fourteenth;train|lake
+
+# m|زميلك يتّهمك بالخطأ في نقل فكرته. == A classmate thinks that you used his idea.
+Last week, you and Felix talked about your essays for the economics class. Yesterday, the professor praised your essay about street markets in front of everyone. Felix had also planned to write about markets, and now he thinks that you copied his idea. In fact, you had chosen your topic a month earlier. Felix stops you in the corridor.
+- The professor praised > your essay about street markets > essay;market|markets
+- Felix thinks that you > copied his idea > copied|copy|stole|took|used;idea
+- You had chosen your topic > a month earlier > month
+@ I can’t believe you did that. Street markets were my idea!
+= I can see that you are upset, Felix. Can we talk about it for a minute?
+f| Your idea? Do not make me laugh.
+s| Yes, I copied everything from you. Sorry.
+s| I can see that you are upset, Felix. I did use your idea, but I did not think you would mind.
+@ We talked about it last Tuesday, and then you wrote exactly the same thing!
+= I understand how it looks, but I had chosen my topic a month before that.
+s| I understand how it looks, but I only chose my topic after we had talked about it on Tuesday.
+s| We have never talked about our essays.
+p| I understand how it looks, but you had chosen my topic.
+@ Really? Then why didn’t you tell me when we were talking?
+= I should have. I was surprised, and I did not want to discourage you.
+s| I should have. But you had already finished your essay by then, so it would not have helped you.
+f| Because you never let anyone speak.
+x| I did tell you. You wrote it down.
+@ Can you prove it? The professor will think that I copied you.
+= Yes, I sent her an outline on the third. I can show you the email.
+r| The third door on the left.
+s| No, I have deleted everything.
+p| Yes, you sent me an outline on the third.
+@ Oh. That’s before I even started. I’m sorry, I shouldn’t have shouted.
+= It is all right. What was your essay going to focus on?
+s| It is all right. You had started before me, so I will tell the professor that it was your idea.
+s| Yes, you started before me.
+f| You certainly should not have.
+@ On the prices, mainly. You wrote about the people, didn’t you?
+= Exactly, so they are quite different. I could tell the professor that we worked independently.
+r| The prices have gone up again.
+s| No, I wrote about the prices as well.
+x| She has already given you a bad mark for it.
+$ Felix accused a classmate of copying his idea, because both had planned to write about street markets for their economics class. The classmate explained that the topic had been chosen a month earlier and offered to show an email with an outline as proof. Felix apologized. Since he is writing about prices and the other essay is about people, the classmate will tell the professor that they worked independently.
+% felix;essay|topic;markets|market;copied|copying|idea;email|outline|month|earlier|proof;apologized|apologised|sorry;prices|people|professor

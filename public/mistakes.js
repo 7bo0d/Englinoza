@@ -53,6 +53,8 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
   action('أخطائي',()=>home(),now?'':'primary',box);action('أخطاء شائعة',usual,now?'primary':'',box)
  }
  function home(filter=''){
+  // Sentences from the larger question bank have to be loaded before they can be shown.
+  if(det.lacks(Object.keys(plus.read().miss))&&navigator.onLine!==false&&!home.tried){home.tried=true;det.load().then(()=>home(filter),()=>home(filter));return}
   const all=rows(),list=all.filter(r=>!filter||r.key[0]===filter),ready=list.filter(r=>r.due<=day())
   page('قسم الأخطاء','<div class="grid three"><div class="metric"><b>'+all.length+'</b>قيد المراجعة</div><div class="metric"><b>'+all.filter(r=>r.due<=day()).length+'</b>للمراجعة اليوم</div><div class="metric"><b>'+plus.read().mastered+'</b>أخطاء أتقنتها</div></div><p>كل إجابة خاطئة في الموقع تُحفظ هنا. يخرج الخطأ من القائمة بعد ثلاث إجابات صحيحة في أيام متباعدة، لأن التباعد يثبّت المعلومة.</p><div id="kinds"></div><div id="acts"></div><div id="missList"></div>')
   tabs(0)

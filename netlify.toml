@@ -18,3 +18,12 @@
   for = "/app.webmanifest"
   [headers.values]
     Content-Type = "application/manifest+json"
+# Recordings and photos have their version in the address, so browsers may keep them.
+[[headers]]
+  for = "/audio/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/photos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
