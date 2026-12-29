@@ -1,5 +1,5 @@
 const cloud=(()=>{
- const fields=['wordhop','whLog','wordhopTest','whRead1','whVoice']
+ const fields=['wordhop','whLog','wordhopTest','whRead1','whVoice','whPlus']
  const meta='whVault1',abc='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
  const json=JSON.stringify,eq=(a,b)=>json(a)===json(b)
  const get=key=>JSON.parse(localStorage.getItem(key))
@@ -41,6 +41,30 @@ const cloud=(()=>{
   }
   return {read,call,pack}
  }
+ // whPlus holds grammar, games, exam practice, certificates and the mistakes list.
+ // Records keep the best number, editable maps follow whichever device changed an entry.
+ function mergePlus(base,here,there){
+  if(!here)return there??null
+  if(!there)return structuredClone(here)
+  base??={}
+  const out=structuredClone(there)
+  for(const part of ['grammar','games','skills'])for(const [id,row] of Object.entries(here[part]||{})){
+   const to=(out[part]??={})[id]??={},newer=(row.n||0)>=(to.n||0)
+   for(const [k,v] of Object.entries(row))to[k]=typeof v==='number'?Math.max(v,to[k]||0):newer?v:to[k]??v
+  }
+  for(const part of ['miss','runs','me','quests']){
+   const before=base[part]||{},mine=here[part]||{},to=out[part]??={}
+   for(const k of new Set([...Object.keys(before),...Object.keys(mine)])){
+    if(eq(before[k],mine[k]))continue
+    if(k in mine)to[k]=mine[k];else delete to[k]
+   }
+  }
+  out.certs={...here.certs,...out.certs}
+  const tests=new Map([...(out.mocks||[]),...(here.mocks||[])].map(m=>[m.at,m]))
+  out.mocks=[...tests.values()].sort((a,b)=>a.at-b.at).slice(-20)
+  out.mastered=(there.mastered||0)+Math.max(0,(here.mastered||0)-(base.mastered||0))
+  return out
+ }
  function merge(base,local,remote){
   const out=structuredClone(remote),game=out.wordhop,l=local.wordhop,b=base.wordhop
   const logs=out.whLog
@@ -69,6 +93,7 @@ const cloud=(()=>{
    Object.assign(game,game.slots[l.key],{started:true,run:l.run})
   }
   if(!eq(base.whVoice??null,local.whVoice))out.whVoice=local.whVoice
+  out.whPlus=mergePlus(base.whPlus,local.whPlus,remote.whPlus)
   if(!eq(base.wordhopTest,local.wordhopTest))out.wordhopTest=local.wordhopTest
   if(!eq(base.whRead1,local.whRead1)){
    const prev=base.whRead1||[],here=local.whRead1||[],seen=new Set(out.whRead1||[])
@@ -81,7 +106,7 @@ const cloud=(()=>{
  function install(state,m){
   const old=fields.concat(meta).map(k=>[k,localStorage.getItem(k)])
   try{
-   for(const k of fields)if(state[k]==null)localStorage.removeItem(k);else localStorage.setItem(k,json(state[k]))
+   for(const k of fields)if(state[k]==null)k==='whPlus'?localStorage.setItem(k,'{}'):localStorage.removeItem(k);else localStorage.setItem(k,json(state[k]))
    localStorage.setItem(meta,json(m))
   }catch(err){
    for(const [k,v] of old)if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)
@@ -138,6 +163,7 @@ const cloud=(()=>{
   finally{busy=false;if(again){again=false;dirty()}}
  }
  function dirty(){
+  keep.touch()
   if(!active||paused)return
   if(!busy&&eq(get(meta)?.base,snapshot()))return
   clearTimeout(timer);timer=setTimeout(()=>run(),950)
@@ -235,5 +261,5 @@ const cloud=(()=>{
   }
   add('a','رجوع لملفي').href='/profile/'
  }
- return {boot,dirty,panel,listen:fn=>{live=fn}}
+ return {boot,dirty,panel,mergePlus,listen:fn=>{live=fn}}
 })()

@@ -80,3 +80,10 @@ document.querySelectorAll('.story .prose[lang=en]').forEach(p=>{
  }
  p.after(btn)
 })
+
+const related={introductions:'be',articles:'articles',past:'past','since-for':'perfect',conditionals:'conditions',deduction:'deduction',contrast:'linking',claims:'linking',inversion:'inversion'}[location.pathname.split('/')[2]]
+if(related&&location.pathname.startsWith('/lessons/')){
+ const a=document.createElement('a')
+ a.className='storycard';a.href='/grammar/?topic='+related;a.textContent='عشرة تمارين تفاعلية على هذه القاعدة'
+ document.querySelector('.library .bottom')?.before(a)
+}

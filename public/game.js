@@ -50,7 +50,7 @@ if(s.started){
 s.slots[s.key]={}
 for(let k of ['key','l','round','ids','i','errors','choice','hint','options','review','date','responses'])s.slots[s.key][k]=s[k]
 }
-try{localStorage.wordhop=JSON.stringify(s);storageOK=true;cloud.dirty()}catch{storageOK=false}
+try{localStorage.wordhop=JSON.stringify(s);storageOK=true;cloud.dirty()}catch{storageOK=false;keep.alarm()}
 }
 function dailyIds(l,d){
 let count=data[l].length,offset=(d*10)%count
@@ -98,7 +98,7 @@ b.innerHTML='<small>'+(i+1)+'</small><bdi>'+row[v]+'</bdi>'
 if(s.hint&&v>2)b.style.visibility='hidden'
 b.disabled=done||s.hint&&v>2
 if(done)b.className=v===1?'yes':v===s.choice?'no':''
-b.onclick=()=>{if(expired()||s.choice!==null)return;s.choice=v;(s.responses??=[])[s.i]=v;logPlay(v===1);if(v===1){s.score+=s.hint?5:10;s.run++}else{s.errors.push(s.ids[s.i]);s.run=0}draw();queueStars()}
+b.onclick=()=>{if(expired()||s.choice!==null)return;s.choice=v;(s.responses??=[])[s.i]=v;logPlay(v===1);const key='w:'+s.l+':'+s.ids[s.i];if(v===1){s.score+=s.hint?5:10;s.run++;plus.hit(key)}else{s.errors.push(s.ids[s.i]);s.run=0;plus.miss(key,row[v])}draw();queueStars()}
 $('answers').append(b)
 })
 $('msg').textContent=done?((s.choice===1?'أحسنت! +'+(s.hint?5:10)+' نجوم':'الجواب الصحيح هو '+row[1])+(g?' • '+row[5]:'')):s.hint?'بقى خيارين، جرّب هسه!':''
@@ -109,7 +109,7 @@ $('next').textContent=s.i+1===s.ids.length?'النتيجة':'التالي'
 }
 if(screenName==='play'){
 $('hint').onclick=()=>{s.hint=true;draw()}
-$('next').onclick=()=>{if(s.choice!==null&&s.i<s.ids.length){s.i++;fresh()}}
+$('next').onclick=()=>{if(s.choice!==null&&s.i<s.ids.length){s.i++;fresh();if(s.i===s.ids.length&&!s.review){plus.event(s.date!=null?'daily':'round');players.sync()}}}
 $('listen').onclick=()=>{
 let fail=()=>$('listen').title=$('msg').textContent='النطق غير متاح حالياً. تأكد من توفر صوت إنكليزي على جهازك.'
 narrator.speak($('term').textContent.replace('___',', blank,'),fail)}
@@ -138,9 +138,11 @@ else if(l>=3&&r+1<data[l].length/10)a.push(['الجولة التالية',()=>st
 else if(l!==2&&l<8)a.push(['المستوى التالي',()=>start(l+1)])
 if(!daily)a.push(['إعادة الجولة للتدريب',()=>start(l,r,'normal',true)])
 if(daily)a.push(['ترتيب اليوم',()=>go('/today/?level='+codes[l-3])])
-if(n>=8&&!s.review&&l>=3)a.push(['شهادة الإنجاز',()=>go('/certificates/')])
+const level=l>=3?data[l].length/10:0,done=level?plus.passed(l):0
+if(level&&done===level)a.push(['الاختبار النهائي لشهادة '+codes[l-3],()=>go('/certificates/?exam='+codes[l-3])])
+if(s.errors.length)a.push(['قسم الأخطاء',()=>go('/mistakes/')])
 a.push(['كل المستويات',()=>go('/levels/')])
-dialog(daily?'أكملت تحدّي '+codes[l-3]:n===s.ids.length?'ممتاز! كل إجاباتك صحيحة':'أنهيت الجولة','إجابات صحيحة <bdi>'+n+' / '+s.ids.length+'</bdi><br>مجموع نجومك '+s.score+(daily?'<br>التحدّي القادم عند منتصف الليل بتوقيت بغداد.':''),a)
+dialog(daily?'أكملت تحدّي '+codes[l-3]:n===s.ids.length?'ممتاز! كل إجاباتك صحيحة':'أنهيت الجولة','إجابات صحيحة <bdi>'+n+' / '+s.ids.length+'</bdi><br>مجموع نجومك '+s.score+(level&&!daily?'<br>جولات '+codes[l-3]+' المتقنة نحو الشهادة '+done+' من '+level:'')+(daily?'<br>التحدّي القادم عند منتصف الليل بتوقيت بغداد.':''),a)
 addReading(l,daily,n)
 }
 function back(){if(s.i===s.ids.length)end();else pop.close()}
@@ -152,7 +154,7 @@ function tile(el,html,fn,cls=''){
 let b=document.createElement('button');b.innerHTML=html;b.onclick=fn;b.className=cls;el.append(b)
 }
 function menu(daily=false){
-dialog(daily?'تحدّي اليوم':'مستويات المفردات',daily?'اختَر مستواك لتبدأ تحدّي اليوم. يتجدّد عند منتصف الليل بتوقيت بغداد.':'ألف كلمة في مئة جولة. اختَر مستوى حتى تشوف الجولات.',daily?[['ترتيب اليوم',()=>go('/today/')]]:[])
+dialog(daily?'تحدّي اليوم':'مستويات المفردات',daily?'اختَر مستواك لتبدأ تحدّي اليوم. يتجدّد عند منتصف الليل بتوقيت بغداد.':'ألفا كلمة في ٢٠٠ جولة. اختَر مستوى حتى تشوف الجولات.',daily?[['ترتيب اليوم',()=>go('/today/')]]:[])
 let el=grid()
 bank.forEach((g,i)=>{
 let l=i+3,slot=s.slots['daily'+l],count=g.length/10,total=Array.from({length:count},(_,r)=>roundKey(l,r)).filter(k=>k in s.record).length
@@ -169,7 +171,7 @@ let k=roundKey(l,r),slot=s.slots[k],done=k in s.record
 tile(el,'<b>'+ (r+1)+'</b><span>'+(slot&&slot.i<10?'تابع':done?'<bdi>'+s.record[k]+'/10</bdi>':'ابدأ')+'</span>',()=>start(l,r),done?'passed':'')
 }
 }
-function classic(){dialog('تمارين إضافية','أفضل نتيجة من ١٠',[...levels.map((v,i)=>[v+' • '+s.best[i],()=>start(i)])])}
+function classic(){dialog('تمارين إضافية','أفضل نتيجة من ١٠',[['قسم القواعد • ٢٤٠ تمريناً تفاعلياً',()=>go('/grammar/')],...levels.map((v,i)=>[v+' • '+s.best[i],()=>start(i)])])}
 if(screenName==='play'){
  $('level').onclick=()=>go(s.date!=null?'/daily/':s.l<3?'/practice/':'/levels/?level='+codes[s.l-3])
  document.addEventListener('keydown',e=>{

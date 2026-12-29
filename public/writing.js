@@ -65,7 +65,7 @@ function penHome(){
  page('تدريب الكتابة','<p>اسمع أو اقرأ المعنى، واكتب الجواب بالإنكليزي حتى تنتقل للسؤال التالي. نغضّ النظر عن حالة الأحرف وعلامات الترقيم.</p><p class="note">١٠ نجوم للكلمة و٢٠ للجملة. إعادة المحاولة بعد الخطأ بنصف النجوم، ونسخ الجواب بعد إظهاره للتدريب فقط.</p>')
  const w=s.pen.slots[s.pen.last]
  if(w&&w.i<10)action('تابع '+codes[w.l]+' • '+(w.type==='words'?'كلمات':'جمل')+' • '+(w.i+1)+'/10',penShow,'primary')
- action('كتابة الكلمات • ١٠٠٠ كلمة',()=>penLevels('words'))
+ action('كتابة الكلمات • ٢٠٠٠ كلمة',()=>penLevels('words'))
  action('كتابة الجمل • ٦٠ جملة',()=>penLevels('sentences'))
  action('ترتيب النجوم',()=>go('/leaderboard/'),'muted')
 }
@@ -132,6 +132,7 @@ function penShow(){
  const actual=normalizeTyped(input.value),target=normalizeTyped(answer)
  if(!actual){msg.textContent='اكتب جوابك أولاً.';return}
  if(actual!==target){
+  if(!w.failed)plus.miss((isWord?'w:'+(w.l+3):'p:'+w.l)+':'+id,input.value)
   w.failed=true
   const tokens=actual.split(' '),words=target.split(' ')
   const index=words.findIndex((x,i)=>tokens[i]!==x)
@@ -143,6 +144,8 @@ function penShow(){
  const first=!w.failed&&!w.shown
  if(first)w.perfect++;else w.missed.push(id)
  w.earned+=w.gain;s.score+=w.gain;s.run=first?s.run+1:0
+ if(first)plus.hit((isWord?'w:'+(w.l+3):'p:'+w.l)+':'+id)
+ if(!w.shown)plus.event('write')
  logPlay(first);$('points').textContent=s.score
  saveDraft();solved();queueStars()
  }
@@ -183,7 +186,7 @@ window.addEventListener('pageshow',queueStars)
 async function starPage(mode='open'){
  clearTimeout(syncTimer)
  const serial=++viewSerial
- page('ترتيب النجوم العام','<div class="grade" dir="ltr">★ '+s.score+'</div><p>نجومك من اللعب والكتابة • كل المستويات</p><div id="leaders" aria-live="polite">جارٍ تحميل الترتيب…</div><div id="starOptions"></div><p class="note">أفضل ٥٠ مجموعاً من اللاعبين المشاركين. الترتيب ترفيهي يعتمد على نتائج المتصفح. المشاركة ترسل مجموعك وعدد المحاولات ومعرّفاً عشوائياً، بدون إرسال نصوص التدريب أو اسم الشهادة. اسم اللاعب المختار علني عند المشاركة.</p>')
+ page('ترتيب النجوم العام','<div class="grade" dir="ltr">★ '+s.score+'</div><p>نجومك من اللعب والكتابة • كل المستويات</p><div id="leaders" aria-live="polite">جارٍ تحميل الترتيب…</div><div id="starOptions"></div><p class="note">أفضل ٥٠ مجموعاً من اللاعبين المشاركين. الترتيب ترفيهي يعتمد على نتائج المتصفح. المشاركة ترسل مجموعك وعدد المحاولات ومعرّفاً عشوائياً، بدون إرسال نصوص التدريب أو اسم الشهادة. اسم اللاعب المختار علني عند المشاركة. اضغط على أي لاعب لفتح ملفه.</p>')
  const list=$('leaders'),options=$('starOptions')
  const nickBtn=action('تغيير الاسم ✎',()=>go('/profile/?edit=1&back=leaderboard'),'muted')
  lab.insertBefore(nickBtn,list)
@@ -201,7 +204,8 @@ async function starPage(mode='open'){
   let place=0
   rows.forEach((row,i)=>{
    if(!i||rows[i-1].score!==row.score)place=i+1
-   const el=document.createElement('div')
+   const el=document.createElement('a')
+   el.href='/player/?id='+row.id
    el.className='starRow'+(row.id===log.starId?' me':'')
    el.dir='ltr'
    for(const v of [place<=3?['🥇','🥈','🥉'][place-1]:'#'+place,row.nick||'Fox-'+row.id.slice(0,8),row.score+' ★']){
@@ -222,5 +226,7 @@ async function starPage(mode='open'){
   action('اجمع أول نجومك بالكتابة',()=>go('/writing/'),'primary',options)
   action('تحديث الترتيب',()=>starPage(),'',options)
  }
+ if(log.publicStars&&!players.on())action('إظهار تفاصيل ملفي للاعبين',()=>go('/player/'),'',options)
+ action('ابحث عن لاعب',()=>go('/player/'),'',options)
  action('ترتيب تحدّي اليوم',()=>go('/today/'),'muted',options)
 }
