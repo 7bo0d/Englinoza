@@ -10,7 +10,9 @@ function page(title,body){
  const modal=title==='إضافة إلى الشاشة الرئيسية'
  lab.innerHTML='<nav><b>'+title+'</b>'+(modal?'<button aria-label="إغلاق" id="dismiss">×</button>':'')+'</nav>'+body
  if(modal)$('dismiss').onclick=()=>lab.close()
- if(!lab.open){if(modal)lab.showModal();else lab.show()}
+ if(!lab.open){if(modal)lab.showModal();else{lab.show();
+  // Opening focuses the first control of the text, which may be a link or a details row far down the page.
+  if(/^(SUMMARY|A)$/.test(document.activeElement?.tagName))document.activeElement.blur()}}
  lab.scrollTop=0
  if(!modal)window.scrollTo(0,0)
 }

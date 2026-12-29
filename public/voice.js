@@ -126,5 +126,5 @@ const narrator=(()=>{
  }
  window.addEventListener('pagehide',stop)
  if(location.pathname==='/profile/'&&new URLSearchParams(location.search).has('voice'))show()
- return {speak,stop,lang:()=>'en-'+saved().accent}
+ return {speak,stop,prefs:saved,lang:()=>'en-'+saved().accent}
 })()

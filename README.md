@@ -1,12 +1,40 @@
 # WordHop
 
-[العب الآن](https://wordhopen.netlify.app/) · لعبة مجانية لتعلّم الإنجليزية بالعربية بدون تسجيل دخول.
+WordHop is a free website for Arabic speakers who are learning English. It runs in the browser, needs no sign-up, and saves progress on the device.
 
-تحتوي اللعبة على ٢٠٠٠ كلمة بمستويات A1 إلى C2، و٢٤٠ تمريناً في القواعد، و٨ ألعاب تحدٍّ، وبرنامج استعداد لاختبار Duolingo مع اختبار تجريبي، وقسم للأخطاء، وتحدّيات يومية، ودروس وقصص، وتدريبات كتابة ومحادثة واختبار تحديد المستوى. يفضّل النطق صوتاً نسائياً أمريكياً بسرعة 0.8× عندما يتوفر على الجهاز. يمكن تعديل الاختيار من إعدادات النطق.
+[Play now](https://wordhopen.netlify.app/)
 
-## التشغيل
+## What is inside
 
-استخدم Node.js 24 وnpm من جذر المشروع.
+- **Vocabulary**: 2,000 words from A1 to C2, played in rounds of ten.
+- **Grammar**: 24 topics with 240 exercises.
+- **Challenge games**: 8 games with medals.
+- **Duolingo English Test preparation**: practice for 13 task types, plus full and quick practice tests.
+- **Mistakes**: wrong answers are collected and come back for review on later days.
+- **Certificates**: one per level, plus grammar, test preparation and the complete programme. Each one has to be earned with a final exam or a set of finished goals.
+- **Player profiles**: players can publish a profile and view those of others. Nothing is published before the player agrees.
+- **More practice**: daily challenges, lessons, stories, writing, conversation and a placement test.
+
+The site also works offline after the first visit, and has a dark mode.
+
+## Test preparation
+
+The `/det/` section follows the order, timing and scoring scale of the real test.
+
+- **Adaptive practice**: a right answer brings a harder question, and a wrong one brings an easier question.
+- **Strategy drills**: each task type has a step-by-step plan, common traps and a short drill.
+- **Full practice test**: 21 parts in the order of the real test, in 60 to 75 minutes. Finished parts are saved, so you can stop and continue later.
+- **Quick practice test**: 6 parts in about 12 minutes.
+- **Reports**: an overall estimate from 10 to 160, four subscores, and feedback on writing and speaking.
+- **Tools**: a daily plan, a warm-up, a phrase bank, a test guide, a score calculator, and a sound and microphone check.
+
+Scores are practice estimates and do not guarantee an official result. Writing and speaking are marked by simple rules in the browser, which cannot judge meaning or pronunciation the way an examiner does.
+
+WordHop is independent and is not affiliated with or endorsed by Duolingo. The questions were written for this project.
+
+## Run it locally
+
+You need Node.js 24 and npm.
 
 ```sh
 npm ci
@@ -14,31 +42,74 @@ npm run build
 npx netlify-cli dev
 ```
 
-افتح العنوان الذي يظهر في الطرفية. لتجربة الواجهة فقط بعد البناء يمكن استعمال Python 3.
+Open the address shown in the terminal.
+
+To preview only the pages after a build, you can use Python 3 instead:
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 
-افتح http://127.0.0.1:8080/ للمعاينة. تحتاج ميزات الأسماء والترتيب والحفظ السحابي إلى وظائف Netlify وخدمة Netlify Blobs. يستخدم نموذج التواصل Netlify Forms.
+Then open http://127.0.0.1:8080/. Names, the leaderboard, profiles and device linking need Netlify Functions and Netlify Blobs, so they do not work in this mode. The contact form uses Netlify Forms.
 
-## بنية المشروع
+## Project structure
 
-- `public/` يحتوي على الواجهة والصفحات والخطوط والرسوم.
-- `public/game.js` و`public/words.js` للجولات والمفردات.
-- `public/voice.js` و`public/lab.js` لإعدادات الصوت والمحادثة والاختبارات.
-- `public/writing.js` و`public/read.js` لتدريبات الكتابة والقراءة.
-- `public/cloud.js` و`public/profile.js` لربط الأجهزة وإدارة الاسم.
-- `public/grammar.js` و`public/grammar-data.js` لقسم القواعد، و`public/drill.js` لمحرّك التمارين المشترك.
-- `public/games.js` لألعاب التحدّي، و`public/det.js` و`public/det-data.js` و`public/scenes.js` للاستعداد لاختبار Duolingo.
-- `public/mistakes.js` للأخطاء، و`public/awards.js` للشهادات، و`public/players.js` للملفات العامة.
-- `public/plus.js` لسجلّ التقدّم في الأقسام الجديدة، و`public/keep.js` للنسخة الثانية في IndexedDB، و`public/backup.js` لملف النسخة الاحتياطية.
-- أضف الكلمات والتمارين الجديدة في نهاية القوائم فقط، لأن سجلّ الأخطاء والجولات يعتمد على مواقعها.
-- `netlify/functions/` و`netlify/shared/` لكود الخادم.
-- `build.mjs` يولّد مجلد `dist` من ملفات المصدر. أعد البناء بعد التعديل.
+The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins the source files, minifies them and writes the result to `dist/`. Rebuild after every change, and never edit `dist/` by hand.
 
-## النشر
+| Path | Purpose |
+| --- | --- |
+| `public/` | Pages, styles, fonts, images and all browser code |
+| `netlify/functions/`, `netlify/shared/` | Server code |
+| `build.mjs` | Build script |
+| `netlify.toml` | Build, headers and functions settings |
 
-إعدادات البناء ومجلد النشر وموقع الوظائف محددة في `netlify.toml`. بيانات اللاعبين موجودة في خدمة الاستضافة الأصلية وعلى أجهزتهم. لا ترفع رموز ربط الأجهزة أو بيانات الدخول إلى المستودع. عند نشر نسخة مستقلة راجع نطاق الموقع وروابط الصفحات وملفات الفهرسة ومعرّف AdSense في المصدر وسكربت البناء.
+### Browser code in `public/`
+
+| Files | Purpose |
+| --- | --- |
+| `route.js`, `hub.js` | Page routing, the home page and the activity log |
+| `game.js`, `words.js` | Vocabulary rounds and the word bank |
+| `grammar.js`, `grammar-data.js` | Grammar section |
+| `drill.js` | Exercise engine shared by several sections |
+| `games.js` | Challenge games |
+| `lab.js`, `voice.js` | Conversation, placement test and voice settings |
+| `writing.js`, `read.js` | Writing and reading practice |
+| `mistakes.js`, `awards.js`, `players.js` | Mistakes, certificates and public profiles |
+| `plus.js`, `keep.js`, `backup.js` | Progress records, the second copy in IndexedDB, and backup files |
+| `cloud.js`, `profile.js` | Device linking and player names |
+| `sw.js` | Offline support |
+
+### Test preparation files
+
+| Files | Purpose |
+| --- | --- |
+| `det.js`, `det-data.js` | Shared base: task list, ability estimate and score scale |
+| `exam.js` | Section pages, practice tests and reports |
+| `exam-tasks.js` | The 13 task types |
+| `exam-rate.js` | Marking for dictation, writing and speaking |
+| `exam-coach.js` | Strategies, drills and phrases |
+| `exam-data.js`, `scenes.js` | Question bank and pictures |
+
+`det.js` and `det-data.js` are part of the main bundle, `dist/play.js`. The other files are built into `dist/exam.js`, which only the `/det/` page loads.
+
+## Adding content
+
+**Add new words and exercises at the end of their lists only.** Saved rounds and mistakes refer to items by position, so inserting, removing or reordering items would change what players have already saved.
+
+## How progress is saved
+
+- Every answer is written to `localStorage` right away.
+- A second copy, with one snapshot per day for the last seven days, is kept in IndexedDB. It is used if the first copy is missing or damaged.
+- Players can link devices with a code, or download a backup file.
+
+## Deployment
+
+Netlify reads the build command, publish folder and functions folder from `netlify.toml`.
+
+Existing player data lives in the original hosting account and on players' devices, not in this repository. Do not commit device-link codes or credentials.
+
+If you publish your own copy, change the site address, page links, `sitemap.xml`, `robots.txt` and the AdSense publisher ID in the source files and `build.mjs`.
+
+## Credits
 
 Designed by Abdallah Alobaidy · [@7bo0d](https://www.instagram.com/7bo0d/)

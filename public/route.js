@@ -53,7 +53,7 @@ function visit(){
  case 'certificates':if(index<0&&codes.indexOf(params.get('exam'))<0)awards.home();else awards.intro(codes.indexOf(params.get('exam')));break
  case 'grammar':grammar.open(params.get('topic'));break
  case 'games':games.open(params.get('game'));break
- case 'det':if(params.has('task'))det.intro(params.get('task'));else det.home();break
+ case 'det':det.open(params.get('task'));break
  case 'mistakes':mistakes.home();break
  case 'player':players.show();break
  case 'stats':statistics();break

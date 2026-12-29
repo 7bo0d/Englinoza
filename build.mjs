@@ -27,15 +27,20 @@ function compile(source,seed){
   controlFlowFlattening:false,deadCodeInjection:false,debugProtection:false,selfDefending:false
  }).getObfuscatedCode()
 }
-const parts=['words.js','hub.js','game.js','lab.js','writing.js','profile.js','plus.js','drill.js','grammar-data.js','grammar.js','scenes.js','det-data.js','det.js','games.js','mistakes.js','awards.js','players.js','backup.js','route.js']
+const parts=['words.js','hub.js','game.js','lab.js','writing.js','profile.js','plus.js','drill.js','grammar-data.js','grammar.js','det-data.js','det.js','games.js','mistakes.js','awards.js','players.js','backup.js','route.js']
 const linked=body=>read('keep.js')+'\n;'+read('cloud.js')+'\n;keep.ready(()=>cloud.boot(()=>{\n'+read('voice.js')+'\n;'+body+'\n}))'
 put('play.js',compile(linked(parts.map(read).join('\n;\n')),5281))
 for(const f of parts)unlinkSync(out+'/'+f)
+// The exam section has its own bundle, so its question bank never slows down the other pages.
+const examParts=['exam-data.js','exam-coach.js','scenes.js','exam-rate.js','exam-tasks.js','exam.js']
+const examBundle='window.whExam=api=>{const {$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,leave}=api\n'+examParts.map(read).join('\n;\n')+'\nreturn exam}'
+for(const f of examParts)unlinkSync(out+'/'+f)
+put('exam.js',compile(examBundle,5377))
 put('read.js',compile(linked(read('read.js')),5062))
 unlinkSync(out+'/keep.js')
 unlinkSync(out+'/cloud.js')
 unlinkSync(out+'/voice.js')
-let sw=read('sw.js').replace('2026-12-r5','2026-12-r15').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js'")
+let sw=read('sw.js').replace('2026-12-r5','2026-12-r16').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js','/exam.js'")
 put('sw.js',transformSync(sw,{minify:true,target:'es2020'}).code)
 const css=str=>transformSync(str,{loader:'css',minify:true,legalComments:'none'}).code
 for(const f of ['read.css','style.css'])put(f,css(read(f)))

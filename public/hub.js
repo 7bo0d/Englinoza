@@ -1,5 +1,5 @@
 let log={days:{},badges:{},id:crypto.randomUUID().slice(0,8)}
-try{log=JSON.parse(localStorage.whLog)||log;document.documentElement.classList.toggle('dark',localStorage.whNight==='1')}catch{}
+try{document.documentElement.classList.toggle('dark',localStorage.whNight==='1');log=JSON.parse(localStorage.whLog)||log}catch{}
 function persistLog(){try{localStorage.whLog=JSON.stringify(log);cloud.dirty()}catch{keep.alarm()}}
 function chain(today=day()){
  let d=log.days[today]?today:today-1,n=0
