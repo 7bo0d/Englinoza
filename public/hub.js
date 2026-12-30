@@ -33,7 +33,7 @@ async function ranking(index=Math.max(0,(s.l??3)-3),post=false){
  const code=codes[index],slot=s.slots['daily'+(index+3)],done=slot?.date===day()&&slot.i===10
  page('ترتيب اليوم','<div id="tabs" dir="ltr"></div><p>أفضل ٣٠ نتيجة في تحدّي '+code+' اليوم</p><div id="list" aria-live="polite">جارٍ التحميل…</div><p class="note">اسمك المستعار <bdi id="dailyNick"></bdi> • الترتيب للتسلية ويتجدّد عند منتصف الليل بتوقيت بغداد.</p>')
  $('dailyNick').textContent=playerName()
- action('تغيير الاسم ✎',()=>go('/profile/?edit=1&back=today'),'muted')
+ action('تغيير الاسم ✎',()=>go('/profile/?edit=1'),'muted')
  codes.forEach((c,i)=>action(c,()=>ranking(i),i===index?'primary':'',$('tabs')))
  const list=$('list')
  if(!done)action('ابدأ تحدّي '+code,()=>{lab.close();start(index+3,0,'daily')},'primary')

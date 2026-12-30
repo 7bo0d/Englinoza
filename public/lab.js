@@ -15,7 +15,7 @@ function page(title,body){
   // Opening focuses the first control of the text, which may be a link or a details row far down the page.
   if(/^(SUMMARY|A)$/.test(document.activeElement?.tagName))document.activeElement.blur()}}
  lab.scrollTop=0
- if(!modal)window.scrollTo(0,0)
+ if(!modal)window.scrollTo(0,stepper.y())
 }
 function action(label,fn,cls='',container=lab){
  let btn=document.createElement('button')
@@ -43,6 +43,7 @@ let attempt
 try{attempt=JSON.parse(localStorage.wordhopTest)}catch{}
 function storeTest(){try{localStorage.wordhopTest=JSON.stringify(attempt);cloud.dirty()}catch{}}
 function placement(){
+ stepper.root()
  if(attempt?.length===18)return report()
  page('تحديد المستوى','<h2>من وين تبدأ؟</h2><p>١٨ سؤالاً في الكلمات والقواعد وفهم النص، من السهل إلى المتقدّم. إذا ما تعرف الإجابة، اختَر «ما أعرف».</p><p class="note">النتيجة تقديرية للتدريب، ولا تقيس المحادثة والاستماع. ينحفظ تقدّمك على هذا المتصفح.</p>')
  action(attempt?.length?'متابعة الاختبار':'ابدأ الاختبار',()=>{attempt??=[];exam()},'primary')
@@ -50,6 +51,7 @@ function placement(){
 function exam(){
  const i=attempt.length
  if(i===18)return report()
+ stepper.open('test',placement)
  const row=testItems[i]
  page('السؤال '+(i+1)+' من 18','<progress max="18" value="'+i+'"></progress><h3 dir="ltr" lang="en">'+row[0]+'</h3>')
  for(const k of [...shuffle([1,2,3,4]),0]){
@@ -63,6 +65,7 @@ function grade(answers){
  return {counts,index:gap===-1?5:Math.max(0,gap-1)}
 }
 function report(){
+ stepper.root(true)
  let {counts,index}=grade(attempt)
  page('نتيجة تحديد المستوى','<div>نقترح تبدأ من</div><div class="grade">'+codes[index]+'</div><p>أجبت صح عن '+counts.reduce((a,b)=>a+b)+' من 18</p><div class="grid">'+counts.map((n,i)=>'<span dir="ltr">'+codes[i]+' · '+n+'/3</span>').join('')+'</div><p class="note">نختار أعلى مستوى متتالٍ أجبت فيه عن سؤالين من ثلاثة على الأقل، ونبدأ من A1 إذا احتجت مراجعة الأساسيات. هذا تقدير تدريبي فقط.</p>')
  action('ابدأ تدريب '+codes[index],()=>go('/levels/?level='+codes[index]),'primary')
@@ -70,6 +73,7 @@ function report(){
  action('إعادة الاختبار',()=>{attempt=[];storeTest();exam()},'muted')
 }
 function reviewTest(){
+ stepper.open('review',report)
  page('مراجعة الاختبار',testItems.map((r,i)=>attempt[i]===1?'':'<h3 dir="ltr">'+r[0]+'</h3><p>إجابتك <bdi>'+(r[attempt[i]]&&attempt[i]?r[attempt[i]]:'ما أعرف')+'</bdi></p><div class="prompt reply" dir="ltr">'+r[1]+'</div><p>'+r[5]+'</p>').join(''))
  action('النتيجة',report,'primary')
 }
@@ -82,6 +86,7 @@ const scripts=[
 ['حوار نقدي','Do you find the argument persuasive?|The premise is plausible, but the evidence is inconclusive.|المقدّمة معقولة لكن الأدلّة غير حاسمة.','What would strengthen the argument?|Independent findings could corroborate the original claim.|نتائج مستقلّة قد تدعم الادّعاء الأصلي.','Should we proceed regardless?|I would advise caution until the discrepancies are resolved.|أنصح بالحذر حتى تُحلّ أوجه التباين.']
 ]
 function topics(){
+ stepper.root()
  page('اختبار المحادثة','<h2>اختَر موقفاً وتدرّب بصوتك</h2><p>اسمع السؤال، ثم اقرأ الردّ المقترح بالإنكليزي. بكل حوار ثلاث جولات.</p>')
  scripts.forEach(([title],i)=>action(codes[i]+' • '+title,()=>conversation(i,1,[])))
 }
@@ -95,6 +100,7 @@ function compareWords(expected,heard){
  return {pct:Math.round(100*ok.size/Math.max(m,n,1)),html:a.map((w,i)=>ok.has(i)?w:'<mark>'+w+'</mark>').join(' ')}
 }
 function conversation(l,t,scores){
+ stepper.open('talk',topics)
  const scene=scripts[l]
  if(t===4){
  const rated=scores.filter(Number.isFinite)

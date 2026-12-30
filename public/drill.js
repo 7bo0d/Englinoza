@@ -33,6 +33,8 @@ const drill=(()=>{
  }
  function run({title,items,at=0,marks=[],exam=false,until,each,answer,done,exit}){
   let i=at
+  // An exercise that is the page itself gets stepper.back, and is no screen of its own.
+  if(exit&&exit!==stepper.back)stepper.open('task',exit)
   const show=()=>{
    press=null
    if(i>=items.length||until&&Date.now()>=until)return done(marks,items)

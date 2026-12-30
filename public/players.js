@@ -81,7 +81,7 @@ const players=(()=>{
   }
   if(own){const box=drill.node('div','switchBox');lab.append(box);consent(box)}
   if(own||p)action('نسخ رابط الملف',async e=>{const url=location.origin+'/player/?id='+r.id;try{await navigator.clipboard.writeText(url);plus.toast('تم نسخ الرابط')}catch{window.prompt('انسخ الرابط',url)}})
-  action('ابحث عن لاعب آخر',()=>go('/player/'),'muted');action('ترتيب النجوم',()=>go('/leaderboard/'),'muted')
+  action('ابحث عن لاعب آخر',()=>stepper.up('/player/'),'muted');action('ترتيب النجوم',()=>stepper.up('/leaderboard/'),'muted')
  }
  return {sync,show,consent,on}
 })()

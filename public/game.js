@@ -80,7 +80,7 @@ const q=()=>data[s.l][s.ids[s.i]]
 function draw(){
 $('quiz').hidden=false
 if(expired())return
-history.replaceState(null,'','/play/')
+history.replaceState(history.state,'','/play/')
 save()
 $('points').textContent=s.score
 if(s.i===s.ids.length)return end()
@@ -124,7 +124,7 @@ pop.scrollTop=0;pop.innerHTML='<h2>'+title+'</h2><p>'+info+'</p>'
 actions.forEach(([label,fn],i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=fn;if(!i)b.className='primary';pop.append(b)})
 if($('quiz'))$('quiz').hidden=true
 if(!pop.open)pop.show()
-window.scrollTo(0,0)
+window.scrollTo(0,stepper.y())
 }
 const stories=[{"title": "لمن هذه الحقيبة؟", "link": "/reading/blue-bag/", "words": ["bag", "star", "flower", "inside", "apple", "door", "book", "school", "friend"], "level": "A1"}, {"title": "انعطافة قبل الجسر", "link": "/reading/wrong-turn/", "words": ["bridge", "garden", "library", "coat", "map", "early", "building", "road"], "level": "A2"}, {"title": "ماذا لو هطلت الأمطار؟", "link": "/reading/rain-plan/", "words": ["meeting", "solution", "local", "group", "opportunity", "agree", "prepare", "warn"], "level": "B1"}, {"title": "لغز الاستوديو الفارغ", "link": "/reading/empty-studio/", "words": ["equipment", "fault", "private", "public", "channel", "evidence", "interruption", "stream"], "level": "B2"}, {"title": "هل صار الانتظار أقصر فعلاً؟", "link": "/reading/shorter-queue/", "words": ["substantial", "calculation", "interval", "demonstrate", "exclude", "efficiency", "assumption", "evaluate"], "level": "C1"}, {"title": "مديح يحتاج إلى تفسير", "link": "/reading/careful-praise/", "words": ["conspicuous", "rebuke", "granted", "judgement", "inference", "nuance", "connotation", "acoustics"], "level": "C2"}]
 function end(){
@@ -137,7 +137,7 @@ save()
 if(daily||!s.review&&l>=3)award(l,r,n,daily)
 let a=[]
 if(s.errors.length)a.push(['راجع أخطاءك ('+s.errors.length+')',()=>start(l,r,'review')])
-if(daily)a.push(['تحدّي مستوى آخر',()=>go('/daily/')])
+if(daily)a.push(['تحدّي مستوى آخر',()=>stepper.up('/daily/')])
 else if(l>=3&&r+1<data[l].length/10)a.push(['الجولة التالية',()=>start(l,r+1)])
 else if(l!==2&&l<8)a.push(['المستوى التالي',()=>start(l+1)])
 if(!daily)a.push(['إعادة الجولة للتدريب',()=>start(l,r,'normal',true)])
@@ -145,7 +145,7 @@ if(daily)a.push(['ترتيب اليوم',()=>go('/today/?level='+codes[l-3])])
 const level=l>=3?data[l].length/10:0,done=level?plus.passed(l):0
 if(level&&done===level)a.push(['الاختبار النهائي لشهادة '+codes[l-3],()=>go('/certificates/?exam='+codes[l-3])])
 if(s.errors.length)a.push(['قسم الأخطاء',()=>go('/mistakes/')])
-a.push(['كل المستويات',()=>go('/levels/')])
+a.push(['كل المستويات',()=>stepper.up('/levels/')])
 dialog(daily?'أكملت تحدّي '+codes[l-3]:n===s.ids.length?'ممتاز! كل إجاباتك صحيحة':'أنهيت الجولة','إجابات صحيحة <bdi>'+n+' / '+s.ids.length+'</bdi><br>مجموع نجومك '+s.score+(level&&!daily?'<br>جولات '+codes[l-3]+' المتقنة نحو الشهادة '+done+' من '+level:'')+(daily?'<br>التحدّي القادم عند منتصف الليل بتوقيت بغداد.':''),a)
 addReading(l,daily,n)
 }
@@ -168,7 +168,7 @@ tile(el,'<b>'+codes[i]+'</b>'+titles[i]+'<span>'+label+'</span>'+(daily?'':'<pro
 })
 }
 function rounds(l){
-dialog('جولات '+codes[l-3],data[l].length+' كلمة • تظهر أفضل نتيجة تحت رقم الجولة',[['كل المستويات',()=>go('/levels/')]])
+dialog('جولات '+codes[l-3],data[l].length+' كلمة • تظهر أفضل نتيجة تحت رقم الجولة',[['كل المستويات',()=>stepper.up('/levels/')]])
 let el=grid(true)
 for(let r=0;r<data[l].length/10;r++){
 let k=roundKey(l,r),slot=s.slots[k],done=k in s.record
@@ -177,7 +177,7 @@ tile(el,'<b>'+ (r+1)+'</b><span>'+(slot&&slot.i<10?'تابع':done?'<bdi>'+s.rec
 }
 function classic(){dialog('تمارين إضافية','أفضل نتيجة من ١٠',[['قسم القواعد • ٢٤٠ تمريناً تفاعلياً',()=>go('/grammar/')],...levels.map((v,i)=>[v+' • '+s.best[i],()=>start(i)])])}
 if(screenName==='play'){
- $('level').onclick=()=>go(s.date!=null?'/daily/':s.l<3?'/practice/':'/levels/?level='+codes[s.l-3])
+ $('level').onclick=()=>stepper.up(s.date!=null?'/daily/':s.l<3?'/practice/':'/levels/?level='+codes[s.l-3])
  document.addEventListener('keydown',e=>{
   if(pop.open||$('lab').open||$('voiceDialog').open||e.repeat)return
   if(/^[1-4]$/.test(e.key))$('answers').children[e.key-1].click()

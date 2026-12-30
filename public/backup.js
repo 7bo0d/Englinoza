@@ -20,7 +20,7 @@ const backup=(()=>{
    }catch{plus.toast('الملف غير صالح أو تالف')}
   }
   action('نقل التقدّم من رابط WordHop القديم',()=>go('/move/'),'',host)
-  action('رجوع لملفي',()=>go('/profile/'),'muted')
+  action('رجوع لملفي',()=>stepper.up('/profile/'),'muted')
   await keep.mirror()
   const rows=await keep.list().catch(()=>[])
   if(!copies.isConnected)return
@@ -30,7 +30,7 @@ const backup=(()=>{
  const blocked=()=>plus.toast('جهازك مرتبط بالسحابة، ونسختك تُسترجع منها تلقائياً')
  function replace(data,label){
   if(!confirm(label+' • '+stars(data)+' نجمة. ستحلّ محل تقدّمك الحالي في هذا المتصفح ('+s.score+' نجمة). متأكد؟'))return
-  keep.archive().then(()=>{keep.put(data);location.replace('/profile/')}).catch(()=>plus.toast('تعذّر الاسترجاع ولم يتغيّر شيء'))
+  keep.archive().then(()=>{keep.put(data);stepper.swap('/profile/')}).catch(()=>plus.toast('تعذّر الاسترجاع ولم يتغيّر شيء'))
  }
  function save(){
   const data=keep.current();delete data.whVault1

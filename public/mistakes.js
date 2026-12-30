@@ -54,6 +54,7 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
   action('أخطائي',()=>home(),now?'':'primary',box);action('أخطاء شائعة',usual,now?'primary':'',box)
  }
  function home(filter=''){
+  stepper.root()
   // Sentences from the larger question bank have to be loaded before they can be shown.
   const ids=Object.keys(plus.read().miss),more=[det,kinds].filter(x=>x.lacks(ids))
   if(more.length&&!home.tried){home.tried=true;Promise.allSettled(more.map(x=>x.load())).then(()=>home(filter));return}
@@ -90,6 +91,7 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
   }})
  }
  function usual(){
+  stepper.root()
   page('أخطاء شائعة','<p>أكثر الأخطاء التي تتكرّر عند المتحدثين بالعربية، مع التصحيح والسبب.</p><div id="missList"></div>')
   tabs(1)
   for(const [bad,good,why] of common){

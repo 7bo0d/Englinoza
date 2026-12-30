@@ -93,6 +93,7 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
   return out
  }
  function home(){
+  stepper.root()
   const [b,sv,gd]=tally()
   page('ألعاب التحدّي','<p>لكل لعبة ثلاث ميداليات. الميدالية الجديدة تعطيك ١٥ نجمة، والأخطاء تنتقل تلقائياً إلى قسم الأخطاء.</p><p class="tally">🥇 '+gd+' &nbsp; 🥈 '+sv+' &nbsp; 🥉 '+b+'</p><div class="grid games"></div>')
   const box=lab.querySelector('.games')
@@ -105,6 +106,7 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
  function open(id){
   const g=defs.find(x=>x.id===id)
   if(!g)return home()
+  stepper.root()
   page(g.icon+' '+g.title,'<p>'+g.text+'</p><div class="medalRow">'+g.goals.map((n,i)=>'<span>'+medals[i+1]+' '+n+'</span>').join('')+'</div>')
   if(g.levels){
    const box=drill.node('div','grid three');lab.append(box)
@@ -114,9 +116,11 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
    if(n)lab.append(drill.node('p','','أفضل نتيجة '+n+' '+medals[rank(g,n)]))
    action('ابدأ',()=>play(g,0),'primary')
   }
-  action('كل الألعاب',()=>go('/games/'),'muted')
+  action('كل الألعاب',()=>stepper.up('/games/'),'muted')
  }
- const play=(g,l)=>({sprint,pairs:match,scramble,builder,ear,survival,fake,synonym})[g.id](g,l)
+ // Counts the games of this visit, so a delayed end never closes the game that was started after it.
+ let turn=0
+ const play=(g,l)=>{turn++;stepper.open('task',()=>open(g.id));({sprint,pairs:match,scramble,builder,ear,survival,fake,synonym})[g.id](g,l)}
  // Shared frame: score, lives, clock and one message line.
  function stage(g,l,html){
   drill.setKeys(null)
@@ -140,7 +144,7 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
   plus.event('game')
   action('العب مرّة ثانية',()=>play(g,l),'primary')
   if(g.levels&&now>=2&&l<8)action('جرّب '+codes[l-2],()=>play(g,l+1))
-  action('كل الألعاب',()=>go('/games/'),'muted')
+  action('كل الألعاب',()=>stepper.up('/games/'),'muted')
   players.sync()
  }
  const deck=l=>shuffle(data[l].map((_,i)=>i))
@@ -228,11 +232,12 @@ witty|cleverly funny`.split('\n').map(r=>r.split('|'))
  function builder(g,l){
   const own=phrases.slice((l-3)*10,(l-3)*10+10).map(([a,q])=>({kind:'order',ask:'رتّب الكلمات لتكوّن الجملة',q,a,alts:[]}))
   const items=shuffle([...own,...grammar.topics.filter(t=>t.level===codes[l-3]).flatMap(t=>t.items).filter(i=>i.kind==='order')]).slice(0,8)
+  const mine=turn
   let wrong=0,score=0
   drill.setKeys(null)
   const end=(marks,list)=>finish(g,l,score,list.filter((_,k)=>marks[k]===false).map(i=>[i.q,i.a]))
   drill.run({title:g.icon+' '+g.title+' • '+codes[l-3],items,each:45,exit:()=>open(g.id),
-   answer:(it,ok,given,i,marks)=>{if(ok)score++;else if(++wrong===3){const seen=items.slice(0,i+1);setTimeout(()=>{if(document.querySelector('.drill'))end(marks,seen)},1800)}},
+   answer:(it,ok,given,i,marks)=>{if(ok)score++;else if(++wrong===3){const seen=items.slice(0,i+1);setTimeout(()=>{if(mine===turn&&document.querySelector('.drill'))end(marks,seen)},1800)}},
    done:end})
  }
  function ear(g,l){

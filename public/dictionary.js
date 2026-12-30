@@ -43,6 +43,7 @@ function search(text,pool=words){
 }
 function rows(host,list,size=40){
  let n=0
+ const before=stepper.kept('rows')||0
  const mine=new Set(cards.list().map(c=>c.key)),box=node('div','wordRows');host.replaceChildren(box)
  if(!list.length){box.append(node('p','note','لا توجد كلمة بهذا الشكل. جرّب كتابة أقصر.'));return}
  const more=action('أظهر المزيد',()=>show(),'',host)
@@ -51,9 +52,9 @@ function rows(host,list,size=40){
    const row=node('div','wordRow'),a=node('a');a.href=link({word:x.w});a.append(pair(x.w,x.ar))
    const level=node('span','level',codes[x.l-3]);row.append(cards.star(x.l,x.i,{on:mine.has('c:'+x.l+':'+x.i)}),a,tag(x.t),level,hearing(x.w));box.append(row)
   }
-  n+=size;more.hidden=n>=list.length;more.textContent='أظهر المزيد • '+Math.max(0,list.length-n)
+  n+=size;stepper.keep('rows',n);more.hidden=n>=list.length;more.textContent='أظهر المزيد • '+Math.max(0,list.length-n)
  }
- show()
+ do show();while(n<before&&n<list.length)
 }
 const bits=id=>plus.read().me['donek'+id]||''
 const count=id=>[...bits(id)].reduce((n,c)=>n+[0,1,1,2,1,2,2,3,1,2,2,3,2,3,3,4][parseInt(c,16)||0],0)
@@ -63,6 +64,7 @@ const bestType=l=>plus.read().games['kinds'+l]?.best||0
 const state=id=>id==='types'?[codes.filter((c,k)=>bestType(k+3)>=10).length,codes.length]:[count(id),total(id)]
 
 function home(){
+ stepper.root()
  if(params.has('word'))return word(params.get('word'))
  if(params.has('type'))return browse(params.get('type'))
  if(params.has('topic'))return topic(params.get('topic'))
@@ -71,7 +73,7 @@ function home(){
  const run=()=>{
   const q=input.value.trim();$('shelves').hidden=!!q
   if(q)rows($('found'),search(q),20);else $('found').replaceChildren()
-  history.replaceState(null,'',q?link({q}):link())
+  history.replaceState(history.state,'',q?link({q}):link())
  }
  input.oninput=run
  for(const [t,[title,text]] of Object.entries(types)){
@@ -88,11 +90,12 @@ function home(){
 }
 
 function browse(t){
- if(!types[t])return go(link())
+ stepper.root()
+ if(!types[t])return stepper.swap(link())
  const [title,,test,rule]=types[t]
  page(title,'<ul class="rules"></ul><div id="kinds"></div><input id="find" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40"><div id="acts"></div><div id="found"></div>')
  for(const r of [test,rule])lab.querySelector('.rules').append(node('li','',r))
- const input=$('find');input.placeholder='ابحث في هذه القائمة';input.setAttribute('aria-label','ابحث في هذه القائمة');input.dir='auto'
+ const input=$('find');input.placeholder='ابحث في هذه القائمة';input.setAttribute('aria-label','ابحث في هذه القائمة');input.dir='auto';input.value=stepper.kept('find')||''
  const mine=words.filter(x=>x.t===t)
  let level=codes.indexOf(params.get('level'))
  const now=()=>{const list=mine.filter(x=>level<0||x.l===level+3);return input.value.trim()?search(input.value,list):list}
@@ -100,16 +103,16 @@ function browse(t){
   $('kinds').replaceChildren()
   const pick=(name,k)=>{const n=mine.filter(x=>k<0||x.l===k+3).length;if(n)action(name+' '+n,()=>{level=k;show()},level===k?'primary':'',$('kinds')).setAttribute('aria-pressed',String(level===k))}
   pick('الكل',-1);codes.forEach((c,k)=>pick(c,k))
-  history.replaceState(null,'',link(level<0?{type:t}:{type:t,level:codes[level]}))
+  history.replaceState(history.state,'',link(level<0?{type:t}:{type:t,level:codes[level]}))
   rows($('found'),now())
  }
- input.oninput=()=>rows($('found'),now())
+ input.oninput=()=>{stepper.keep('find',input.value);rows($('found'),now())}
  // Meanings are practised with the same keys as the word rounds, so mistakes land in the same list.
  action('تدرّب على معاني هذه القائمة • ١٠',()=>{
   const list=now(),pool=list.length?list:mine
   meanings(title,shuffle(pool).slice(0,10),()=>browse(t))
  },'primary',$('acts'))
- action('كل الأنواع',()=>go(link()),'muted')
+ action('كل الأنواع',()=>stepper.up(link()),'muted')
  show()
 }
 function meanings(title,list,back){
@@ -131,16 +134,16 @@ function relatives(family,host,here){
 // Shows a long list in parts, so a phone never has to draw all of it at once.
 function steps(host,list,draw,size=20){
  let n=0
- const box=node('div');host.append(box)
+ const before=stepper.kept('rows')||0,box=node('div');host.append(box)
  const more=action('أظهر المزيد',()=>show(),'',host)
- function show(){for(const x of list.slice(n,n+size))box.append(draw(x));n+=size;more.hidden=n>=list.length;more.textContent='أظهر المزيد • '+Math.max(0,list.length-n)}
- show()
+ function show(){for(const x of list.slice(n,n+size))box.append(draw(x));n+=size;stepper.keep('rows',n);more.hidden=n>=list.length;more.textContent='أظهر المزيد • '+Math.max(0,list.length-n)}
+ do show();while(n<before&&n<list.length)
 }
 
 // One word: its forms, family, opposite and an example.
 function word(text){
  const x=byWord.get(text.toLowerCase())
- if(!x){page('بطاقة الكلمة','<p>هذه الكلمة ليست في قاموس الموقع.</p>');action('كل الأنواع',()=>go(link()),'primary');return}
+ if(!x){page('بطاقة الكلمة','<p>هذه الكلمة ليست في قاموس الموقع.</p>');action('كل الأنواع',()=>stepper.up(link()),'primary');return}
  page('بطاقة الكلمة','<div class="wordHead"></div><div class="wordParts"></div><div id="acts"></div>')
  const head=lab.querySelector('.wordHead'),box=lab.querySelector('.wordParts'),w=x.w,low=w.toLowerCase()
  const line=node('p','wordTags');line.append(tag(x.t),node('span','level',codes[x.l-3]))
@@ -189,8 +192,9 @@ async function example(x){
 }
 
 function topic(id){
+ stepper.root()
  const t=topics.find(t=>t.id===id)
- if(!t)return go(link())
+ if(!t)return stepper.swap(link())
  page(t.icon+' '+t.title,'<div class="course" dir="ltr"></div><ul class="rules"></ul><div id="acts"></div><div id="table"></div>')
  const [n,all]=state(id),bar=node('progress');bar.max=all;bar.value=n;bar.setAttribute('aria-label',t.title);lab.querySelector('.course').append(bar,n+' / '+all)
  for(const r of t.rules)lab.querySelector('.rules').append(node('li','',r))
@@ -214,7 +218,7 @@ function topic(id){
  if(id==='countable')for(const [title,test] of [['غير معدود',r=>r[1]],['معدود',r=>!r[1]]]){host.append(node('h3','',title));table(['الاسم',test([0,1])?'كيف نعدّه':'الجمع'],lists.countable.flatMap((r,i)=>test(r)?[[tick(i,r[0],r[2]),r[1]||kinds.plural(r[0])]]:[]))}
  if(id==='opposites')for(const k of ['a','v','n']){host.append(node('h3','',types[k][0]));table(['الكلمة','العكس'],lists.opposites.flatMap(([t,a,aAr,b,bAr],i)=>t===k?[[pair(a,aAr),pair(b,bAr)]]:[]))}
  if(id==='families')steps(host,lists.families,f=>relatives(f,node('div','cells family')))
- action('كل الأقسام',()=>go(link()),'muted')
+ action('كل الأقسام',()=>stepper.up(link()),'muted')
 }
 // Rounds go through the list from its start: first what was never answered right, then the rest.
 function practice(id){
@@ -236,7 +240,7 @@ function practice(id){
    const [n,sum]=state(id)
    drill.result(t.icon+' '+t.title,marks,list,n>=sum?'أكملت هذا القسم كله. أعده بعد أيام حتى يثبت.':'أتقنت '+n+' من '+sum+'. الجولة القادمة تكمل من حيث وصلت.')
    if(won)plus.gain(won*2,'كلمات جديدة أتقنتها');plus.event('kinds')
-   action('جولة جديدة',()=>practice(id),'primary');action('الجدول والشرح',()=>topic(id));action('كل الأقسام',()=>go(link()),'muted')
+   action('جولة جديدة',()=>practice(id),'primary');action('الجدول والشرح',()=>topic(id));action('كل الأقسام',()=>stepper.up(link()),'muted')
   }})
 }
 function sorting(l){
@@ -256,6 +260,7 @@ function sorting(l){
 const row=c=>data[c.l][c.i]
 let flip=false
 function deck(){
+ stepper.root()
  const all=cards.list(),due=cards.due()
  page('بطاقات الحفظ','<div class="grid three"><div class="metric"><b>'+all.length+'</b>بطاقاتي</div><div class="metric"><b>'+due.length+'</b>للمراجعة اليوم</div><div class="metric"><b>'+all.filter(c=>c.step>=cards.done).length+'</b>ثبتت في الذاكرة</div></div><p>احفظ أي كلمة بالنجمة ☆، ثم راجعها هنا. كل مرّة تتذكّرها تعود إليك بعد مدّة أطول: يوم، ثم ٣ أيام، ثم أسبوع، ثم أسبوعان، حتى تثبت في ذاكرتك.</p><div id="acts"></div><h3 class="levelHead">أضف كلمات</h3><div id="kinds"></div><div id="found"></div>')
  if(due.length){
@@ -274,6 +279,7 @@ function deck(){
  if(all.length)rows($('found'),all.sort((a,b)=>a.due-b.due).map(c=>words.find(x=>x.l===c.l&&x.i===c.i)),30)
 }
 function review(due){
+ stepper.open('task',deck)
  const queue=shuffle(due).sort((a,b)=>a.due-b.due).slice(0,20),all=queue.length,seen=new Set()
  let right=0,first=0
  const show=()=>{

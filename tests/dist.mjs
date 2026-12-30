@@ -8,6 +8,7 @@ for(const p of pages){
  assert.equal(scripts.length,/^reading\/[^/]+\//.test(p)?1:0,p)
  assert.ok(html.indexOf("localStorage.whNight")<html.indexOf('</head>'),p)
  assert.ok(html.includes('id="mainContent"')&&html.includes('href="#mainContent"'),p)
+ assert.equal(html.includes('id="stepBack"'),!/^(index|move\/index)\.html$/.test(p),'back button: '+p)
  for(const [,url] of html.matchAll(/(?:src|href)="(\/[^"?#]+\.(?:js|css|woff2|png|svg|webmanifest))"/g))assert.ok(existsSync('dist'+url),p+' '+url)
 }
 const bank=JSON.parse(read('bank.json'))

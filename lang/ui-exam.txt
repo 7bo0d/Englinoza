@@ -518,3 +518,4 @@
 فكرة النص == Main idea
 العنوان == Title
 التقرير == Report
+هذا الجزء لم يكتمل. إذا رجعت الآن ستعيده من بدايته. متأكد؟ == This part is not finished. If you go back now, you will start it again from the beginning. Are you sure?

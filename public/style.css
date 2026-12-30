@@ -327,3 +327,13 @@ html[dir=ltr] .choices.one button[dir=auto]{text-align:start}
 /* The page that brings progress from the old address. */
 .moveBox{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.moveBox div{background:var(--soft);border-radius:16px;padding:14px 8px;text-align:center}.moveBox b{display:block;font:800 26px/1.3 Arial;color:var(--brand)}.moveBox span{font-size:14px;color:var(--sub)}
 .linkLine{display:block;margin-top:12px;color:var(--brand);font-weight:700}#oldHome[hidden]{display:none}[dir=rtl] #oldHome svg{transform:scaleX(-1)}
+
+/* One step back: beside the page name, and in the corner once a long list has scrolled away. */
+#stepBack,#stepFar{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-color:transparent;background:var(--soft);color:var(--brand);font-weight:700}
+#stepBack{padding:6px 15px;border-radius:999px;margin-inline-end:5px;flex:none}#stepBack svg{width:19px;height:19px}
+#stepFar{position:fixed;inset-inline-start:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:50px;height:50px;padding:0;border-radius:50%;border-color:var(--line);box-shadow:0 5px 18px #18234430}#stepFar[hidden]{display:none}
+html[dir=ltr] #stepBack svg,html[dir=ltr] #stepFar svg{transform:scaleX(-1)}
+.library .crumb a{text-decoration:none}.crumb{line-height:1.6}
+/* Phones have the home link in the bar at the bottom, which also needs the corner button to stay above it. */
+@media(max-width:920px){#stepFar{bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media(max-width:520px){.crumb{gap:8px;font-size:15.5px}.crumb>a[href="/"],.crumb>a[href="/"]+svg{display:none}#stepBack{padding:6px 12px;margin-inline-end:2px}#explainIn{font-size:12.5px;padding:6px 11px}}

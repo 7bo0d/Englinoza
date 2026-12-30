@@ -253,6 +253,7 @@
 الاسم القديم محجوز للاعب آخر. اختَر اسماً جديداً. == Your old name belongs to another player. Choose a new one.
 الرجوع للاسم التلقائي == Go back to the automatic name
 رجوع == Back
+رجوع خطوة واحدة == Back one step
 جارٍ تأكيد الاسم… == Checking the name…
 هذا الاسم مأخوذ. جرّب لقباً آخر أو أضف رقماً. == This name is taken. Try another or add a number.
 الاسم غير صالح. اختَر لقباً مختلفاً. == This name is not allowed. Choose a different one.

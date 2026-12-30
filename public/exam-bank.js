@@ -15,7 +15,7 @@ const shelf=(()=>{
  function need(run){
   if(ready)return run()
   page('الاستعداد لاختبار Duolingo','<p role="status">جارٍ تحميل الأسئلة…</p>')
-  load().then(run,()=>{page('الاستعداد لاختبار Duolingo','<p>لم نتمكن من تحميل الأسئلة. تأكد من الاتصال بالإنترنت ثم حاول مرة أخرى.</p>');action('إعادة المحاولة',()=>need(run),'primary');action('رجوع',()=>go('/det/'),'muted')})
+  load().then(run,()=>{page('الاستعداد لاختبار Duolingo','<p>لم نتمكن من تحميل الأسئلة. تأكد من الاتصال بالإنترنت ثم حاول مرة أخرى.</p>');action('إعادة المحاولة',()=>need(run),'primary');action('رجوع',stepper.back,'muted')})
  }
  const row=id=>plus.read().me['done'+id]||''
  const isDone=(id,i)=>!!(parseInt(row(id)[i>>2]||'0',16)>>(i&3)&1)

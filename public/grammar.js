@@ -17,6 +17,7 @@ const grammar=(()=>{
  const item=key=>{const [,id,i]=key.split(':');return topics.find(t=>t.id===id)?.items[i]}
  const done=()=>topics.filter(t=>best(t.id)>=8).length
  function home(){
+  stepper.root()
   const saved=plus.read().grammar
   page('قسم القواعد','<p>٢٤ قاعدة من A1 إلى C2، في كل واحدة شرح قصير وعشرة تمارين: اختيار وكتابة وترتيب كلمات واكتشاف الخطأ. تتقن القاعدة عند ٨ من ١٠.</p><div class="course" dir="ltr"><progress max="'+topics.length+'" value="'+done()+'"></progress>'+done()+'/'+topics.length+'</div><div id="topics"></div>')
   const host=$('topics')
@@ -35,13 +36,14 @@ const grammar=(()=>{
  function open(id){
   const t=topics.find(x=>x.id===id)
   if(!t)return home()
+  stepper.root()
   page(t.title,'<div class="tag" dir="ltr">'+t.level+' • '+t.tag+'</div><ul class="rules"></ul><div class="examples"></div>')
   for(const r of t.rules)lab.querySelector('.rules').append(drill.node('li','',r))
   for(const [en,ar] of t.examples){
    const box=drill.node('div','prompt');box.append(drill.mark(drill.node('div','',en),en),drill.node('p','',ar),drill.speaker(en));lab.querySelector('.examples').append(box)
   }
   action('ابدأ التمارين • ١٠',()=>practice(t),'primary')
-  action('كل القواعد',()=>go('/grammar/'),'muted')
+  action('كل القواعد',()=>stepper.up('/grammar/'),'muted')
  }
  function practice(t){
   drill.run({title:t.title,items:shuffle(t.items),exit:()=>open(t.id),done:(marks,items)=>{
@@ -53,7 +55,7 @@ const grammar=(()=>{
    const next=topics[topics.indexOf(t)+1]
    if(n>=8&&next)action('القاعدة التالية • '+next.title,()=>go('/grammar/?topic='+next.id),'primary')
    action('أعد التمارين',()=>practice(t),n<8?'primary':'')
-   action('كل القواعد',()=>go('/grammar/'),'muted')
+   action('كل القواعد',()=>stepper.up('/grammar/'),'muted')
   }})
  }
  function mixed(code){
@@ -64,7 +66,7 @@ const grammar=(()=>{
    drill.result('تحدّي '+code,marks,list,n>=12?'نتيجة قوية تحت ضغط الوقت.':'أعد التحدّي بعد مراجعة القواعد التي أخطأت فيها.')
    if(n>old)plus.gain((n-old)*5,'نتيجة أفضل في التحدّي')
    plus.event('grammar')
-   action('تحدٍّ جديد',()=>mixed(code),'primary');action('كل القواعد',()=>go('/grammar/'),'muted')
+   action('تحدٍّ جديد',()=>mixed(code),'primary');action('كل القواعد',()=>stepper.up('/grammar/'),'muted')
   }})
  }
  return {home,open,topics,item,best,done}

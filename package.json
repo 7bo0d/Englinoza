@@ -14,7 +14,7 @@
   "scripts": {
     "check:lang": "node lang/check.mjs",
     "build": "node --check netlify/functions/player.mjs && node --check public/writing.js && node --check netlify/functions/stars.mjs && node --check public/game.js && node --check public/hub.js && node --check netlify/functions/board.mjs && node --check public/read.js && node --check public/sw.js && node build.mjs",
-    "check": "node --test tests/api.mjs tests/sync.mjs tests/kinds.mjs tests/move.mjs && node tests/vocabulary.mjs && npm run check:lang",
+    "check": "node --test tests/api.mjs tests/sync.mjs tests/kinds.mjs tests/move.mjs tests/back.mjs && node tests/vocabulary.mjs && npm run check:lang",
     "check:dist": "node tests/dist.mjs"
   },
   "overrides": {

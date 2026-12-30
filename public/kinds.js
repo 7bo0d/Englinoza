@@ -102,7 +102,7 @@ const kinds=(()=>{
   if(window.whWords)page('أنواع الكلمات','<p role="status">جارٍ تحميل الكلمات…</p>')
   const failed=()=>{page('أنواع الكلمات','<p>لم يكتمل تحميل هذا القسم. تأكد من الاتصال بالإنترنت ثم حاول مرة أخرى.</p>');action('إعادة المحاولة',()=>location.reload(),'primary')}
   if(!window.whWords)return failed()
-  load().then(()=>window.whWords({$,lab,page,action,narrator,plus,drill,data,bank,codes,cards,kinds,mistakes,games,inflect,examplesFor,originalSizes,go,day,shuffle,params})[view]()).catch(e=>{failed();console.error(e)})
+  load().then(()=>window.whWords({$,lab,page,action,narrator,plus,drill,data,bank,codes,cards,kinds,mistakes,games,inflect,examplesFor,originalSizes,go,day,shuffle,params,stepper})[view]()).catch(e=>{failed();console.error(e)})
  }
  return {names,reasons,load,lacks,item,open,type,sure,plural,targets,lists:()=>lists}
 })()

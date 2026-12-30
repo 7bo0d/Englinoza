@@ -48,6 +48,7 @@ const det=(()=>{
  const real=l=>data[l+3].flatMap((r,i)=>/^[a-z]+$/.test(r[0])?[[r[0],'w:'+(l+3)+':'+i,r[1]]]:[])
  // Real word or not. With adapt, each answer sets the level of the next word.
  function select({n=15,title=T.select[1],exit,done,adapt,quiet,start=.5}){
+  if(exit&&exit!==stepper.back)stepper.open('task',exit)
   const used=new Set(),marks=[],trail=[],missed=[]
   let i=0,right=0,combo=0,stop,now,row=0,last
   const take=pool=>{const list=pool.filter(x=>!used.has(x[0]));const x=list[Math.floor(Math.random()*list.length)];used.add(x[0]);return x}
@@ -111,7 +112,7 @@ const det=(()=>{
    page('الاستعداد لاختبار Duolingo','<p>لم يكتمل تحميل هذا القسم. تأكد من الاتصال بالإنترنت ثم حاول مرة أخرى.</p>')
    action('إعادة المحاولة',()=>location.reload(),'primary');return
   }
-  window.whExam({$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,
+  window.whExam({$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,stepper,
    leave:fn=>{const old=stopMedia;stopMedia=()=>{fn();old()}}}).open(task)
  }
  return {T,ids,open,load,lacks,select,item,trained,total:ids.length,ready,roadmap,scale,mean,estimate,recent,stats,tier,tick,best:()=>Math.max(0,...plus.read().mocks.map(m=>m.score))}

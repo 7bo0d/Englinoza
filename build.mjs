@@ -36,9 +36,10 @@ const vocab=read('words.js')
 const sizes=vocab.split(String.fromCharCode(96))[1].trim().split(/^[ABC][12]\n/m).slice(1).map(g=>g.trim().split(/[|\n]/).length)
 if(sizes.length!==6||sizes.some(n=>n%10||n>990)||sizes.reduce((a,b)=>a+b,0)!==5000)throw Error('Invalid bank')
 put('words.js',transformSync(vocab.replace('const bank=','window.whBank='),{minify:true,charset:'utf8'}).code)
-const parts=['examples.js','hub.js','game.js','lab.js','writing.js','profile.js','plus.js','drill.js','grammar-data.js','grammar.js','det-data.js','det.js','games.js','inflect.js','kinds.js','cards.js','mistakes.js','awards.js','players.js','backup.js','route.js']
+const parts=['examples.js','hub.js','game.js','back.js','lab.js','writing.js','profile.js','plus.js','drill.js','grammar-data.js','grammar.js','det-data.js','det.js','games.js','inflect.js','kinds.js','cards.js','mistakes.js','awards.js','players.js','backup.js','route.js']
 const linked=body=>read('keep.js')+'\n;'+read('cloud.js')+'\n;keep.ready(()=>cloud.boot(()=>{\n'+read('voice.js')+'\n;'+read('lang.js')+'\n;'+body+'\n}))'
 put('play.js',compile(linked('const bank=window.whBank||'+JSON.stringify(sizes)+'.map(length=>({length}));'+parts.map(read).join('\n;\n')),5281))
+const backStep=read('back.js')
 for(const f of parts)unlinkSync(out+'/'+f)
 // The exam section has its own bundle, so its question bank never slows down the other pages.
 // It comes from the text files in bank/, and every item is checked there.
@@ -54,15 +55,15 @@ const short=Function(readFileSync('public/det-data.js','utf8')+';return detData'
 const counts={select:(vocab.match(/(?:^|\|)[a-z]+(?= [\u0621-\u064a])/gm)||[]).length+[short.fake,short.easyFake,short.hardFake,...Object.values(quiz.fakes)].reduce((n,l)=>n+l.length,0),blanks:short.blanks.length+quiz.blanks.length,cloze:q.cloze.length,dictation:q.dictation.length,reading:q.reading.length,listening:q.listening.length,photo:q.photos.length-drawn,drawn,writing:q.writing.length,speak:q.speaking.length,talk:q.talk.length,sample:q.samples.length,tests:quiz.tests.length}
 put('bank.json',JSON.stringify({bank:quiz.bank,blanks:quiz.blanks,fakes:quiz.fakes,tests:quiz.tests,counts,small:quiz.small,audio,art:art.digest('hex').slice(0,6)}))
 const examParts=['exam-bank.js','exam-coach.js','scenes.js','exam-rate.js','exam-tasks.js','exam.js']
-const examBundle='window.whExam=api=>{const {$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,leave}=api\nconst counts='+JSON.stringify(counts)+'\n'+examParts.map(read).join('\n;\n')+'\nreturn exam}'
+const examBundle='window.whExam=api=>{const {$,lab,page,action,narrator,plus,drill,data,bank,codes,det,detData,logPlay,go,day,shuffle,players,awards,stepper,leave}=api\nconst counts='+JSON.stringify(counts)+'\n'+examParts.map(read).join('\n;\n')+'\nreturn exam}'
 for(const f of examParts)unlinkSync(out+'/'+f)
 put('exam.js',compile(examBundle,5377))
 // The word types section works the same way: its lists come from kinds/, and only its own pages load its code.
 const sorted=wordKinds()
 if(sorted.faults.length)throw Error('Check the word types:\n'+sorted.faults.join('\n'))
 put('kinds.json',JSON.stringify(sorted.data))
-put('dictionary.js',compile('window.whWords=api=>{const {$,lab,page,action,narrator,plus,drill,data,codes,cards,kinds,mistakes,games,inflect,examplesFor,originalSizes,go,day,shuffle,params}=api\n'+read('dictionary.js')+'\n}',5441))
-put('read.js',compile(linked(read('read.js')),5062))
+put('dictionary.js',compile('window.whWords=api=>{const {$,lab,page,action,narrator,plus,drill,data,codes,cards,kinds,mistakes,games,inflect,examplesFor,originalSizes,go,day,shuffle,params,stepper}=api\n'+read('dictionary.js')+'\n}',5441))
+put('read.js',compile(linked(backStep+'\n;'+read('read.js')),5062))
 // Receives progress from the first address of the site. It runs without the game, which would start a new player.
 put('move.js',compile(read('keep.js')+'\n;'+read('cloud.js')+'\n;'+read('move.js'),5503))
 unlinkSync(out+'/keep.js')

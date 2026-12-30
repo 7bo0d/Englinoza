@@ -16,6 +16,7 @@ Englinoza is a free website for Arabic speakers who are learning English. It run
 - **Certificates**: one per level, plus grammar, test preparation and the complete programme. Each one has to be earned with a final exam or a set of finished goals.
 - **Player profiles**: players can publish a profile and view those of others. Nothing is published before the player agrees.
 - **More practice**: daily challenges, lessons, stories, writing, conversation and a placement test.
+- **One step back**: a back button on every page returns to the screen before, at the same place in the list. The back button of the browser or phone does the same.
 
 The site also works offline after the first visit, and has a dark mode.
 
@@ -105,6 +106,7 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 | Files | Purpose |
 | --- | --- |
 | `route.js`, `hub.js` | Page routing, the home page and the activity log |
+| `back.js` | The back button: steps inside a page, the browser history and the place on the page |
 | `game.js`, `words.js` | Vocabulary rounds and the word bank |
 | `kinds.js`, `inflect.js`, `dictionary.js` | Word types section: its questions, the regular word forms and its pages |
 | `cards.js` | Flashcards that players keep |
@@ -166,6 +168,16 @@ node bank/record.mjs join
 ```
 
 The first run downloads a voice model of about 330 MB.
+
+### Screens and the back button
+
+A page has a first screen and may draw others over it with `page()`. Tell `back.js` about them before drawing:
+
+- `stepper.root()` for the first screen of a page.
+- `stepper.open(name, back)` for a screen on top of it, where `back` draws the screen below. A third argument is a question to ask before leaving, as in a timed test.
+- `stepper.up(path)` for buttons such as "all levels". It returns to that page where the player left it.
+
+Without this, one step back leaves the page. Keep `history.state` when changing the address with `history.replaceState`. New pages need the `#stepBack` button in their `.crumb`, and `npm run check:dist` looks for it.
 
 ## Translating the site
 

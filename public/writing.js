@@ -62,6 +62,7 @@ const lessonsFor=(type,l)=>type==='examples'?exampleLists[l]:type==='words'?bank
 const normalizeTyped=t=>t.normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?،؟؛:…"“”]/g,' ').trim().replace(/\s+/g,' ')
 s.pen??={slots:{},last:null}
 function penHome(){
+ stepper.root()
  page('تدريب الكتابة','<p>اسمع أو اقرأ المعنى، واكتب الجواب بالإنكليزي حتى تنتقل للسؤال التالي. نغضّ النظر عن حالة الأحرف وعلامات الترقيم.</p><p class="note">١٠ نجوم للكلمة و٢٠ للجملة. إعادة المحاولة بعد الخطأ بنصف النجوم، ونسخ الجواب بعد إظهاره للتدريب فقط.</p>')
  const w=s.pen.slots[s.pen.last]
  if(w&&w.i<10)action('تابع '+codes[w.l]+' • '+(w.type==='words'?'كلمات':'جمل')+' • '+(w.i+1)+'/10',penShow,'primary')
@@ -71,6 +72,7 @@ function penHome(){
  action('ترتيب النجوم',()=>go('/leaderboard/'),'muted')
 }
 function penLevels(type){
+ stepper.open('levels',penHome)
  page(type==='words'?'كتابة الكلمات':'كتابة الجمل','<p>اختَر المستوى. كل جولة ١٠ أسئلة، وتگدر ترجع لنفس المكان من هذا المتصفح.</p>')
  const box=document.createElement('div');box.className='grid';lab.append(box)
  codes.forEach((code,l)=>{
@@ -90,6 +92,7 @@ function penLevels(type){
 }
 function penShow(){
  const item=s.pen.slots[s.pen.last]
+ stepper.open('pen',stepper.has('levels')?()=>penLevels(item.type):penHome)
  if(item.type==='examples'&&!exampleLists[item.l]){
   page('كتابة الجمل','<p id="loadingLines">جارٍ تحميل جمل المستوى…</p>')
   const node=$('loadingLines')
@@ -98,7 +101,7 @@ function penShow(){
    node.textContent='تحتاج اتصالاً بالإنترنت لتحميل هذا المستوى أول مرة.'
    action('حاول مرّة ثانية',penShow,'primary')
   })
-  action('رجوع',penHome)
+  action('رجوع',stepper.back)
   return
  }
  const w=s.pen.slots[s.pen.last],rows=lessonsFor(w.type,w.l),isWord=w.type==='words'
@@ -206,7 +209,7 @@ async function starPage(mode='open'){
  const serial=++viewSerial
  page('ترتيب النجوم العام','<div class="grade" dir="ltr">★ '+s.score+'</div><p>نجومك من اللعب والكتابة • كل المستويات</p><div id="leaders" aria-live="polite">جارٍ تحميل الترتيب…</div><div id="starOptions"></div><p class="note">أفضل ٥٠ مجموعاً من اللاعبين المشاركين. الترتيب ترفيهي يعتمد على نتائج المتصفح. المشاركة ترسل مجموعك وعدد المحاولات ومعرّفاً عشوائياً، بدون إرسال نصوص التدريب أو اسم الشهادة. اسم اللاعب المختار علني عند المشاركة. اضغط على أي لاعب لفتح ملفه.</p>')
  const list=$('leaders'),options=$('starOptions')
- const nickBtn=action('تغيير الاسم ✎',()=>go('/profile/?edit=1&back=leaderboard'),'muted')
+ const nickBtn=action('تغيير الاسم ✎',()=>go('/profile/?edit=1'),'muted')
  lab.insertBefore(nickBtn,list)
  const complete=()=>serial===viewSerial&&list===$('leaders')&&lab.open
  try{

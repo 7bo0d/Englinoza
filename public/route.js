@@ -15,7 +15,7 @@ function visit(){
  $('points').textContent=s.score
  const index=codes.indexOf(params.get('level'))
  const shared=location.hash.match(/^#daily-([ABC][12])$/)
- if(shared)return location.replace('/daily/?level='+shared[1])
+ if(shared)return stepper.swap('/daily/?level='+shared[1])
  switch(screenName){
  case 'home':{
   const continuing=s.started&&s.i<s.ids.length&&(s.date==null||s.date===day())
@@ -47,7 +47,7 @@ function visit(){
   else draw()
   break
  }
- case 'daily':if(index>=0)dialog('تحدّي اليوم • '+codes[index],'عشر كلمات جديدة. اختبر نفسك وقارن نتيجتك مع أصدقائك.',[['ابدأ التحدّي',()=>start(index+3,0,'daily')],['اختَر مستوى آخر',()=>go('/daily/')]]);else menu(true);break
+ case 'daily':if(index>=0)dialog('تحدّي اليوم • '+codes[index],'عشر كلمات جديدة. اختبر نفسك وقارن نتيجتك مع أصدقائك.',[['ابدأ التحدّي',()=>start(index+3,0,'daily')],['اختَر مستوى آخر',()=>stepper.up('/daily/')]]);else menu(true);break
  case 'levels':if(index>=0)rounds(index+3);else menu();break
  case 'practice':classic();break
  case 'writing':penHome();break
@@ -66,8 +66,7 @@ function visit(){
  case 'today':ranking(index>=0?index:Math.max(0,(s.l??3)-3));break
  case 'profile':if(params.has('sync'))cloud.panel(s,log,playerName());else if(params.has('backup')){document.querySelector('.account').hidden=true;backup.show()}else if(params.has('edit')){
    document.querySelector('.account').hidden=true
-   const to=['leaderboard','today'].includes(params.get('back'))?params.get('back'):'profile'
-   editPlayer(()=>go('/'+to+'/'))
+   editPlayer(stepper.back)
   }break
  }
 }

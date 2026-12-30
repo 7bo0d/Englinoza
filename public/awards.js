@@ -29,7 +29,7 @@ const awards=(()=>{
   return fresh
  }
  function home(){
-  settle()
+  stepper.root();settle()
   page('الشهادات','<p>تصدر الشهادة بعد إكمال مستوى أو برنامج كامل واجتياز اختباره النهائي، وليس بعد جولة واحدة. هذه شهادات إتمام تدريب وليست مؤهّلاً لغوياً معتمداً.</p><div id="certList"></div>')
   const p=plus.read()
   for(const c of list()){
@@ -43,7 +43,7 @@ const awards=(()=>{
    if(c.got)action('عرض الشهادة',()=>show(c),'primary',el)
    else if('exam' in c){
     const ready=c.steps[0][1]>=c.steps[0][2],saved=p.runs['exam'+c.exam]
-    if(ready)action(saved?.until>Date.now()?'تابع الاختبار النهائي':'ابدأ الاختبار النهائي',()=>intro(c.exam),'primary',el)
+    if(ready)action(saved?.until>Date.now()?'تابع الاختبار النهائي':'ابدأ الاختبار النهائي',()=>{stepper.open('intro',home);intro(c.exam)},'primary',el)
     else action('أكمل الجولات',()=>go('/levels/?level='+c.key),'',el)
    }else if(c.key!=='program')action('افتح البرنامج',()=>go(c.link),'',el)
   }
@@ -62,7 +62,7 @@ const awards=(()=>{
    const run={until:Date.now()+minutes*60000,items:[...words,...rules],marks:[]}
    plus.edit(p=>{p.runs['exam'+k]=run});sit(k,run)
   },'primary')
-  action('رجوع',home,'muted')
+  action('رجوع',stepper.back,'muted')
  }
  function sit(k,run){
   const items=run.items.map(([key,stage])=>{
@@ -84,6 +84,7 @@ const awards=(()=>{
  }
  function show(c){
   if(!c.got)return home()
+  stepper.open('show',home)
   page('شهادة '+c.ar,'<canvas id="diploma" width="2000" height="1414" role="img"></canvas><label for="learner">الاسم على الشهادة</label><input id="learner" maxlength="40" autocomplete="off" placeholder="اكتب اسمك الكامل" dir="auto"><p class="note">اكتب الاسم كما تريد ظهوره. يُحفظ مع تقدّمك ولا يظهر في ملفك العام.</p>')
   const canvas=$('diploma'),input=$('learner')
   canvas.setAttribute('aria-label','شهادة '+c.ar)
