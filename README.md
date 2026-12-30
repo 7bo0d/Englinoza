@@ -2,7 +2,7 @@
 
 Englinoza is a free website for Arabic speakers who are learning English. It runs in the browser, needs no sign-up, and saves progress on the device.
 
-[Play now](https://wordhopen.netlify.app/)
+[Play now](https://englinoza.netlify.app/)
 
 ## What is inside
 
@@ -237,3 +237,7 @@ The regression suite checks bounded JSON input, cross-site writes, score and ide
 Core pages and vocabulary are cached for offline use. The exam question bank and recordings load on demand; playback releases object URLs and bounds the in-memory and offline media caches. Some media needs a connection again if its cached copy is evicted. Audio selection keeps the US female preference at 0.8 speed; available voices vary with the browser.
 
 AdSense remains restricted to standalone story pages and the publisher verification marker/ads.txt. Before monetizing, use the AdSense dashboard to confirm site approval, appropriate ad placements and consent messaging. For visitors in the EEA, UK and Switzerland, follow [Google's certified CMP requirements](https://support.google.com/adsense/answer/13554116) and configure applicable privacy messages using Privacy & messaging. Confirm consent behavior from the actual region. Do not encourage ad clicks or add ads to quizzes, navigation, sensitive progress or empty screens. Code checks alone cannot guarantee policy approval.
+
+## Player data compatibility
+
+The public Englinoza link redirects to the original game origin to preserve browser saves, installed apps and offline data. Keep the existing storage keys, cloud stores and legacy backup importer when updating the app.
