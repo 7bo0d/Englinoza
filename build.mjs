@@ -17,7 +17,7 @@ const put=(file,str)=>writeFileSync(out+'/'+file,str)
 // Generate only into dist, keeping source files and Git clean.
 for(const [,url] of read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)){
  const {hostname,pathname}=new URL(url),file=pathname.slice(1)+'index.html'
- if(!existsSync(out+'/'+file)||hostname!=='wordhopen.netlify.app')throw Error('Check '+file)
+ if(!existsSync(out+'/'+file)||hostname!=='englinoza.netlify.app')throw Error('Check '+file)
  if(pathname.startsWith('/reading/')&&pathname!=='/reading/'){
   const html=read(file)
   if(!html.includes(script))put(file,html.replace('</head>',script+'\n</head>'))
@@ -63,6 +63,8 @@ if(sorted.faults.length)throw Error('Check the word types:\n'+sorted.faults.join
 put('kinds.json',JSON.stringify(sorted.data))
 put('dictionary.js',compile('window.whWords=api=>{const {$,lab,page,action,narrator,plus,drill,data,codes,cards,kinds,mistakes,games,inflect,examplesFor,originalSizes,go,day,shuffle,params}=api\n'+read('dictionary.js')+'\n}',5441))
 put('read.js',compile(linked(read('read.js')),5062))
+// Receives progress from the first address of the site. It runs without the game, which would start a new player.
+put('move.js',compile(read('keep.js')+'\n;'+read('cloud.js')+'\n;'+read('move.js'),5503))
 unlinkSync(out+'/keep.js')
 unlinkSync(out+'/cloud.js')
 unlinkSync(out+'/voice.js')
@@ -91,7 +93,7 @@ for(const file of readdirSync(out,{recursive:true}).filter(f=>f.endsWith('.html'
  html=html.replace(/<script src="\/(words|exam|dictionary|play)\.js"><\/script>/g,'').replace('</head>',(html.match(/<script src="\/(words|exam|dictionary|play)\.js"><\/script>/g)||[]).join('').replaceAll('<script src=', '<script defer src=')+'</head>')
  html=html.replace('<meta charset="utf-8">','<meta charset="utf-8">'+english).replace('<button id="night"',languageButton+'<button id="night"')
  if(/^(profile|stats|player)\//.test(file)&&!html.includes('name="robots"'))html=html.replace('</head>','<meta name="robots" content="noindex"></head>')
- if(file==='index.html'&&!html.includes('property="og:title"'))html=html.replace('</head>','<meta property="og:title" content="Englinoza — Learn English"><meta property="og:description" content="5,000 words, English practice and free lessons"><meta property="og:type" content="website"><meta property="og:url" content="https://wordhopen.netlify.app/"><meta property="og:image" content="https://wordhopen.netlify.app/512.png"></head>')
+ if(file==='index.html'&&!html.includes('property="og:title"'))html=html.replace('</head>','<meta property="og:title" content="Englinoza — Learn English"><meta property="og:description" content="5,000 words, English practice and free lessons"><meta property="og:type" content="website"><meta property="og:url" content="https://englinoza.netlify.app/"><meta property="og:image" content="https://englinoza.netlify.app/512.png"></head>')
  if(/<main\b/.test(html)){
   html=html.replace(/<main\b/,'<main id="mainContent" tabindex="-1"')
   html=html.replace(/<body[^>]*>/i,'$&<a class="skipContent" href="#mainContent" translate="no">انتقل إلى المحتوى / Skip to content</a>')

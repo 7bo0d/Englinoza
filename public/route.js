@@ -36,6 +36,7 @@ function visit(){
   const review=cards.due().length
   if(review)$('cardsNow').textContent=review+' للمراجعة اليوم'
   $('homeQuests').append(plus.questBox())
+  try{$('oldHome').hidden=!!localStorage.whMoved}catch{}
   break
  }
  case 'play':{
@@ -111,6 +112,7 @@ window.addEventListener('wh-synced',()=>{
 // Another open tab saved progress: adopt it here so this tab's next save does not undo it.
 window.addEventListener('storage',e=>{
  if(!e.newValue)return
+ if(e.key==='whMoved')return location.reload()
  try{
   const other=JSON.parse(e.newValue)
   if(e.key==='wordhop'){

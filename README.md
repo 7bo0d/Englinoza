@@ -225,14 +225,28 @@ GitHub Actions runs these checks for every push to main and pull request. Netlif
 
 The regression suite checks bounded JSON input, cross-site writes, score and identity validation, concurrent quest counters and best test results, vocabulary uniqueness and contextual examples, translated UI, question-bank assets, early dark mode, indexing directives and where the AdSense script can load. To test locally in a browser, serve dist from localhost and verify both languages, keyboard navigation, offline play after the first visit, an answered word, a writing exercise, and an exam recording. Production functions require the original site's Netlify Blobs stores; never test by deleting or replacing an existing player's records.
 
-### The name
+### The name and the old address
 
-The site was called WordHop before it became Englinoza. The old name stays in places that players never see, because changing them would lose data:
+The site was called WordHop, at `wordhopen.netlify.app`, before it became Englinoza at `englinoza.netlify.app`. The old name stays in places that players never see, because changing them would lose data:
 
 - the browser storage keys (`wordhop`, `wordhopTest`) and the `wordhop-keep` database
 - `wordhop` as an accepted `app` value in backup files, so old files still open
 - the Netlify Blobs stores (`wordhop-saves-v1`, `wordhop-players-v1` and the others) and the `wordhop-contact` form
-- the address `wordhopen.netlify.app`. Browsers keep progress per address, so a player from before the new name who has no cloud saving and no backup file finds their progress only there.
+
+Browsers keep progress per address, so progress from the old address does not appear at the new one by itself. The folder `old-address/` is a small separate site for `wordhopen.netlify.app`. It reads the saved progress in the player's own browser and carries it to `/move/` on the main site, which adds it to what is already there. It works like this:
+
+- Nothing is deleted at the old address, and a second visit adds only what is new. The rules are in `public/move.js` and `tests/move.mjs`.
+- The progress travels in the part of the address after `#`, which browsers do not send to a server, and `/move/` removes it from the address bar at once.
+- `/move/` accepts progress only from `wordhopen.netlify.app`. Keep that Netlify name registered: whoever owns it can read the progress that players saved there and send progress to this site.
+- Visitors without old progress go straight to the same page at the new address.
+
+To publish the old address:
+
+1. Open [Netlify Drop](https://app.netlify.com/drop) and drop the folder `old-address`. This creates a second site, next to the main one.
+2. In the settings of that second site, change its name to `wordhopen`.
+3. Publish the main site as usual, so that `/move/` is online. Then open `https://wordhopen.netlify.app/` in a browser that has old progress.
+
+The folder has no build step. Drop it again on the same site only when its files change.
 
 ### Security and privacy limitations
 
@@ -246,7 +260,3 @@ The site was called WordHop before it became Englinoza. The old name stays in pl
 Core pages and vocabulary are cached for offline use. The exam question bank and recordings load on demand; playback releases object URLs and bounds the in-memory and offline media caches. Some media needs a connection again if its cached copy is evicted. Audio selection keeps the US female preference at 0.8 speed; available voices vary with the browser.
 
 AdSense remains restricted to standalone story pages and the publisher verification marker/ads.txt. Before monetizing, use the AdSense dashboard to confirm site approval, appropriate ad placements and consent messaging. For visitors in the EEA, UK and Switzerland, follow [Google's certified CMP requirements](https://support.google.com/adsense/answer/13554116) and configure applicable privacy messages using Privacy & messaging. Confirm consent behavior from the actual region. Do not encourage ad clicks or add ads to quizzes, navigation, sensitive progress or empty screens. Code checks alone cannot guarantee policy approval.
-
-## Player data compatibility
-
-The public Englinoza link redirects to the original game origin to preserve browser saves, installed apps and offline data. Keep the existing storage keys, cloud stores and legacy backup importer when updating the app.

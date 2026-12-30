@@ -7,7 +7,7 @@ import player from '../netlify/functions/player.mjs'
 import profile from '../netlify/functions/profile.mjs'
 import vault from '../netlify/functions/vault.mjs'
 import {alias,keyOf} from '../netlify/shared/alias.mjs'
-const base='https://wordhopen.netlify.app'
+const base='https://englinoza.netlify.app'
 const token='12345678-1234-1234-1234-123456789abc'
 const req=(body,headers={},path='/?level=A1')=>new Request(base+path,{method:'POST',headers:{'Content-Type':'application/json',...headers},body})
 const body=o=>JSON.stringify(o)

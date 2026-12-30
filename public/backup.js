@@ -19,6 +19,7 @@ const backup=(()=>{
     keep.check(body.data);replace(body.data,'ملف بتاريخ '+when(Number(body.at)||0))
    }catch{plus.toast('الملف غير صالح أو تالف')}
   }
+  action('نقل التقدّم من رابط WordHop القديم',()=>go('/move/'),'',host)
   action('رجوع لملفي',()=>go('/profile/'),'muted')
   await keep.mirror()
   const rows=await keep.list().catch(()=>[])

@@ -126,7 +126,7 @@ const cloud=(()=>{
   const old=fields.concat(meta).map(k=>[k,localStorage.getItem(k)])
   try{
    for(const k of fields)if(state[k]==null)k==='whPlus'?localStorage.setItem(k,'{}'):localStorage.removeItem(k);else localStorage.setItem(k,json(state[k]))
-   localStorage.setItem(meta,json(m))
+   if(m)localStorage.setItem(meta,json(m));else localStorage.removeItem(meta)
   }catch(err){
    for(const [k,v] of old)if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)
    throw err
@@ -287,5 +287,5 @@ const cloud=(()=>{
   }
   add('a','رجوع لملفي').href='/profile/'
  }
- return {boot,dirty,panel,mergePlus,listen:fn=>{live=fn}}
+ return {boot,dirty,panel,mergePlus,merge,install,lock,listen:fn=>{live=fn}}
 })()

@@ -1,0 +1,24 @@
+// The page that brings progress from the first address of the site. Arabic == English, one per line.
+نقل التقدّم من رابط WordHop القديم == Move progress from the old WordHop address
+نقل تقدّمي من WordHop == Move my progress from WordHop
+نقل التقدّم | Englinoza == Move progress | Englinoza
+نقل التقدّم == Move progress
+لم يكتمل النقل == The move did not finish
+تقدّمك القديم باقٍ في مكانه، ولم يتغيّر شيء هنا. == Your old progress is still in its place, and nothing changed here.
+ارجع إلى الرابط القديم ونزّل ملف النسخة الاحتياطية، ثم استرجعه من صفحة حفظ البيانات. == Go back to the old address and download the backup file, then restore it on the Save data page.
+افتح الرابط القديم == Open the old address
+صفحة حفظ البيانات == Save data page
+انتقل تقدّمك == Your progress has moved
+أضفنا تقدّمك القديم إلى تقدّمك هنا، ولم يُحذف شيء من الاثنين. == We added your old progress to your progress here, and nothing was deleted from either.
+كل شيء مثل ما تركته. == Everything is as you left it.
+أيام اللعب == Days played
+كمّل اللعب == Keep playing
+فعّل الحفظ السحابي حتى يبقى تقدّمك وياك على أي رابط وأي جهاز. == Turn on cloud saving to keep your progress at any address and on any device.
+لم نجد تقدّماً قديماً == We found no old progress
+هذا المتصفح لا يحتوي على تقدّم محفوظ من الرابط القديم. جرّب من الجهاز والمتصفح اللذين كنت تلعب بهما، أو افتح أيقونة اللعبة القديمة. == This browser has no saved progress from the old address. Try the device and browser you used to play on, or open the old game icon.
+الرجوع إلى اللعبة == Back to the game
+نقل تقدّمك من WordHop == Move your progress from WordHop
+صار اسم الموقع Englinoza وتغيّر رابطه، والمتصفح يحفظ التقدّم لكل رابط وحده. == The site is now called Englinoza and has a new address, and browsers save progress separately for each address.
+افتح النقل من نفس الجهاز ونفس المتصفح الذي كنت تلعب به. ننقل نجومك وجولاتك وأخطاءك وشهاداتك، ونضيفها إلى تقدّمك هنا. == Start the move on the same device and in the same browser you used to play in. We bring your stars, rounds, mistakes and certificates and add them to your progress here.
+انقل تقدّمي == Move my progress
+تقدّمك القديم لا يُحذف من مكانه. == Your old progress is not deleted from its place.

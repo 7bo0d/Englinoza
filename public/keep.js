@@ -3,7 +3,7 @@
 // The keys start with wordhop, the site's first name. Renaming them would hide everybody's progress.
 const keep=(()=>{
  const core=['wordhop','whLog','whPlus']
- const keys=[...core,'wordhopTest','whRead1','whVoice','whNight','whLang','whVault1']
+ const keys=[...core,'wordhopTest','whRead1','whVoice','whNight','whLang','whVault1','whMoved']
  const table='copies',days=7
  let timer,db,last='',asked=false,at=0
  const parse=text=>{try{return JSON.parse(text)}catch{return undefined}}
@@ -108,5 +108,7 @@ const keep=(()=>{
   const names=await tx('readonly',s=>s.getAllKeys()),rows=await tx('readonly',s=>s.getAll())
   return names.map((id,i)=>({id,...rows[i]})).filter(r=>r.id.startsWith('day-')).sort((a,b)=>b.at-a.at)
  }
- return {ready,touch,mirror,archive,alarm,current,check,put,list,savedAt:()=>at}
+ // The progress that came from the old address, so a second visit adds only what is new.
+ const note=(id,data)=>tx('readwrite',s=>s.put({at:Date.now(),data},id)),find=id=>tx('readonly',s=>s.get(id))
+ return {ready,touch,mirror,archive,alarm,current,check,put,list,note,find,savedAt:()=>at}
 })()
