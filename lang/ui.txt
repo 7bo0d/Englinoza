@@ -148,7 +148,7 @@
 راجع كلمة {} في قصة == See the word {} in the story
 اقرأ قصة {} == Read the story {}
 شارك نتيجتك وتحدَّ صديقاً == Share your result and challenge a friend
-نتيجتي {}/10 في تحدّي WordHop اليوم • {}، شكد تتوقّع تجيب؟ == My score is {}/10 in today's WordHop challenge • {}. How many can you get?
+نتيجتي {}/10 في تحدّي Englinoza اليوم • {}، شكد تتوقّع تجيب؟ == My score is {}/10 in today's Englinoza challenge • {}. How many can you get?
 تم نسخ النتيجة ورابط التحدّي == Your result and the challenge link are copied
 انسخ رابط التحدّي == Copy the challenge link
 
@@ -374,7 +374,7 @@
 أنواع أسئلة تدرّبت عليها ٣ مرات == Question types practised 3 times
 اختبارات تجريبية مكتملة == Practice tests finished
 اختباران بتقدير ١٣٠ فأكثر == Two tests estimated at 130 or more
-برنامج WordHop الكامل == Full WordHop programme
+برنامج Englinoza الكامل == Full Englinoza programme
 شهادات مكتملة == Certificates earned
 شهادة جديدة == New certificate
 عرض الشهادة == View the certificate

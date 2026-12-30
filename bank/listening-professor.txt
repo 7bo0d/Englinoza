@@ -1,4 +1,4 @@
-// Interactive Listening with a professor. Written for WordHop.
+// Interactive Listening with a professor. Written for Englinoza.
 // # voice|Arabic scene == English scene, then the scenario that is read aloud.
 // - start of a sentence > model ending > ideas that must appear (a|b means either one)
 // @ what the partner says (empty when you start)   = best reply   r/s/p/f/x weaker replies, coded as in the task

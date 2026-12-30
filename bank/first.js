@@ -1,4 +1,4 @@
-// Exam material used only on /det/. Every text, question and answer was written for WordHop.
+// Exam material used only on /det/. Every text, question and answer was written for Englinoza.
 // Levels run from 1 (A2) to 4 (C1–C2).
 const bankX=(()=>{
  const base={

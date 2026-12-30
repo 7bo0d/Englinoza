@@ -1,4 +1,4 @@
-// Interactive Reading, expository passages. Written for WordHop.
+// Interactive Reading, expository passages. Written for Englinoza.
 // # level|working title, then three paragraphs. {right/wrong/wrong/wrong} is a gap, {gap} is the missing sentence.
 // + sentences for the gap   ? question = words to highlight   ! main idea   * title   (the first option is right)
 

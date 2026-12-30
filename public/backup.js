@@ -34,7 +34,7 @@ const backup=(()=>{
  function save(){
   const data=keep.current();delete data.whVault1
   const url=URL.createObjectURL(new Blob([JSON.stringify({app:'wordhop',v:1,at:Date.now(),data})],{type:'application/json'}))
-  const a=document.createElement('a');a.href=url;a.download='wordhop-backup-'+dateLabel(day())+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
+  const a=document.createElement('a');a.href=url;a.download='englinoza-backup-'+dateLabel(day())+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
   plus.toast('احتفظ بالملف في مكان خاص، فهو يفتح تقدّمك كاملاً')
  }
  return {show}

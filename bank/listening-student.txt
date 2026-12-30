@@ -1,4 +1,4 @@
-// Interactive Listening between two students. Written for WordHop. Same format as listening-professor.txt.
+// Interactive Listening between two students. Written for Englinoza. Same format as listening-professor.txt.
 
 # f|تنظّم مجموعة دراسة قبل الامتحانات. == You want to start a study group before the exams.
 The exam in microbiology is in three weeks, and you find it hard to study alone. You would like to start a small study group. Your classmate Priya got the best mark in the last test, so you want to invite her first. You meet her on the way to the bus stop.

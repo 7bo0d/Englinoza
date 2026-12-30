@@ -14,7 +14,7 @@ const awards=(()=>{
    {key:'exam130',ar:'برنامج الاستعداد للاختبار',en:'English Test Preparation Programme',sub:'Independent practice course • target 130',link:'/det/',steps:[['أنواع أسئلة تدرّبت عليها ٣ مرات',det.trained(3),det.total],['اختبارات تجريبية مكتملة',Math.min(3,tests.length),3],['اختباران بتقدير ١٣٠ فأكثر',tests.slice(0,2).filter(m=>m.score>=130).length,2]],facts:()=>[['Practice tests',String(tests.length)],['Best estimate',String(tests[0]?.score||0)],['Task types',String(det.total)]]}
   ]
   const all=[...levels,...rest]
-  all.push({key:'program',ar:'برنامج WordHop الكامل',en:'WordHop Complete Programme',sub:'All levels, grammar and test preparation',link:'/certificates/',steps:[['شهادات مكتملة',all.filter(c=>p.certs[c.key]).length,all.length]],facts:()=>[['Certificates',String(all.length)],['Vocabulary',bank.flat().length+' words'],['Range','A1 – C2']]})
+  all.push({key:'program',ar:'برنامج Englinoza الكامل',en:'Englinoza Complete Programme',sub:'All levels, grammar and test preparation',link:'/certificates/',steps:[['شهادات مكتملة',all.filter(c=>p.certs[c.key]).length,all.length]],facts:()=>[['Certificates',String(all.length)],['Vocabulary',bank.flat().length+' words'],['Range','A1 – C2']]})
   return all.map(c=>({...c,steps:c.steps.map(([t,n,goal])=>[t,Math.min(n,goal),goal]),got:p.certs[c.key]}))
  }
  const complete=c=>c.steps.every(([,n,goal])=>n>=goal)
@@ -22,7 +22,7 @@ const awards=(()=>{
  function settle(){
   const fresh=[]
   for(let k=0;k<2;k++)for(const c of list())if(!c.got&&complete(c)){
-   plus.edit(p=>{p.certs[c.key]={at:day(),id:'WH-'+c.key.slice(0,4).toUpperCase()+'-'+crypto.randomUUID().slice(0,8).toUpperCase(),facts:c.facts()}})
+   plus.edit(p=>{p.certs[c.key]={at:day(),id:'EN-'+c.key.slice(0,4).toUpperCase()+'-'+crypto.randomUUID().slice(0,8).toUpperCase(),facts:c.facts()}})
    plus.gain(100,'شهادة جديدة');fresh.push(c.key)
   }
   if(fresh.length)players.sync()
@@ -89,7 +89,7 @@ const awards=(()=>{
   canvas.setAttribute('aria-label','شهادة '+c.ar)
   input.value=plus.read().me.name||''
   const down=action('تحميل الشهادة PNG',()=>canvas.toBlob(blob=>{
-   const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download='WordHop-'+c.key+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
+   const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download='Englinoza-'+c.key+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
   }),'primary')
   const draw=()=>{down.disabled=!input.value.trim();paint(canvas,c,plus.clean(input.value).trim())}
   input.oninput=()=>{plus.edit(p=>{p.me.name=plus.clean(input.value).slice(0,40)});draw()}
@@ -111,7 +111,7 @@ const awards=(()=>{
    x.restore()
   }
   const line=(t,px,y,font,color,max=1560,space='0px',dir='ltr')=>{x.font=font;x.fillStyle=color;x.textAlign='center';x.direction=dir;try{x.letterSpacing=space}catch{}x.fillText(t,px,y,max);try{x.letterSpacing='0px'}catch{}}
-  line('WORDHOP',W/2,206,'700 44px '+serif,navy,900,'14px')
+  line('ENGLINOZA',W/2,206,'700 44px '+serif,navy,900,'14px')
   x.fillStyle=gold;x.fillRect(W/2-70,232,140,3)
   line('Certificate of Completion',W/2,340,'400 92px '+serif,navy)
   line('شهادة إتمام',W/2,414,'700 46px '+arab,gold,900,'0px','rtl')
@@ -131,7 +131,7 @@ const awards=(()=>{
   x.save();x.translate(W/2,1188)
   x.fillStyle=gold;x.beginPath();for(let k=0;k<72;k++){const r=k%2?80:90,a=k*Math.PI/36;x.lineTo(Math.cos(a)*r,Math.sin(a)*r)}x.fill()
   x.fillStyle=navy;x.beginPath();x.arc(0,0,68,0,7);x.fill();x.strokeStyle='#f1dca6';x.lineWidth=2;x.beginPath();x.arc(0,0,59,0,7);x.stroke()
-  line('WH',0,6,'700 44px '+serif,'#f6e6bd');line('COMPLETED',0,32,'700 13px '+serif,'#f6e6bd',100,'2px')
+  line('EN',0,6,'700 44px '+serif,'#f6e6bd');line('COMPLETED',0,32,'700 13px '+serif,'#f6e6bd',100,'2px')
   x.restore()
   line('Training completion award. Not an accredited language qualification and not affiliated with any test provider.',W/2,1303,'400 22px '+serif,'#7a8398')
  }

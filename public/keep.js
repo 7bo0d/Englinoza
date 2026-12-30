@@ -1,5 +1,6 @@
 // localStorage is the instant copy and is written on every answer. IndexedDB holds a mirror and
 // one snapshot per day, so missing or damaged progress is rebuilt before the page starts.
+// The keys start with wordhop, the site's first name. Renaming them would hide everybody's progress.
 const keep=(()=>{
  const core=['wordhop','whLog','whPlus']
  const keys=[...core,'wordhopTest','whRead1','whVoice','whNight','whLang','whVault1']

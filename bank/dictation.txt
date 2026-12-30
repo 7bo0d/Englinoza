@@ -1,4 +1,4 @@
-// Listen and Type. sentence|level 1-4. Written for WordHop.
+// Listen and Type. sentence|level 1-4. Written for Englinoza.
 The soup is on the stove.|1
 My sister doesn't like cold weather.|1
 Where did you put my blue jacket?|1

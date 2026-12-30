@@ -317,3 +317,9 @@ html[dir=ltr] .choices.one button[dir=auto]{text-align:start}
 .flash b{font:800 clamp(28px,7vw,44px)/1.35 Tajawal,Arial,sans-serif}.flash .back{font-size:27px;color:var(--brand)}.flash small{font:500 17px/1.6 Arial;color:var(--sub)}.flash.open{border-color:var(--brand);cursor:default}
 @media(max-width:680px){.types a,.topicCards a{padding:12px}.types b,.topicCards b{font-size:16.5px}.types span,.topicCards span{font-size:14px}.wordRow{gap:6px}.wordRow .kind{font-size:12.5px;padding:1px 7px}.pairWord small{font-size:15px}.tableWrap td,.tableWrap th{padding:8px 4px}.tableWrap td:first-child,.tableWrap th:first-child{padding-inline-start:9px}.tableWrap th{white-space:normal;font-size:13px}.tableWrap td{font-size:14.5px}.tableWrap .pairWord b{font-size:15.5px}.tableWrap .pairWord small{font-size:13.5px}.tableWrap .hearOne{padding:6px 4px}.cells{grid-template-columns:repeat(2,minmax(0,1fr))}.cell{padding:9px 10px;overflow-wrap:normal}.cell .pairWord b{font-size:17px}}
 .crumb{flex-wrap:wrap}
+
+/* Room for the name in the header: words without icons on tablets and small laptops, tighter on phones. */
+@media(min-width:921px) and (max-width:1270px){.mainNav a>svg{display:none}}
+@media(min-width:921px) and (max-width:990px){.mainNav a{padding-inline:5px}}
+@media(max-width:435px){.identity{font-size:17px;gap:4px;letter-spacing:-1px}.identity img{width:30px;height:30px}.status{gap:2px}}
+@media(max-width:335px){.status{gap:1px}.status>*{font-size:12px}#night,#person{padding:5px}.mainNav a{font-size:11.5px;padding-inline:2px}}

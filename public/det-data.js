@@ -1,4 +1,4 @@
-// Practice material for the exam section. All texts were written for WordHop.
+// Practice material for the exam section. All texts were written for Englinoza.
 // Words and sentences that other pages also use (games and the mistakes list). The rest of the exam
 // material is in exam-data.js, which only /det/ loads.
 const detData={

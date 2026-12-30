@@ -1,4 +1,4 @@
-// Interactive Reading, narrative passages. Written for WordHop. Same format as reading-facts.txt.
+// Interactive Reading, narrative passages. Written for Englinoza. Same format as reading-facts.txt.
 
 # 2|The clock that ran backwards
 Mr Salim had repaired clocks for forty years, but he had never seen one like this. The young woman put it on the table and {explained/ordered/invited/hoped} the problem: the hands moved backwards. It had {belonged/happened/listened/travelled} to her grandfather, and she did not want to {lose/teach/meet/spend} it. “Can you make it normal?” she asked.

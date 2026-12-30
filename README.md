@@ -1,6 +1,6 @@
-# WordHop
+# Englinoza
 
-WordHop is a free website for Arabic speakers who are learning English. It runs in the browser, needs no sign-up, and saves progress on the device.
+Englinoza is a free website for Arabic speakers who are learning English. It runs in the browser, needs no sign-up, and saves progress on the device.
 
 [Play now](https://wordhopen.netlify.app/)
 
@@ -64,7 +64,7 @@ The question bank holds:
 
 Scores are practice estimates and do not guarantee an official result. Writing and speaking are marked by simple rules in the browser, which cannot judge meaning or pronunciation the way an examiner does.
 
-WordHop is independent and is not affiliated with or endorsed by Duolingo. The questions were written for this project.
+Englinoza is independent and is not affiliated with or endorsed by Duolingo. The questions were written for this project.
 
 ## Run it locally
 
@@ -225,12 +225,20 @@ GitHub Actions runs these checks for every push to main and pull request. Netlif
 
 The regression suite checks bounded JSON input, cross-site writes, score and identity validation, concurrent quest counters and best test results, vocabulary uniqueness and contextual examples, translated UI, question-bank assets, early dark mode, indexing directives and where the AdSense script can load. To test locally in a browser, serve dist from localhost and verify both languages, keyboard navigation, offline play after the first visit, an answered word, a writing exercise, and an exam recording. Production functions require the original site's Netlify Blobs stores; never test by deleting or replacing an existing player's records.
 
+### The name
+
+The site was called WordHop before it became Englinoza. The old name stays in places that players never see, because changing them would lose data:
+
+- the browser storage keys (`wordhop`, `wordhopTest`), the `wordhop-keep` database and the `app` field of backup files
+- the Netlify Blobs stores (`wordhop-saves-v1`, `wordhop-players-v1` and the others) and the `wordhop-contact` form
+- the address `wordhopen.netlify.app`. Browsers keep progress per address, so a player without cloud saving or a backup file would start from zero on a new one. If the address changes, also update `build.mjs`, `tests/api.mjs`, `public/sitemap.xml`, `public/robots.txt`, this file and the canonical link of every page.
+
 ### Security and privacy limitations
 
 - Device-link codes unlock encrypted progress and must stay private. The public nickname is not a login credential. Existing local and cloud saves remain compatible.
 - The voluntary leaderboards accept client-reported scores. Their validation limits malformed and oversized reports but cannot prove that a player actually answered a question. A competitive leaderboard would require server-issued, replay-resistant question sessions and server-side scoring. Do not treat this leaderboard as an exam or prize system.
 - Avoid simultaneous edits to the same active test/round on different devices. Independent counters and records merge, but active question state belongs to the device answering it. Best-effort browser backups do not replace an exported copy of important progress.
-- Exam scores and CEFR placement are practice estimates. WordHop is independent of Duolingo and does not grant official exam results. Automatic speech recognition is approximate and depends on the browser and device.
+- Exam scores and CEFR placement are practice estimates. Englinoza is independent of Duolingo and does not grant official exam results. Automatic speech recognition is approximate and depends on the browser and device.
 
 ### Performance and monetization
 
