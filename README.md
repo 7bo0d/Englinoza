@@ -2,7 +2,7 @@
 
 Englinoza is a free website for Arabic speakers who are learning English. It runs in the browser, needs no sign-up, and saves progress on the device.
 
-[Play now](https://wordhopen.netlify.app/)
+[Play now](https://englinoza.netlify.app/)
 
 ## What is inside
 
@@ -229,9 +229,10 @@ The regression suite checks bounded JSON input, cross-site writes, score and ide
 
 The site was called WordHop before it became Englinoza. The old name stays in places that players never see, because changing them would lose data:
 
-- the browser storage keys (`wordhop`, `wordhopTest`), the `wordhop-keep` database and the `app` field of backup files
+- the browser storage keys (`wordhop`, `wordhopTest`) and the `wordhop-keep` database
+- `wordhop` as an accepted `app` value in backup files, so old files still open
 - the Netlify Blobs stores (`wordhop-saves-v1`, `wordhop-players-v1` and the others) and the `wordhop-contact` form
-- the address `wordhopen.netlify.app`. Browsers keep progress per address, so a player without cloud saving or a backup file would start from zero on a new one. If the address changes, also update `build.mjs`, `tests/api.mjs`, `public/sitemap.xml`, `public/robots.txt`, this file and the canonical link of every page.
+- the address `wordhopen.netlify.app`. Browsers keep progress per address, so a player from before the new name who has no cloud saving and no backup file finds their progress only there.
 
 ### Security and privacy limitations
 
@@ -245,3 +246,7 @@ The site was called WordHop before it became Englinoza. The old name stays in pl
 Core pages and vocabulary are cached for offline use. The exam question bank and recordings load on demand; playback releases object URLs and bounds the in-memory and offline media caches. Some media needs a connection again if its cached copy is evicted. Audio selection keeps the US female preference at 0.8 speed; available voices vary with the browser.
 
 AdSense remains restricted to standalone story pages and the publisher verification marker/ads.txt. Before monetizing, use the AdSense dashboard to confirm site approval, appropriate ad placements and consent messaging. For visitors in the EEA, UK and Switzerland, follow [Google's certified CMP requirements](https://support.google.com/adsense/answer/13554116) and configure applicable privacy messages using Privacy & messaging. Confirm consent behavior from the actual region. Do not encourage ad clicks or add ads to quizzes, navigation, sensitive progress or empty screens. Code checks alone cannot guarantee policy approval.
+
+## Player data compatibility
+
+The public Englinoza link redirects to the original game origin to preserve browser saves, installed apps and offline data. Keep the existing storage keys, cloud stores and legacy backup importer when updating the app.

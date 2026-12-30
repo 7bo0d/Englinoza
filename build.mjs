@@ -72,6 +72,7 @@ const {data,faults}=pack()
 if(faults.length)throw Error('Check the dictionaries:\n'+faults.join('\n'))
 put('en.js',transformSync('(()=>{const DATA='+JSON.stringify(data)+'\n'+engine()+'\n})()',{minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code)
 let sw=read('sw.js').replace('2026-12-r5','2026-12-r17').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js','/words.js','/dictionary.js','/kinds.json'")
+if(!sw.includes('2026-12-r17')||!sw.includes('/kinds.json'))throw Error('The version or file list in sw.js changed, so players would keep the old offline copy')
 put('sw.js',transformSync(sw,{minify:true,target:'es2020'}).code)
 const css=str=>transformSync(str,{loader:'css',minify:true,legalComments:'none'}).code
 for(const f of ['read.css','style.css'])put(f,css(read(f)))

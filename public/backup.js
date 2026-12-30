@@ -15,7 +15,7 @@ const backup=(()=>{
    const file=input.files[0];input.value='';if(!file)return
    try{
     if(file.size>3e6)throw Error('size')
-    const body=JSON.parse(await file.text());if(body.app!=='wordhop')throw Error('app')
+    const body=JSON.parse(await file.text());if(!['wordhop','englinoza'].includes(body.app))throw Error('app')
     keep.check(body.data);replace(body.data,'ملف بتاريخ '+when(Number(body.at)||0))
    }catch{plus.toast('الملف غير صالح أو تالف')}
   }
@@ -33,7 +33,7 @@ const backup=(()=>{
  }
  function save(){
   const data=keep.current();delete data.whVault1
-  const url=URL.createObjectURL(new Blob([JSON.stringify({app:'wordhop',v:1,at:Date.now(),data})],{type:'application/json'}))
+  const url=URL.createObjectURL(new Blob([JSON.stringify({app:'englinoza',v:1,at:Date.now(),data})],{type:'application/json'}))
   const a=document.createElement('a');a.href=url;a.download='englinoza-backup-'+dateLabel(day())+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
   plus.toast('احتفظ بالملف في مكان خاص، فهو يفتح تقدّمك كاملاً')
  }
