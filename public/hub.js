@@ -52,6 +52,14 @@ const appView=window.matchMedia('(display-mode: standalone)')
 let installed=!!navigator.standalone||appView.matches
 function installState(){
  for(const btn of document.querySelectorAll('[data-install]')){
+   if($('installed')&&!$('installSteps')){
+     const guide=document.createElement('section')
+     guide.id='installSteps'
+     guide.innerHTML='<h2>طريقة تثبيت اللعبة</h2>'+installSteps()
+     btn.before(guide)
+   }
+   if($('installSteps'))$('installSteps').hidden=installed
+   if($('installed')&&installed)$('installed').textContent='اللعبة مثبّتة على جهازك.'
    btn.hidden=installed
    btn.onclick=installGame
  }
@@ -68,14 +76,17 @@ window.addEventListener('appinstalled',()=>{
  installed=true;installRequest=null;installState()
  if($('installHelp')&&$('lab').open)$('lab').close()
 })
-function installHelp(){
+function installSteps(){
  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)
  const android=/Android/i.test(navigator.userAgent)
  const instructions=ios
  ?['افتح اللعبة في <bdi>Safari</bdi> واضغط زر المشاركة، أو افتح قائمة الصفحة ثم اختَر «مشاركة».','مرّر للأسفل واختَر «إضافة إلى الشاشة الرئيسية» <bdi>(Add to Home Screen)</bdi>.','فعّل «فتح كتطبيق ويب» إذا ظهر، ثم اضغط «إضافة».']
  :android?['افتح الرابط في <bdi>Chrome</bdi> واضغط القائمة ⋮.','اختَر «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».','اضغط «إضافة» أو «تثبيت» للتأكيد.']
  :['افتح الرابط في <bdi>Chrome</bdi> أو <bdi>Edge</bdi>.','ابحث عن رمز تثبيت التطبيق بشريط العنوان أو خيار التثبيت بقائمة المتصفح.','إذا ما ظهر الخيار، تقدر تحفظ الرابط بالمفضّلة.']
- page('إضافة إلى الشاشة الرئيسية','<div id="installHelp"><img src="/apple.png" width="68" height="68" alt="Englinoza"><p dir="ltr">Add to Home Screen</p><ol>'+instructions.map(t=>'<li>'+t+'</li>').join('')+'</ol></div>')
+ return '<ol style="text-align:start;line-height:1.75;padding-inline-start:1.6em">'+instructions.map(t=>'<li>'+t+'</li>').join('')+'</ol>'
+}
+function installHelp(){
+ page('إضافة إلى الشاشة الرئيسية','<div id="installHelp"><img src="/apple.png" width="68" height="68" alt="Englinoza"><p dir="ltr">Add to Home Screen</p>'+installSteps()+'</div>')
 }
 async function installGame(){
  if(installed)return
@@ -93,6 +104,5 @@ function initHeader(){
  installState()
  setupTheme()
  persistLog()
- if($('installed')&&installed)$('installed').textContent='اللعبة مثبّتة على جهازك.'
  if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{})
 }
