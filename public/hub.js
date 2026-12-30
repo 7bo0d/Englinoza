@@ -55,7 +55,7 @@ function installState(){
    if($('installed')&&!$('installSteps')){
      const guide=document.createElement('section')
      guide.id='installSteps'
-     guide.innerHTML='<h2>طريقة تثبيت اللعبة</h2>'+installSteps()
+     guide.innerHTML='<h2>تثبيت اللعبة</h2>'+installSteps()
      btn.before(guide)
    }
    if($('installSteps'))$('installSteps').hidden=installed
