@@ -52,14 +52,15 @@ const keep=(()=>{
   el.textContent='المتصفح يمنع حفظ تقدّمك. أوقف وضع التصفّح الخاص أو اسمح بتخزين بيانات الموقع.'
   document.body.append(el)
  }
- async function recover(){
+ async function recover(canRestore){
+  const initial=current()
   const lost=core.filter(k=>local(k)===null),broken=keys.filter(k=>{const v=local(k);return v!==null&&parse(v)===undefined})
   if(!lost.length&&!broken.length)return
   const copy=await tx('readonly',s=>s.get('latest'))
-  if(!copy)return
+  if(!copy||!canRestore())return
   const all=lost.includes('wordhop')&&lost.includes('whLog')
   let count=0
-  for(const k of keys)if(copy.data[k]!=null&&parse(copy.data[k])!==undefined&&(broken.includes(k)||lost.includes(k)||all&&local(k)===null)){
+  for(const k of keys)if(local(k)===(initial[k]??null)&&copy.data[k]!=null&&parse(copy.data[k])!==undefined&&(broken.includes(k)||lost.includes(k)||all&&local(k)===null)){
    localStorage.setItem(k,copy.data[k]);count++
   }
   return count
@@ -69,8 +70,9 @@ const keep=(()=>{
   const intact=core.every(k=>local(k)!==null)&&keys.every(k=>local(k)===null||parse(local(k))!==undefined)
   const go=()=>{start();setTimeout(mirror,1200)}
   if(intact||!window.indexedDB)return go()
+  let waiting=true
   const limit=new Promise(r=>setTimeout(r,1500))
-  Promise.race([recover().catch(()=>{}),limit]).then(go)
+  Promise.race([recover(()=>waiting).catch(()=>{}),limit]).then(()=>{waiting=false;go()})
  }
  document.addEventListener('visibilitychange',()=>{if(document.hidden)mirror()})
  window.addEventListener('pagehide',mirror)
@@ -99,7 +101,7 @@ const keep=(()=>{
   const next=check(data),old=current()
   try{
    for(const k of keys)if(k!=='whVault1'){if(k in next)localStorage.setItem(k,next[k]);else if(k==='whPlus')localStorage.setItem(k,'{}');else localStorage.removeItem(k)}
-  }catch(e){for(const k of keys)if(k in old)localStorage.setItem(k,old[k]);throw e}
+  }catch(e){for(const k of keys)if(k in old)localStorage.setItem(k,old[k]);else localStorage.removeItem(k);throw e}
  }
  async function list(){
   const names=await tx('readonly',s=>s.getAllKeys()),rows=await tx('readonly',s=>s.getAll())

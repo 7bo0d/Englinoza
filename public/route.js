@@ -66,9 +66,9 @@ function visit(){
   }break
  }
 }
-cloud.listen((remote,here,first)=>{
- // A slow initial pull can finish after the player has opened a question.
- if(first){
+cloud.listen((remote,here)=>{
+ // Import completed records and inactive rounds even during background sync.
+ {
   const incoming=remote.wordhop
   if(screenName==='play'){
    for(const [key,slot] of Object.entries(incoming.slots))if(key!==s.key)s.slots[key]=slot
@@ -84,22 +84,25 @@ cloud.listen((remote,here,first)=>{
   here.wordhop=structuredClone(s)
   here.whRead1=remote.whRead1
   here.wordhopTest=remote.wordhopTest
-  if(screenName==='home'){
-   $('homeQuests').replaceChildren()
-   $('resume').href='/play/'
-   visit()
-  }
+
  }
  here.whVoice=remote.whVoice??null
  s.score=here.wordhop.score=remote.wordhop.score
  here.whPlus=remote.whPlus
- players.sync()
  $('points').textContent=s.score
  for(const k of ['days','badges','nickname','nicknameConfirmed','nameConflict','publicStars','starId','syncedStars'])log[k]=here.whLog[k]=remote.whLog[k]
  $('days').textContent=chain()
  displayProfile()
  if($('deviceName'))$('deviceName').textContent=playerName()+' • '+s.score+' ★'
  queueStars()
+})
+window.addEventListener('wh-synced',()=>{
+ players.sync()
+ if(screenName==='home'){
+  $('homeQuests').replaceChildren()
+  $('resume').href='/play/'
+  visit()
+ }
 })
 // Another open tab saved progress: adopt it here so this tab's next save does not undo it.
 window.addEventListener('storage',e=>{

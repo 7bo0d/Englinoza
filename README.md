@@ -192,3 +192,31 @@ Designed by Abdallah Alobaidy · [@7bo0d](https://www.instagram.com/7bo0d/)
 ## Vocabulary update
 
 The existing 2,000 entries remain in place. Each of the 3,000 additional entries has a bilingual example in public/examples. The practice levels are approximate. See [vocabulary sources and licensing](public/examples/sources.txt) and [Tatoeba sentence credits](public/examples/credits.txt).
+
+## Quality checks and release procedure
+
+Use Node.js 22 or newer.
+
+```sh
+npm ci
+npm run check
+npm run build
+npm run check:dist
+```
+
+GitHub Actions runs these checks for every push to main and pull request. Netlify runs the same checks before publishing from the linked main branch. Inspect the checks and the Netlify production deploy before announcing an update. The build does not rewrite sources. It keeps question IDs, storage keys, the encrypted save format and all 5,000 vocabulary entries stable.
+
+The regression suite checks bounded JSON input, cross-site writes, score and identity validation, concurrent quest counters and best test results, vocabulary uniqueness and contextual examples, translated UI, question-bank assets, early dark mode, indexing directives and where the AdSense script can load. To test locally in a browser, serve dist from localhost and verify both languages, keyboard navigation, offline play after the first visit, an answered word, a writing exercise, and an exam recording. Production functions require the original site's Netlify Blobs stores; never test by deleting or replacing an existing player's records.
+
+### Security and privacy limitations
+
+- Device-link codes unlock encrypted progress and must stay private. The public nickname is not a login credential. Existing local and cloud saves remain compatible.
+- The voluntary leaderboards accept client-reported scores. Their validation limits malformed and oversized reports but cannot prove that a player actually answered a question. A competitive leaderboard would require server-issued, replay-resistant question sessions and server-side scoring. Do not treat this leaderboard as an exam or prize system.
+- Avoid simultaneous edits to the same active test/round on different devices. Independent counters and records merge, but active question state belongs to the device answering it. Best-effort browser backups do not replace an exported copy of important progress.
+- Exam scores and CEFR placement are practice estimates. WordHop is independent of Duolingo and does not grant official exam results. Automatic speech recognition is approximate and depends on the browser and device.
+
+### Performance and monetization
+
+Core pages and vocabulary are cached for offline use. The exam question bank and recordings load on demand; playback releases object URLs and bounds the in-memory and offline media caches. Some media needs a connection again if its cached copy is evicted. Audio selection keeps the US female preference at 0.8 speed; available voices vary with the browser.
+
+AdSense remains restricted to standalone story pages and the publisher verification marker/ads.txt. Before monetizing, use the AdSense dashboard to confirm site approval, appropriate ad placements and consent messaging. For visitors in the EEA, UK and Switzerland, follow [Google's certified CMP requirements](https://support.google.com/adsense/answer/13554116) and configure applicable privacy messages using Privacy & messaging. Confirm consent behavior from the actual region. Do not encourage ad clicks or add ads to quizzes, navigation, sensitive progress or empty screens. Code checks alone cannot guarantee policy approval.

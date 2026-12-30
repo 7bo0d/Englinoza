@@ -274,3 +274,11 @@ html[dir=ltr] .choices.one button[dir=auto]{text-align:start}
 .solved{margin:7px 0;font-size:16px}.solved{text-align:start;color:var(--ink)}.solved mark,.solved small{unicode-bidi:isolate}.solved small{color:var(--sub)}.solved mark{background:#fff0a8;color:#332746;border-radius:5px;padding:0 4px}.solved button{padding:3px 9px;margin-inline-start:8px;font-size:14px}.solved .good,.solved .bad{display:inline;padding:0;background:none}
 .dark .form.ok,.dark .shelf .ok{background:#1c4a3b;color:#d9fff0}.dark .form.ok b,.dark .form.ok small,.dark .shelf .ok{color:#9ff0cf}
 @media(max-width:680px){.forms{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.segment button{font-size:14.5px}}
+
+.skipContent{position:absolute;inset-inline-start:12px;top:8px;z-index:9999;transform:translateY(-200%);padding:10px 16px;background:var(--paper);color:var(--ink);border:2px solid var(--brand);border-radius:8px}
+.skipContent:focus{transform:none}
+#msg[data-feedback="right"]{color:#167353}
+#msg[data-feedback="wrong"]{color:#b43f35}
+.dark #msg[data-feedback="right"]{color:#91e4bc}
+.dark #msg[data-feedback="wrong"]{color:#ffb4ad}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

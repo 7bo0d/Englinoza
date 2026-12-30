@@ -19,11 +19,18 @@ const readKey='whRead1'
 let readList=[]
 try{const saved=JSON.parse(localStorage.getItem(readKey));if(Array.isArray(saved))readList=saved}catch{}
 const storiesSeen=document.querySelectorAll('[data-item]')
-if(storiesSeen.length){
+function showReadCount(){
+ if(!storiesSeen.length)return
  let n=0
- storiesSeen.forEach(card=>{if(readList.includes(card.dataset.item)){n++;card.querySelector('.tag').textContent+=' ✓'}})
+ storiesSeen.forEach(card=>{
+  const tag=card.querySelector('.tag'),finished=readList.includes(card.dataset.item)
+  if(finished)n++
+  tag.textContent=tag.textContent.replace(/ ✓$/,'')+(finished?' ✓':'')
+ })
  document.getElementById('readCount').textContent='أنهيت '+n+' من '+storiesSeen.length+' قصص'
 }
+showReadCount()
+let refreshStory=()=>{}
 const story=document.querySelector('.story')
 if(story){
  const id=story.dataset.key,button=document.createElement('button')
@@ -33,7 +40,7 @@ if(story){
  label()
  try{localStorage.setItem(readKey,JSON.stringify(readList));cloud.dirty()}catch{button.textContent='تعذّر حفظ التقدّم في هذا المتصفح'}
  }
- label();document.getElementById('finishStory').append(button)
+ refreshStory=label;label();document.getElementById('finishStory').append(button)
 }
 function setupTheme(){
  const button=$('night')
@@ -49,7 +56,7 @@ function setupTheme(){
  render()
 }
 const $=id=>document.getElementById(id)
-try{
+function refreshHeader(){try{
  const l=JSON.parse(localStorage.whLog||'{}'),days=l.days||{}
  document.documentElement.classList.toggle('dark',localStorage.whNight==='1')
  $('points').textContent=JSON.parse(localStorage.wordhop||'{}').score||0
@@ -59,7 +66,17 @@ try{
  $('days').textContent=n
  $('playerLabel').textContent=l.nicknameConfirmed&&l.nickname||'Fox-'+(l.starId||l.id||'').slice(0,8)
  if(!l.id&&!l.starId)$('playerLabel').textContent='ملفي'
-}catch{}
+}catch{}}
+refreshHeader()
+function refreshRead(){
+ try{
+  const next=JSON.parse(localStorage.getItem(readKey))||[]
+  if(Array.isArray(next))readList=next
+  showReadCount();refreshStory();refreshHeader()
+ }catch{}
+}
+window.addEventListener('wh-synced',refreshRead)
+window.addEventListener('storage',e=>{if([readKey,'wordhop','whLog'].includes(e.key))refreshRead()})
 setupTheme()
 navigator.serviceWorker?.register('/sw.js').catch(()=>{})
 document.querySelectorAll('.story .prose[lang=en]').forEach(p=>{

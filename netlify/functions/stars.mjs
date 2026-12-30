@@ -1,3 +1,4 @@
+import {readJSON,uuid} from '../shared/request.mjs'
 import {getNames} from '../shared/alias.mjs'
 import {getStore} from '@netlify/blobs'
 import {createHash} from 'node:crypto'
@@ -7,17 +8,15 @@ async function publicList(rows,mine){
  return json({mine,rows:rows.map(({id,score})=>({id,score,nick:names[id]||''}))})
 }
 export default async function handler(req){
+ if(req.method==='GET')return publicList((await getStore({name:'wordhop-stars-v1',consistency:'strong'}).get('top',{type:'json'}))||[])
+ const parsed=await readJSON(req,512)
+ if(parsed.error)return parsed.error
+ const body=parsed.body
+ const {token,score,remove,plays}=body||{}
+ if(!uuid(token)||remove!==undefined&&typeof remove!=='boolean')return json({},400)
+ if(!remove&&(!Number.isSafeInteger(score)||score<5||score%5||score>10000000||!Number.isSafeInteger(plays)||plays<1||plays>5000000||score>plays*20))return json({},400)
  const db=getStore({name:'wordhop-stars-v1',consistency:'strong'})
  const read=()=>db.getWithMetadata('top',{type:'json'})
- if(req.method==='GET')return publicList((await read())?.data||[])
- if(req.method!=='POST'||!req.headers.get('content-type')?.startsWith('application/json'))return json({},405)
- const raw=await req.text()
- if(raw.length>512)return json({},413)
- let body
- try{body=JSON.parse(raw)}catch{return json({},400)}
- const {token,score,remove,plays}=body||{}
- if(typeof token!=='string'||!/^[a-f0-9-]{36}$/.test(token))return json({},400)
- if(!remove&&(!Number.isSafeInteger(score)||score<5||score%5||score>10000000||!Number.isSafeInteger(plays)||plays<1||plays>5000000||score>plays*20))return json({},400)
  const id=createHash('sha256').update(token).digest('hex').slice(0,12)
  for(let i=0;i<6;i++){
   const old=await read(),rows=old?.data||[],existing=rows.find(x=>x.id===id)

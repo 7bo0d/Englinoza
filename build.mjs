@@ -3,16 +3,6 @@ import {statSync} from 'node:fs'
 import {readFileSync,writeFileSync,existsSync} from 'node:fs'
 const publisher='ca-pub-2184848178220970'
 const script='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+publisher+'" crossorigin="anonymous"></script>'
-for(const [,url] of readFileSync('public/sitemap.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)){
- const {hostname,pathname}=new URL(url)
- const path='public'+pathname+'index.html'
- if(!existsSync(path)||hostname!=='wordhopen.netlify.app')throw Error('Check '+path)
- if(!pathname.startsWith('/reading/')||pathname==='/reading/')continue
- const html=readFileSync(path,'utf8')
- if(!html.includes(script))writeFileSync(path,html.replace('</head>',script+'\n</head>'))
-}
-writeFileSync('public/ads.txt','google.com, '+publisher.slice(3)+', DIRECT, f08c47fec0942fa0\n')
-
 import {cpSync,rmSync,readdirSync,unlinkSync} from 'node:fs'
 import {transformSync} from 'esbuild'
 import obfuscator from 'javascript-obfuscator'
@@ -23,6 +13,16 @@ rmSync(out,{force:true,recursive:true})
 cpSync('public',out,{recursive:true})
 const read=file=>readFileSync(out+'/'+file,'utf8')
 const put=(file,str)=>writeFileSync(out+'/'+file,str)
+// Generate only into dist, keeping source files and Git clean.
+for(const [,url] of read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)){
+ const {hostname,pathname}=new URL(url),file=pathname.slice(1)+'index.html'
+ if(!existsSync(out+'/'+file)||hostname!=='wordhopen.netlify.app')throw Error('Check '+file)
+ if(pathname.startsWith('/reading/')&&pathname!=='/reading/'){
+  const html=read(file)
+  if(!html.includes(script))put(file,html.replace('</head>',script+'\n</head>'))
+ }
+}
+put('ads.txt','google.com, '+publisher.slice(3)+', DIRECT, f08c47fec0942fa0\n')
 function compile(source,seed){
  const bundle=transformSync(source,{minify:true,format:'iife',target:'es2020',charset:'utf8',legalComments:'none'}).code
  return obfuscator.obfuscate(bundle,{seed,compact:true,identifierNamesGenerator:'hexadecimal',
@@ -65,7 +65,7 @@ unlinkSync(out+'/lang.js')
 const {data,faults}=pack()
 if(faults.length)throw Error('Check the dictionaries:\n'+faults.join('\n'))
 put('en.js',transformSync('(()=>{const DATA='+JSON.stringify(data)+'\n'+engine()+'\n})()',{minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code)
-let sw=read('sw.js').replace('2026-12-r5','2026-12-r17').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js','/words.js','/exam.js','/bank.json'")
+let sw=read('sw.js').replace('2026-12-r5','2026-12-r17').replace("'/game.js','/words.js','/lab.js','/hub.js'","'/play.js','/words.js'")
 put('sw.js',transformSync(sw,{minify:true,target:'es2020'}).code)
 const css=str=>transformSync(str,{loader:'css',minify:true,legalComments:'none'}).code
 for(const f of ['read.css','style.css'])put(f,css(read(f)))
@@ -83,6 +83,12 @@ for(const file of readdirSync(out,{recursive:true}).filter(f=>f.endsWith('.html'
  }
  html=html.replace(/<script src="\/(words|exam|play)\.js"><\/script>/g,'').replace('</head>',(html.match(/<script src="\/(words|exam|play)\.js"><\/script>/g)||[]).join('').replaceAll('<script src=', '<script defer src=')+'</head>')
  html=html.replace('<meta charset="utf-8">','<meta charset="utf-8">'+english).replace('<button id="night"',languageButton+'<button id="night"')
+ if(/^(profile|stats|player)\//.test(file)&&!html.includes('name="robots"'))html=html.replace('</head>','<meta name="robots" content="noindex"></head>')
+ if(file==='index.html'&&!html.includes('property="og:title"'))html=html.replace('</head>','<meta property="og:title" content="WordHop — Learn English"><meta property="og:description" content="5,000 words, English practice and free lessons"><meta property="og:type" content="website"><meta property="og:url" content="https://wordhopen.netlify.app/"><meta property="og:image" content="https://wordhopen.netlify.app/512.png"></head>')
+ if(/<main\b/.test(html)){
+  html=html.replace(/<main\b/,'<main id="mainContent" tabindex="-1"')
+  html=html.replace(/<body[^>]*>/i,'$&<a class="skipContent" href="#mainContent" translate="no">انتقل إلى المحتوى / Skip to content</a>')
+ }
  put(file,html.replace('</head>','<style>'+hide+'</style></head>'))
 }
 // Refresh the offline cache whenever published assets change.

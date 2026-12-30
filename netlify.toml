@@ -1,5 +1,5 @@
 [build]
-  command = "npm run build"
+  command = "npm run check && npm run build && npm run check:dist"
   publish = "dist"
 [functions]
   directory = "netlify/functions"
@@ -9,6 +9,7 @@
   [headers.values]
     Permissions-Policy = "microphone=(self)"
     X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
 [[headers]]
   for = "/sw.js"

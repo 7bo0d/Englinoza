@@ -95,7 +95,8 @@ sample(s.l-3,s.ids[s.i],$('answers'),done)
 $('answers').innerHTML=''
 s.options.forEach((v,i)=>{
 let b=document.createElement('button')
-b.innerHTML='<small>'+(i+1)+'</small><bdi>'+row[v]+'</bdi>'
+const number=document.createElement('small'),answer=document.createElement('bdi')
+number.textContent=i+1;answer.textContent=row[v];b.append(number,answer)
 if(s.hint&&v>2)b.style.visibility='hidden'
 b.disabled=done||s.hint&&v>2
 if(done)b.className=v===1?'yes':v===s.choice?'no':''
@@ -103,7 +104,7 @@ b.onclick=()=>{if(expired()||s.choice!==null)return;s.choice=v;(s.responses??=[]
 $('answers').append(b)
 })
 $('msg').textContent=done?((s.choice===1?'أحسنت! +'+(s.hint?5:10)+' نجوم':'الجواب الصحيح هو '+row[1])+(g?' • '+row[5]:'')):s.hint?'بقى خيارين، جرّب هسه!':''
-$('msg').style.color=done&&s.choice!==1?'#b43f35':'#167353'
+$('msg').dataset.feedback=done&&s.choice!==1?'wrong':'right'
 $('hint').style.display=done||s.hint?'none':'flex'
 $('next').style.display=done?'flex':'none'
 $('next').textContent=s.i+1===s.ids.length?'النتيجة':'التالي'

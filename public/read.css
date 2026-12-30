@@ -23,3 +23,7 @@
 .library article a:not(.cta){text-decoration:underline;text-underline-offset:4px}
 .library .storycard{display:block;margin:12px 0}
 @media(max-width:700px){.catalog{grid-template-columns:1fr}.library .tile{padding:18px}}
+
+.skipContent{position:absolute;inset-inline-start:12px;top:8px;z-index:9999;transform:translateY(-200%);padding:10px 16px;background:var(--paper,#fff);color:var(--ink,#182344);border:2px solid currentColor;border-radius:8px}
+.skipContent:focus{transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

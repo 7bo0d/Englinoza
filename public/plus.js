@@ -95,7 +95,7 @@ const plus=(()=>{
   for(const x of quests()){
    const a=document.createElement('a');a.href=x.link;a.className=x.paid?'done':''
    const t=document.createElement('span');t.textContent=(x.paid?'✓ ':'')+x.label
-   const bar=document.createElement('progress');bar.max=x.goal;bar.value=x.n
+   const bar=document.createElement('progress');bar.max=x.goal;bar.value=x.n;bar.setAttribute('aria-label',x.label)
    const c=document.createElement('bdi');c.textContent=x.n+'/'+x.goal
    a.append(t,c,bar);box.append(a)
   }

@@ -48,7 +48,7 @@ const narrator=(()=>{
      if(current?.u!==u)return
      current=null
      if(['canceled','interrupted'].includes(e.error)){finish?.(true);return}
-     if(v&&!finish){play(null);return}
+     if(v){play(null);return}
      fail()
     }
     syn.speak(u)

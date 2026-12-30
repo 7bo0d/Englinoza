@@ -1,3 +1,4 @@
+import {readJSON,uuid} from '../shared/request.mjs'
 import {getStore} from '@netlify/blobs'
 import {alias,getNames,keyOf,playerId} from '../shared/alias.mjs'
 const send=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}})
@@ -15,8 +16,8 @@ function card(c){
  return {score,streak,days,right,total,rounds,grammar,medals,mastered,exam,since,certs:certs.filter(k=>c.certs.includes(k))}
 }
 export default async function handler(req){
- const store=getStore({name:'wordhop-players-v1',consistency:'strong'})
  if(req.method==='GET'){
+  const store=getStore({name:'wordhop-players-v1',consistency:'strong'})
   const q=new URL(req.url).searchParams,name=q.get('name')
   let id=q.get('id')
   const names=await getNames()
@@ -33,13 +34,11 @@ export default async function handler(req){
   if(!row&&!profile)return send({error:'missing'},404)
   return send({id,nick:names[id]||'',score:row?.score??profile?.score??null,rank:row?1+top.filter(r=>r.score>row.score).length:null,profile:profile||null})
  }
- if(req.method!=='POST'||!req.headers.get('content-type')?.startsWith('application/json'))return send({},405)
- if(req.headers.get('sec-fetch-site')==='cross-site')return send({},403)
- const raw=await req.text()
- if(raw.length>1500)return send({},413)
- let body
- try{body=JSON.parse(raw)}catch{return send({},400)}
- if(typeof body?.token!=='string'||!/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/.test(body.token))return send({},400)
+ const parsed=await readJSON(req,1500)
+ if(parsed.error)return parsed.error
+ const body=parsed.body
+ if(!uuid(body.token)||body.remove!==undefined&&typeof body.remove!=='boolean')return send({},400)
+ const store=getStore({name:'wordhop-players-v1',consistency:'strong'})
  const mine=playerId(body.token)
  if(body.remove===true){await store.delete(mine);return send({mine})}
  const data=card(body.card)

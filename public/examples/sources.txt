@@ -12,3 +12,5 @@ English and Arabic sentence pairs credited in credits.txt are by their respectiv
 https://tatoeba.org/en/downloads
 https://creativecommons.org/licenses/by/2.0/fr/
 The other sample sentences are practice material with recurring patterns.
+
+WordHop corrected an Arabic spelling typo (قهوى → قهوة) in one A1 example; the original Tatoeba attribution is retained.

@@ -12,6 +12,8 @@ for(const [l,code] of ['A1','A2','B1','B2','C1','C2'].entries()){
   assert.ok(word&&/\p{Script=Arabic}/u.test(meaning),word)
   assert.ok(!words.has(word.toLowerCase()),word)
   words.add(word.toLowerCase())
+  const answers=[0,3,6,8].map(offset=>bank[l][i-i%10+(i+offset)%10][1])
+  assert.equal(new Set(answers).size,4,word+' duplicate choices')
   if(i<original)continue
   const [en,ar]=examples[word]
   assert.ok(new RegExp('\\b'+word+'\\b','i').test(en)&&/\p{Script=Arabic}/u.test(ar),word)

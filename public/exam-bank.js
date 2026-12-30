@@ -12,7 +12,6 @@ const shelf=(()=>{
   Object.assign(bankX,b.bank,{tests:b.tests,audio:b.audio,small:b.small,art:b.art});ready=true
   b.tests.forEach((t,n)=>{for(const k in holds)for(const i of [t[k]].flat())(held[holds[k]]??=new Map()).set(i,n)})
  })
- load().catch(()=>{})
  function need(run){
   if(ready)return run()
   page('الاستعداد لاختبار Duolingo','<p role="status">جارٍ تحميل الأسئلة…</p>')
@@ -43,19 +42,23 @@ const tape=(()=>{
  const has=file=>!!(file&&bankX.audio[file])
  function get(file){
   if(!store.has(file)){
-   const p=fetch('/audio/'+file+'.mp3?v='+bankX.audio[file]).then(r=>{if(!r.ok)throw Error('audio');return r.blob()}).then(b=>URL.createObjectURL(b))
-   p.catch(()=>store.delete(file));store.set(file,p)
+   const p=fetch('/audio/'+file+'.mp3?v='+bankX.audio[file]).then(r=>{if(!r.ok)throw Error('audio');return r.blob()}).then(b=>b)
+   p.catch(()=>{if(store.get(file)===p)store.delete(file)});store.set(file,p)
+   while(store.size>32)store.delete(store.keys().next().value)
   }
   return store.get(file)
  }
- const stop=()=>{turn++;el.onended=el.onerror=null;try{el.pause()}catch{}const cut=halt;halt=null;cut?.()}
+ let activeURL=null
+ const release=()=>{if(activeURL){URL.revokeObjectURL(activeURL);activeURL=null}}
+ const stop=()=>{turn++;el.onended=el.onerror=null;try{el.pause()}catch{}release();const cut=halt;halt=null;cut?.()}
  // end runs once when the sentence is over, fail once when it cannot be played here, cut when something stops it.
  function play(file,rate,end,fail,cut){
-  stop();narrator.stop();const mine=turn,only=fn=>()=>{if(mine===turn){turn++;halt=null;clearTimeout(late);fn()}},bad=only(fail),late=setTimeout(bad,7000)
+  stop();narrator.stop();const mine=turn,only=fn=>()=>{if(mine===turn){turn++;halt=null;clearTimeout(late);release();fn()}},bad=only(fail),late=setTimeout(bad,7000)
   halt=()=>{clearTimeout(late);cut?.()}
-  get(file).then(url=>{
+  get(file).then(blob=>{
    if(mine!==turn)return clearTimeout(late)
-   el.onended=only(end);el.onerror=bad;el.src=url;el.playbackRate=rate;el.preservesPitch=true
+   release();activeURL=URL.createObjectURL(blob)
+   el.onended=only(end);el.onerror=bad;el.src=activeURL;el.playbackRate=rate;el.preservesPitch=true
    return el.play().then(()=>{woken=true;clearTimeout(late)})
   }).catch(bad)
  }

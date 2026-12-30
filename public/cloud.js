@@ -53,13 +53,30 @@ const cloud=(()=>{
    const to=(out[part]??={})[id]??={},newer=(row.n||0)>=(to.n||0)
    for(const [k,v] of Object.entries(row))to[k]=typeof v==='number'?Math.max(v,to[k]||0):newer?v:to[k]??v
   }
-  for(const part of ['miss','runs','me','quests']){
+  for(const part of ['miss','runs','me']){
    const before=base[part]||{},mine=here[part]||{},to=out[part]??={}
    for(const k of new Set([...Object.keys(before),...Object.keys(mine)])){
     if(eq(before[k],mine[k]))continue
     // done… lists hold one bit for each finished question, so both devices keep theirs.
-    if(k in mine)to[k]=part==='me'&&/^done/.test(k)&&typeof to[k]==='string'&&typeof mine[k]==='string'?bits(mine[k],to[k]):mine[k];else delete to[k]
+    if(k in mine){
+     if(part==='me'&&/^done/.test(k)&&typeof to[k]==='string'&&typeof mine[k]==='string')to[k]=bits(mine[k],to[k])
+     else if(part==='me'&&/^form\d+$/.test(k)&&to[k]&&mine[k]){
+      const old=to[k],fresh=mine[k]
+      to[k]={...((fresh.at||0)>=(old.at||0)?fresh:old),best:Math.max(old.best||0,fresh.best||0),full:old.full||fresh.full?1:0}
+     }else to[k]=mine[k]
+    }else delete to[k]
    }
+  }
+  // Daily quest counters from different devices must survive one another.
+  const q=here.quests||{},r=there.quests||{},before=base.quests||{}
+  if(q.date>r.date||q.date&&!r.date)out.quests=structuredClone(q)
+  else if(q.date&&q.date===r.date){
+   const count={...r.count},paid={...r.paid,...q.paid}
+   for(const [k,v] of Object.entries(q.count||{})){
+    const previous=before.date===q.date?before.count?.[k]||0:0
+    count[k]=(count[k]||0)+Math.max(0,v-previous)
+   }
+   out.quests={date:q.date,count,paid}
   }
   out.certs={...here.certs,...out.certs}
   const tests=new Map([...(out.mocks||[]),...(here.mocks||[])].map(m=>[m.at,m]))
@@ -136,10 +153,10 @@ const cloud=(()=>{
     localStorage.setItem(meta,json(m))
     const box=await vault.pack({state:merged,ops:{...file.ops,[m.device]:id}})
     try{await vault.call('put',file.rev,box)}catch(e){if(e.message==='409')continue;throw e}
-    delete m.pending
    }
    const now=snapshot()
-   if(!eq(now,local)){m.base=local;localStorage.setItem(meta,json(m));again=true;return}
+   if(!eq(now,local)){m.base=local;delete m.pending;localStorage.setItem(meta,json(m));again=true;return}
+   delete m.pending
    if((first&&!started)||!live){
     m.base=merged
     install(merged,m)
@@ -149,6 +166,7 @@ const cloud=(()=>{
     m.base=local
     install(local,m)
    }
+   if(started)window.dispatchEvent(new Event('wh-synced'))
    if(first)try{sessionStorage.whPull=String(Date.now())}catch{}
    info('تمت المزامنة • '+new Date().toLocaleTimeString('ar-IQ',{hour:'2-digit',minute:'2-digit'}))
    return
@@ -226,7 +244,7 @@ const cloud=(()=>{
     await lock(async()=>{
      const v=await open(get(meta).code),f=await v.read()
      await v.call('erase',f.rev)
-     paused=true;localStorage.removeItem(meta);location.reload()
+     paused=true;localStorage.removeItem(meta);try{sessionStorage.removeItem('whPull')}catch{};location.reload()
     })
    })
   }else{
@@ -257,9 +275,11 @@ const cloud=(()=>{
      const label=l.nicknameConfirmed&&l.nickname||'Fox-'+(l.starId||l.id).slice(0,8)
      info('')
      if(!confirm('ربط '+label+' • '+f.state.wordhop.score+' نجمة؟ راح تستبدل تقدّم هذا المتصفح ('+game.score+' نجمة) بملفك المسترجع. استخدم رمزك الشخصي فقط.'))return
-     await lock(()=>{
+     await lock(async()=>{
       if(get(meta))return location.reload()
+      await keep.archive().catch(()=>{})
       install(f.state,{code,base:f.state,device:crypto.randomUUID()})
+      try{sessionStorage.removeItem('whPull')}catch{}
       location.replace('/profile/')
      })
     },'primary')

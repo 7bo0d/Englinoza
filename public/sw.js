@@ -14,7 +14,11 @@ self.addEventListener('fetch',event=>{
    const res=await fetch(req)
    if(res.ok&&res.type==='basic'&&!res.redirected){
     const copy=res.clone()
-    event.waitUntil(cache.put(key,copy).catch(()=>{}))
+    event.waitUntil(cache.put(key,copy).then(async()=>{
+     if(!media)return
+     const items=await cache.keys()
+     await Promise.all(items.slice(0,Math.max(0,items.length-160)).map(item=>cache.delete(item)))
+    }).catch(()=>{}))
    }
    return res
   }catch{
