@@ -1,5 +1,6 @@
 // One question runner for grammar, mistakes, level exams and the exam-practice section.
 // An item: {kind:'choice'|'type'|'order'|'spot', q, a, opts, alts, ask, note, speak, key}
+// hint is shown under the question and tail after the answer, both as content. ui marks choices that are names, not words.
 const drill=(()=>{
  const canon=t=>normalizeTyped(t).replace(/\b(can't|cannot)\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/'re\b/g,' are').replace(/'ll\b/g,' will').replace(/'ve\b/g,' have').replace(/[-()]/g,' ').replace(/\s+/g,' ').trim()
  const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!=null)el.textContent=text;return el}
@@ -7,6 +8,7 @@ const drill=(()=>{
  const mark=(el,t)=>{if(latin(t)){el.dir='ltr';el.lang='en'}else el.dir='rtl';return el}
  // Words and exercises are never translated, whatever the language of the site.
  const raw=(el,t)=>{mark(el,t).translate=false;return el}
+ const solution=it=>{const t=it.show||it.a;return (it.key&&!it.ui?raw:mark)(node('bdi','',t),t)}
  let press=null
  document.addEventListener('keydown',e=>{
   if(!press||e.repeat||!lab.open||$('voiceDialog').open||!document.querySelector('.drill'))return
@@ -39,6 +41,7 @@ const drill=(()=>{
    const root=lab.querySelector('.drill'),box=root.querySelector('.drillBox'),q=root.querySelector('.drillQ'),msg=$('drillMsg')
    root.querySelector('.ask').textContent=it.ask||''
    if(it.q&&it.kind!=='spot')own(q,it.q).textContent=it.q
+   if(it.hint)root.insertBefore(raw(node('p','hint',it.hint),it.hint),box)
    if(it.speak){const b=speaker(it.speak,'اسمع مرّة ثانية');root.insertBefore(b,box);narrator.speak(it.speak,()=>{b.textContent='الصوت غير متاح. اضغط «تخطّي».'})}
    let over=false,stop=()=>{}
    function settle(ok,given,after){
@@ -55,16 +58,17 @@ const drill=(()=>{
     box.querySelectorAll('button,input').forEach(b=>b.disabled=true)
     msg.className=ok?'good':'bad'
     msg.append(node('b','',ok?(it.cleared?'أتقنته! خرج من قائمة أخطائك':'إجابة صحيحة'):given===undefined?'انتهى الوقت':ok===null?'تم التخطّي':'ليست صحيحة'))
-    if(!ok){const p=node('p','','الجواب ');p.append(own(node('bdi','',it.show||it.a),it.show||it.a));msg.append(p)}
+    if(!ok){const p=node('p','','الجواب ');p.append(solution(it));msg.append(p)}
+    if(it.tail)msg.append(raw(node('p','tail',it.tail),it.tail))
     if(it.note)msg.append(node('p','',it.note))
     const next=action(i+1===items.length?'النتيجة':'التالي',()=>{i++;show()},'primary',msg)
     next.focus({preventScroll:true})
     press=e=>{if(e.key==='Enter'&&e.target!==next){e.preventDefault();next.click()}}
    }
    if(it.kind==='choice'){
-    const opts=it.fixed?it.opts:shuffle(it.opts)
+    const opts=it.fixed?it.opts:shuffle(it.opts),face=it.ui?mark:own
     box.classList.add('choices')
-    opts.forEach(o=>{const b=own(node('button','',o),o);b.onclick=()=>settle(o===it.a,o,()=>[...box.children].forEach((x,k)=>{if(opts[k]===it.a)x.className='yes';else if(x===b)x.className='no'}));box.append(b)})
+    opts.forEach(o=>{const b=face(node('button','',o),o);b.onclick=()=>settle(o===it.a,o,()=>[...box.children].forEach((x,k)=>{if(opts[k]===it.a)x.className='yes';else if(x===b)x.className='no'}));box.append(b)})
     press=e=>{if(/^[1-4]$/.test(e.key))box.children[e.key-1]?.click()}
    }
    if(it.kind==='type'){
@@ -123,9 +127,9 @@ const drill=(()=>{
   const wrong=items.filter((it,k)=>!marks[k])
   if(wrong.length){
    const list=$('missed');list.className='penList';list.append(node('h3','','راجع هذه الإجابات'))
-   for(const it of wrong){const own=it.key?raw:mark,row=node('p');row.append(own(node('bdi','',it.q||it.speak||''),it.q||it.speak||''),' ← ',own(node('b','',it.show||it.a),it.show||it.a));list.append(row)}
+   for(const it of wrong){const own=it.key?raw:mark,row=node('p');row.append(own(node('bdi','',it.q||it.speak||''),it.q||it.speak||''),' ← ',Object.assign(solution(it),{className:'right'}));list.append(row)}
   }
   return right
  }
- return {run,result,canon,node,mark,raw,countdown,clock,speaker,setKeys:fn=>{press=fn}}
+ return {run,result,solution,canon,node,mark,raw,countdown,clock,speaker,setKeys:fn=>{press=fn}}
 })()

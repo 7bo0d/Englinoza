@@ -7,6 +7,8 @@ WordHop is a free website for Arabic speakers who are learning English. It runs 
 ## What is inside
 
 - **Vocabulary**: 5,000 words from A1 to C2, played in rounds of ten.
+- **Word types**: every word sorted into verbs, nouns, adjectives and adverbs, with a search, verb forms, plurals, comparisons, opposites, word families and 8 kinds of exercise.
+- **Flashcards**: players star any word and review it at growing intervals, from one day to three months.
 - **Grammar**: 24 topics with 240 exercises.
 - **Challenge games**: 8 games with medals.
 - **Duolingo English Test preparation**: practice for 13 task types, 20 numbered full tests and a quick test.
@@ -92,6 +94,7 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 | --- | --- |
 | `public/` | Pages, styles, fonts, images and all browser code |
 | `bank/` | Question bank of the test preparation section, as text files |
+| `kinds/` | Word types, irregular verbs, plurals, opposites and word families, as text files |
 | `lang/` | English texts of the site, and the code that shows them |
 | `netlify/functions/`, `netlify/shared/` | Server code |
 | `build.mjs` | Build script |
@@ -103,6 +106,8 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 | --- | --- |
 | `route.js`, `hub.js` | Page routing, the home page and the activity log |
 | `game.js`, `words.js` | Vocabulary rounds and the word bank |
+| `kinds.js`, `inflect.js`, `dictionary.js` | Word types section: its questions, the regular word forms and its pages |
+| `cards.js` | Flashcards that players keep |
 | `grammar.js`, `grammar-data.js` | Grammar section |
 | `drill.js` | Exercise engine shared by several sections |
 | `games.js` | Challenge games |
@@ -131,6 +136,16 @@ The site is plain HTML, CSS and JavaScript with no framework. `build.mjs` joins 
 ## Adding content
 
 **Add new words and exercises at the end of their lists only.** Saved rounds and mistakes refer to items by position, so inserting, removing or reordering items would change what players have already saved.
+
+### Word types
+
+The files in `kinds/` are plain text, and the first lines of each file explain its format. `types.txt` gives every word of `public/words.js` one type, so a new word needs a place there too. Regular forms are worked out by `public/inflect.js`. Check your changes with:
+
+```sh
+node kinds/pack.mjs
+```
+
+The build runs the same check. It writes the lists to `dist/kinds.json` and the pages to `dist/dictionary.js`, which only `/words/` and `/cards/` load. `tests/kinds.mjs` builds every question once and checks that its answer is among the choices.
 
 ### The question bank
 
@@ -186,6 +201,8 @@ If you publish your own copy, change the site address, page links, `sitemap.xml`
 ## Credits
 
 The photographs in `public/photos/` were published under CC0 1.0 on StockSnap and Wikimedia Commons. Their [names, photographers and links](public/photos/sources.txt) are listed in the project. The voices were generated with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). They are not recordings of real people.
+
+The word types in `kinds/types.txt` were sorted with the help of [WordNet 3.1](https://wordnet.princeton.edu/), Princeton University, and then reviewed for the meaning that the site gives each word.
 
 Designed by Abdallah Alobaidy · [@7bo0d](https://www.instagram.com/7bo0d/)
 

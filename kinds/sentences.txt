@@ -1,0 +1,169 @@
+// The right member of a word family in a sentence: level|sentence with the [answer]|reason|wrong forms. The other choices come from families.txt.
+// Wrong forms are added to them. With = in front they replace them, when another member of the family would fit too.
+// The reasons are written in public/kinds.js. Positions are saved with the progress of players: add new lines at the end only.
+1|You must be [careful] with that knife.|a2
+1|He drives very [carefully] in the rain.|r1
+1|This is a [beautiful] garden.|a1
+1|She sings [beautifully].|r1
+1|I need your [help] with my homework.|n2
+1|This map is very [useful].|a2|=use,usefully
+1|The box is heavy, but he is [strong].|a2
+1|We are [excited] about the trip.|a2
+1|I can't [decide] what to wear.|v2
+1|It was a difficult [decision].|n1
+1|Tomorrow we will [choose] a new captain.|v2|choosing,chose
+1|You have no [choice].|n6|choosing,chosen
+1|My sister is [different] from me.|a2
+1|There is a big [difference] between the two cars.|n1
+1|He looked at me [angrily].|r1
+1|My father was [angry] yesterday.|a2
+1|Snakes can be [dangerous].|a2
+1|They want to [live] near the sea.|v1
+1|My grandmother had a long [life].|n1
+1|Please speak [clearly].|r1
+1|The film was very [exciting].|a5
+1|I was so [bored] that I fell asleep.|a6
+1|The lesson was long and [boring].|a5
+1|She is [interested] in music.|a6
+1|He told us an [interesting] story.|a5
+1|Can you [explain] this word?|v2
+1|Thank you for the [information].|n1
+1|My teacher gave me good [advice].|n5
+1|I [believe] that he is right.|v3
+1|The soup is too [hot] to eat.|a2|hotter
+1|We hope you will [succeed].|v2
+1|The party was a great [success].|n1
+1|He tried to open the door [quickly].|r1
+1|I will [speak] to the manager.|v2
+1|She gave a short [speech] at the wedding.|n1
+1|They [sell] fresh fish in this shop.|v3|selling,sells
+1|My keys are [lost].|a2
+1|My grandfather is old but very [active].|a2
+1|Do you [know] the answer?|v4
+1|I [think] it will rain.|v3
+2|The two teams will [compete] for the cup.|v2
+2|She won the singing [competition].|n1
+2|The factory will [produce] more cars next year.|v2
+2|This museum is a popular tourist [attraction].|n1
+2|Old houses often [attract] visitors.|v3
+2|He became a [successful] businessman.|a1
+2|She finished the course [successfully].|r1
+2|They want to [protect] the forest.|v1
+2|A helmet gives you good [protection].|n5
+2|Regular exercise can [prevent] many diseases.|v2
+2|The hotel staff were friendly and [helpful].|a2
+2|I [prefer] tea to coffee.|v3
+2|You can always [rely] on your friends.|v2
+2|We need a [reliable] car for this journey.|a1
+2|He made a useful [suggestion].|n1|suggested,suggesting
+2|I [suggest] that we leave early.|v3|suggests,suggesting
+2|We finally reached an [agreement].|n1|agreed,agreeing
+2|She didn't [agree] with me.|v4|agreed,agrees
+2|The company will [employ] ten new workers.|v2
+2|The [employer] pays the workers every month.|n4
+2|Your [payment] arrived this morning.|n2
+2|He is the [manager] of a large hotel.|n1
+2|How do you [manage] your time?|v4
+2|The [government] built three new hospitals.|n4
+2|Her [description] of the thief was very clear.|n2
+2|Can you [describe] the man you saw?|v2
+2|He doesn't pay [attention] in class.|n5
+2|She listened [attentively] to every word.|r1
+2|I didn't break the window [intentionally].|r1
+2|My [intention] was to help you.|n2
+2|The company is in serious [financial] trouble.|a1
+2|The new road will [strengthen] the local economy.|v2
+2|Her greatest [strength] is patience.|n1
+2|The river is ten metres [wide].|a2
+2|They are going to [widen] the road.|v1
+2|English is [widely] used in business.|r1
+2|I was [surprised] by his answer.|a6
+2|The results were [surprising].|a5
+2|[Surprisingly], nobody complained.|r3
+2|We were [disappointed] with the food.|a6
+2|He could not hide his [disappointment].|n2
+2|It is a [pleasure] to meet you.|n1
+2|We had a [pleasant] evening by the river.|a1
+2|The country spends a lot on [education].|n3
+2|Good schools [educate] children for life.|v3
+2|She has a wonderful [imagination].|n1
+2|[Imagine] that you are on an island.|v5
+2|Dragons are [imaginary] animals.|a1
+2|The [invasion] began at dawn.|n4|invaded,invading
+2|The storm will [destroy] many houses.|v2
+2|The fire caused terrible [destruction].|n5
+2|I must [apologize] for being late.|v2
+2|He wrote a letter of [apology].|n3
+2|She was [apologetic] about the mistake.|a2
+2|The police will [investigate] the robbery.|v2
+2|The [investigation] took three months.|n4|=investigate,investigative
+2|Nobody can [predict] the future.|v2
+2|The end of the film was too [predictable].|a2
+2|There is no [doubt] about it.|n6
+2|He was bitten by a [poisonous] snake.|a1|poisoning
+2|The old man was quiet and [mysterious].|a2
+2|The dog is [obedient] and calm.|a2
+2|You must [obey] the rules.|v2
+2|[Hopefully], the weather will be better tomorrow.|r3
+2|He is very [hopeful] about his chances.|a2
+2|The [loss] of his job was a shock.|n4
+2|Nobody was hurt, and the spider was [harmless].|a2
+2|Smoking is [harmful] to your health.|a2
+2|You are [free] to leave at any time.|a2
+2|They fought for their [freedom].|n2
+3|The two results are [significantly] different.|r2
+3|There was a [significant] rise in prices.|a1
+3|The [significance] of this discovery is clear.|n4
+3|We need to [analyze] the data carefully.|v1
+3|A detailed [analysis] shows the opposite.|n1
+3|Her argument was [persuasive].|a2
+3|The article was highly [informative].|a2
+3|The charity depends on public [participation].|n3
+3|Everyone is invited to [participate].|v1|participating
+3|His [contribution] to science was enormous.|n2
+3|Many factors [contribute] to climate change.|v3|contributes,contributing
+3|The economy is [relatively] stable.|r2
+3|[Economic] growth has slowed this year.|a1
+3|An [economical] car uses very little fuel.|a1
+3|The country needs political [stability].|n5
+3|The new law will [regulate] online advertising.|v2
+3|Researchers must [define] their terms.|v2
+3|Is there a clear [definition] of success?|n1
+3|The study reached no [conclusive] result.|a1
+3|What can we [conclude] from these figures?|v2
+3|He spoke at length without any [hesitation].|n6
+3|She was [hesitant] to sign the contract.|a2
+3|This material is [resistant] to heat.|a2
+3|Some bacteria can [resist] the drug.|v2
+3|There was strong [resistance] to the plan.|n1
+3|We should invest in [sustainable] energy.|a1
+3|The report puts [emphasis] on early treatment.|n5
+3|The author wants to [emphasize] this point.|v1
+3|Her decision was fully [justifiable].|a2
+3|How can they [justify] such a high price?|v2
+3|The museum has an [extensive] collection of coins.|a1
+3|The full [extent] of the damage is not known.|n1
+3|The company plans to [expand] into Asia.|v1|expanding,expanded
+3|The rapid [expansion] of the city caused problems.|n1|expanded,expanding
+3|It is [theoretically] possible to live on Mars.|r2
+3|She gave a [critical] review of the book.|a1
+3|He took the [criticism] personally.|n1
+3|Teachers should give [constructive] feedback.|a1
+3|The [existence] of water on Mars is important.|n4
+3|[Apparently], the meeting has been cancelled.|r3
+3|He is a highly [influential] writer.|a1|influencing
+3|A balanced diet is [beneficial] to everyone.|a2|benefiting
+3|The machine must run [continuously].|r1
+3|[Continuous] noise can damage your hearing.|a1
+3|The two problems are closely [related].|a2
+3|There is a wide [variety] of plants here.|n1|=vary,various,variously
+3|Prices [vary] from shop to shop.|v3
+3|She has an [analytical] mind.|a1
+3|Living alone can lead to [isolation].|n3
+3|The new model is truly [innovative].|a2
+3|The [adaptation] of the novel won a prize.|n4
+3|Some animals [adapt] to the cold very quickly.|v3
+3|Please [clarify] what you mean.|v5
+3|He explained the rules with great [clarity].|n3
+3|The medicine must be used [regularly].|r1
+3|It would be [advisable] to book early.|a2

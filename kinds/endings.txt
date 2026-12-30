@@ -1,0 +1,21 @@
+// Word endings that show the type: type|ending|examples with a star before each|note. Examples need no star when the word is in public/words.js.
+n|-tion / -sion|education decision action
+n|-ment|payment agreement treatment
+n|-ness|happiness kindness darkness
+n|-ity / -ty|ability activity safety
+n|-er / -or / -ist|teacher actor artist
+n|-ship / -hood|friendship childhood
+n|-ance / -ence|importance difference
+v|-ize|organize realize apologize
+v|-ify|classify clarify simplify
+v|-en|strengthen shorten widen
+v|en-|enable enrich ensure
+a|-ful|careful useful helpful
+a|-less|careless homeless harmless
+a|-ous|dangerous famous nervous
+a|-ive|active creative attractive
+a|-al|national natural personal
+a|-able / -ible|comfortable possible reliable
+a|-ic|electric romantic scientific
+a|-y|sunny dirty healthy
+r|-ly|slowly quickly carefully

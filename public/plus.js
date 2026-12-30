@@ -34,7 +34,7 @@ const plus=(()=>{
  })
  const clean=t=>String(t??'').replace(/[<>]/g,'').slice(0,80)
  // Mistake keys point at content by position (w = word, p = phrase, g = grammar, f = fill the blank,
- // y = synonym), so word and exercise lists must only ever grow at the end.
+ // y = synonym, k = word types), so word and exercise lists must only ever grow at the end.
  function miss(id,given){
   edit(p=>{
    const old=p.miss[id]
@@ -72,7 +72,9 @@ const plus=(()=>{
   ['round',2,'أنهِ جولتين من المفردات','/levels/'],
   ['det',1,'أكمل تدريباً من قسم Duolingo','/det/'],
   ['daily',1,'أكمل تحدّي اليوم','/daily/'],
-  ['write',8,'اكتب ٨ إجابات في قسم الكتابة','/writing/']
+  ['write',8,'اكتب ٨ إجابات في قسم الكتابة','/writing/'],
+  ['kinds',1,'أكمل تمريناً من أنواع الكلمات','/words/'],
+  ['cards',10,'راجع ١٠ بطاقات','/cards/']
  ]
  const quests=()=>{
   const p=read().quests,today=p.date===day()?p:{count:{},paid:{}}

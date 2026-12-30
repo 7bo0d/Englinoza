@@ -1,0 +1,48 @@
+// Nouns that cannot be counted: noun|how to count it|Arabic
+// Positions are saved with the progress of players: add new lines at the end only.
+# no
+water|a glass of water
+money|some money
+advice|a piece of advice
+information|a piece of information
+homework|a lot of homework
+furniture|a piece of furniture
+luggage|a piece of luggage
+news|a piece of news
+bread|a slice of bread
+rice|a bowl of rice
+milk|a glass of milk
+sugar|a spoon of sugar
+music|a piece of music
+traffic|a lot of traffic
+weather|bad weather
+equipment|a piece of equipment
+knowledge|a lot of knowledge
+research|a piece of research
+evidence|a piece of evidence
+progress|a lot of progress
+electricity|a lot of electricity
+happiness|great happiness
+health|good health
+garbage|a bag of garbage
+housework|some housework
+soap|a bar of soap
+paper|a sheet of paper
+sand|a bucket of sand
+clothing|a piece of clothing
+jewelry|a piece of jewelry
+pollution|less pollution
+wildlife|a lot of wildlife
+patience|a lot of patience
+courage|a lot of courage
+software|a piece of software
+rain|a drop of rain
+snow|a lot of snow
+meat|a piece of meat
+butter|a little butter
+permission|written permission
+# yes
+suggestion job chair bag coin story bottle song idea question problem country student vegetable machine mistake letter fact exam ticket lesson word sentence meal shirt key cloud tree animal friend house decision rule reason project experiment book picture city hour
+# never
+// The page of a word shows a plural for nouns up to B1. These have none, or are plural already.
+milk tea juice bread rice meat cheese soup sugar salt food hair corn ice coffee chocolate oil water sun moon sky January February March April May June July August September October November December noon midnight today people stairs football baseball grammar music television luck math pants science garbage volleyball news fun clothes shopping sight fishing trousers technology art homework glasses dancing peace focus history soccer traffic sand grass wood weather money cash butter health jeans cotton leather blood flu tennis basketball smoke earth luggage vocabulary writing heating convenience hockey grace cooking hiking air importance harm wool youth flour skating climbing camping harmony spaghetti scissors gas intelligence sweat creativity childhood pasta fashion silence jewelry countryside sake pity curry heat sunlight fog golf happiness junk dust skiing independence attention wisdom liberty sunglasses seafood stuff laziness advertising production furniture champagne petrol knowledge education information advice nature recycling pollution environment stress rest anger joy pride shame courage patience kindness police punishment training staff insurance savings wealth protein electricity comfort economics logic sympathy physics protection poetry ink oxygen boxing oppression appreciation maintenance steel excitement eyesight handwriting dating honesty trash freezing mud hunger yoga damage tissue chaos recovery mathematics packing thunder wax confidence housework biology humor bacon assistance sadness existence gratitude jogging laughter jazz respect darkness guilt soil growth admiration leadership tuna cattle customs humanity isolation presence photography concentration south north east west swimming singing running walking silver gold iron rubber plastic honey plenty living hearing middle world past present self pop sports goods media coins stamps wildlife outskirts tobacco basement beginning diligence rage luxury sickness haven imagination thanks contrary nonsense dirt safety breeding healing parking panic credit magic downtown straw content mail care

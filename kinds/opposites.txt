@@ -1,0 +1,146 @@
+// Opposites, one type a section: word|opposite|groups. Write word=Arabic when the word is not in public/words.js with this type.
+// Pairs with a group in common are close in meaning, so one is never offered as a wrong answer for the other.
+// Positions are saved with the progress of players: add new lines at the end of the file only, under a new heading if needed.
+# a
+hot|cold
+big|small|size
+long|short|size
+new|old|age
+good|bad|good
+happy|sad|mood
+easy|difficult|hard
+rich|poor|good
+full|empty|much
+clean|dirty
+fast|slow|time
+high|low|size
+heavy|light|size light
+dark|bright|light
+early|late|time
+strong|weak|hard size
+dry|wet
+cheap|expensive
+right|wrong|good
+hard|soft|hard
+noisy|quiet|calm
+wide|narrow|size
+thick|thin|size
+deep|shallow|size
+safe|dangerous|safe
+open=مفتوح|closed|in
+sweet|bitter|nice
+polite|rude|nice
+brave|afraid|nice
+hardworking=مجتهد|lazy|nice calm
+beautiful|ugly=قبيح|good
+public|private|in
+ancient|modern|age
+loose|tight=ضيّق|size
+sharp|blunt|hard
+generous|selfish|nice
+guilty|innocent|good
+absent|present=حاضر
+artificial|natural
+temporary|permanent|time
+major|minor|size
+positive|negative|mood good
+flexible|rigid|hard
+possible|impossible|hard
+legal|illegal|good
+honest|dishonest=غير صادق|nice good
+patient=صبور|impatient=قليل الصبر|nice calm
+visible|invisible
+necessary|unnecessary|much
+usual|unusual|much
+domestic|foreign|in
+internal|external|in
+rare|common|much
+voluntary|compulsory=إلزامي|much
+optimistic|pessimistic|mood
+superior|inferior=أدنى|size good
+abundant|scarce|much
+transparent|opaque=معتم|light
+humble=متواضع|arrogant|nice
+rural|urban=حضري
+explicit|implicit
+passive|active|calm
+complex|simple|hard
+united|divided|one
+awake|asleep|calm
+male=ذكر|female=أنثى
+married=متزوج|single|one
+alive|dead=ميّت|calm
+mature|childish=طفولي|age
+hostile|friendly|nice
+sufficient=كافٍ|insufficient|much
+tense|relaxed=مرتاح|calm mood
+harmful|harmless|safe
+fresh|rotten|good
+# v
+buy|sell|give
+open|close|start
+start|stop|start
+win|lose|win
+arrive|leave|move
+give|take|give
+push|pull|move
+remember|forget
+laugh|cry
+teach|learn|give
+borrow|lend|give
+increase|reduce|up
+accept|refuse|yes
+appear|disappear|move
+love|hate|yes
+save|spend|give
+build|destroy|start
+succeed|fail|win
+agree|disagree|yes
+allow|prevent|yes
+import=يستورد|export|give
+attack=يهاجم|defend|win
+hide|reveal|move
+praise=يمدح|criticize=ينتقد|yes
+expand|shrink=ينكمش|up
+admit|deny|yes
+include|exclude=يستثني|yes
+unite|divide|start
+encourage|discourage|yes
+raise|lower|up
+strengthen|weaken=يُضعف|up
+rise|fall|up move
+follow|lead|move
+simplify|complicate=يعقّد|up
+reward=يكافئ|punish=يعاقب|yes
+freeze|melt=يذوب|start
+accelerate|decelerate=يبطئ|up start
+# n
+day|night
+friend|enemy=عدوّ
+war=حرب|peace|good
+question|answer=جواب
+beginning|end|start
+success|failure|win
+birth|death=موت|start
+truth|lie=كذبة
+advantage|disadvantage|win
+strength|weakness|win
+profit|loss|win money
+arrival|departure|start
+entrance|exit|start
+minority|majority
+victory|defeat|win
+poverty|wealth|money
+supply|demand|money
+cause|effect|start
+teacher|student
+ancestor|descendant=سليل
+guest|host=مضيف
+optimist=متفائل|pessimist
+input|output|start
+hope=أمل|despair|good
+freedom|slavery=عبودية|good
+income|expense|money
+north|south
+summer|winter
+heaven=جنّة|hell=جحيم|good

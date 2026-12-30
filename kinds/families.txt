@@ -1,0 +1,135 @@
+// Word families: verb|noun|adjective|adverb. A dash means that no common word fills the place, a slash separates two words.
+// Write word=Arabic when the word is not in public/words.js with this type.
+// Positions are saved with the progress of players: add new lines at the end only.
+create|creation=ابتكار|creative|creatively=بإبداع
+act|action/activity|active|actively=بنشاط
+decide|decision|decisive|decisively=بحزم
+succeed|success|successful|successfully=بنجاح
+differ=يختلف|difference|different|differently
+compete|competition|competitive=تنافسي|competitively=بشكل تنافسي
+produce|production/product|productive=غزير الإنتاج|productively=بإنتاجية
+attract|attraction|attractive|attractively=بشكل جذّاب
+-|beauty|beautiful|beautifully=بشكل جميل
+care=يهتمّ|care|careful/careless|carefully
+use|use=استعمال|useful/useless|usefully=بشكل مفيد
+help|help=مساعدة|helpful|helpfully=بلطف ومساعدة
+hope|hope=أمل|hopeful=متفائل|hopefully=على أمل
+endanger=يعرّض للخطر|danger|dangerous|dangerously=بشكل خطير
+simplify|simplicity|simple|simply
+strengthen|strength|strong|strongly
+weaken=يُضعف|weakness|weak|weakly=بضعف
+widen|width|wide|widely
+deepen=يعمّق|depth|deep|deeply
+darken=يعتم|darkness|dark|-
+sadden=يُحزن|sadness|sad|sadly=بحزن
+anger=يُغضب|anger|angry|angrily
+excite=يثير الحماس|excitement|excited/exciting|excitedly
+bore=يُضجر|boredom|bored/boring=مملّ|-
+interest=يثير اهتمام|interest|interested/interesting|interestingly=من المثير للاهتمام
+surprise=يفاجئ|surprise|surprised/surprising|surprisingly=بشكل مفاجئ
+satisfy=يُرضي|satisfaction=رضا|satisfied/satisfactory|-
+please=يُرضي|pleasure|pleased/pleasant|pleasantly=بلطف
+disappoint|disappointment|disappointed/disappointing=مخيّب للأمل|-
+amaze=يُدهش|amazement=دهشة|amazed=مندهش/amazing|amazingly=بشكل مدهش
+educate|education|educational/educated|-
+inform|information|informative=غنيّ بالمعلومات|-
+communicate|communication|communicative=جيّد التواصل|-
+organize|organization|organized|-
+imagine|imagination|imaginative=واسع الخيال/imaginary|-
+prefer|preference=تفضيل|preferable=مفضَّل|preferably=ويُفضَّل
+believe|belief=اعتقاد|believable=قابل للتصديق|-
+advise|advice|advisable=مستحسن|-
+suggest|suggestion|-|-
+agree|agreement|-|-
+accept|acceptance=قبول|acceptable|-
+rely|reliability|reliable|reliably=بشكل موثوق
+depend|dependence=اعتماد|dependent|-
+protect|protection|protective=واقٍ|-
+prevent|prevention=وقاية|preventive=وقائي|-
+employ=يوظّف|employment=توظيف/employer/employee|employed=لديه وظيفة|-
+pay|payment|paid|-
+manage|management/manager|manageable=يمكن التعامل معه|-
+govern=يحكم|government|governmental=حكومي|-
+economize=يقتصد|economy/economics|economic/economical=موفّر|economically=اقتصادياً
+finance=يموّل|finance=تمويل|financial|financially
+-|industry|industrial|industrially=صناعياً
+-|nation|national|nationally=على مستوى البلد
+socialize|society|social|socially=اجتماعياً
+-|person/personality|personal|personally
+publicize=يعلن للناس|publicity=دعاية|public|publicly
+specialize=يتخصّص|specialty/specialist|special|specially=خصّيصاً
+generalize=يعمّم|generalization=تعميم|general=عامّ|generally
+legalize=يجيز قانوناً|legality=قانونية|legal|legally=قانونياً
+equalize=يساوي بين|equality|equal|equally=بالتساوي
+stabilize|stability|stable|-
+-|popularity|popular|popularly=بين عامة الناس
+criticize=ينتقد|criticism/critic|critical|critically
+analyze|analysis|analytical=تحليلي|analytically=تحليلياً
+theorize=ينظّر|theory|theoretical|theoretically=نظرياً
+systematize=ينظّم وفق نظام|system|systematic|systematically=بطريقة منظّمة
+apologize|apology|apologetic=معتذر|apologetically=باعتذار
+sympathize=يتعاطف|sympathy|sympathetic=متعاطف|sympathetically
+emphasize|emphasis|emphatic=مؤكِّد|emphatically=بتأكيد
+energize=ينشّط|energy|energetic|energetically=بحيوية
+clarify|clarity|clear|clearly
+justify|justification=تبرير|justifiable=مبرَّر|justifiably=عن حقّ
+identify|identity/identification=تحديد الهوية|identifiable=يمكن تمييزه|-
+vary=يتنوّع|variety=تنوّع/variation|various|variously=بأشكال مختلفة
+apply|application|applicable=قابل للتطبيق|-
+explain|explanation|explanatory=توضيحي|-
+describe|description|descriptive=وصفي|-
+define|definition|definite|definitely
+conclude|conclusion|conclusive=حاسم|conclusively=بشكل قاطع
+persuade|persuasion=إقناع|persuasive|persuasively=بطريقة مقنعة
+offend=يسيء إلى|offense=إساءة|offensive=مسيء|-
+extend|extension=تمديد/extent=مدى|extensive=واسع|extensively=على نطاق كبير
+expand|expansion|-|-
+invade|invasion=غزو|-|-
+destroy|destruction=دمار|destructive=مدمّر|-
+construct=يشيّد|construction|constructive=بنّاء|constructively=بشكل بنّاء
+respond|response|responsive=سريع الاستجابة|-
+attend|attention/attendance|attentive|attentively=بانتباه
+intend|intention|intentional=متعمَّد|intentionally
+add|addition=إضافة|additional=إضافي|additionally=إضافةً إلى ذلك
+exist|existence|existing=موجود|-
+appear|appearance|apparent|apparently=على ما يبدو
+resist|resistance|resistant=مقاوِم|-
+obey|obedience|obedient=مطيع|obediently=بطاعة
+assist|assistance/assistant|-|-
+perform|performance|-|-
+fail|failure|failed=فاشل|-
+lose|loss|lost|-
+die=يموت|death=موت|dead=ميّت|-
+live|life|alive/lively|-
+choose|choice|-|-
+prove|proof|proven|-
+think|thought|thoughtful|thoughtfully=بتأمّل
+know|knowledge|knowledgeable=واسع المعرفة|-
+speak|speech/speaker|spoken=منطوق|-
+sell|sale|-|-
+heat=يسخّن|heat|hot|-
+free=يحرّر|freedom|free|freely=بحرّية
+relate=يربط|relation=علاقة/relationship|related/relative=نسبي|relatively
+harm=يضرّ|harm|harmful/harmless|-
+doubt=يشكّ|doubt|doubtful=مشكوك فيه|undoubtedly
+respect=يحترم|respect|respectful=محترِم لغيره/respectable|respectfully
+poison=يسمّم|poison=سمّ|poisonous|-
+mystify=يحيّر|mystery|mysterious|mysteriously=بشكل غامض
+continue|continuity=استمرارية|continuous|continuously=دون توقّف
+benefit=يستفيد|benefit|beneficial|-
+influence|influence=تأثير|influential|-
+move|movement|moving|-
+measure|measurement=قياس|measurable|-
+investigate|investigation/investigator|investigative=استقصائي|-
+participate|participation/participant|-|-
+contribute|contribution/contributor=مساهم|-|-
+innovate=يبتكر|innovation|innovative|-
+motivate|motivation|motivated|-
+adapt|adaptation/adaptability|adaptable|-
+sustain|sustainability|sustainable|sustainably=بشكل مستدام
+predict|prediction|predictable|predictably=كما هو متوقّع
+isolate|isolation|isolated|-
+regulate|regulation|regular|regularly
+signify|significance|significant|significantly
+hesitate|hesitation|hesitant|hesitantly=بتردّد
+quicken=يسرّع|-|quick|quickly

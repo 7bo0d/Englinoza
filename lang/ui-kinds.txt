@@ -1,0 +1,145 @@
+// Interface texts of the word types and the cards. Arabic == English, one per line.
+// cards.js
+إزالة من بطاقاتي == Remove from my cards
+أضف إلى بطاقاتي == Add to my cards
+في بطاقاتي == In my cards
+وصلت إلى ٥٠٠ بطاقة. احذف بعض البطاقات أولاً. == You have reached 500 cards. Remove some first.
+
+// kinds.js
+فعل == Verb
+اسم == Noun
+صفة == Adjective
+ظرف == Adverb
+معدود == Countable
+غير معدود == Uncountable
+اختر الفعل من هذه العائلة == Choose the verb of this family
+اختر الاسم من هذه العائلة == Choose the noun of this family
+اختر الصفة من هذه العائلة == Choose the adjective of this family
+اختر الظرف من هذه العائلة == Choose the adverb of this family
+اكتب التصريف الثالث لهذا الفعل == Write the past participle of this verb
+اكتب الماضي من هذا الفعل == Write the past of this verb
+اختر التصريف الثالث لهذا الفعل == Choose the past participle of this verb
+اختر الماضي من هذا الفعل == Choose the past of this verb
+اكتب جمع هذا الاسم == Write the plural of this noun
+اكتب صيغة التفضيل من هذه الصفة، أي الأكثر == Write the superlative of this adjective
+اكتب صيغة المقارنة بين اثنين من هذه الصفة == Write the comparative of this adjective
+هل هذا الاسم معدود؟ == Can this noun be counted?
+ما عكس هذه الكلمة؟ == What is the opposite of this word?
+اختر النوع المناسب للفراغ == Choose the form that fits the gap
+ما نوع هذه الكلمة؟ == What type of word is this?
+جارٍ تحميل الكلمات… == Loading the words…
+
+// plus.js
+أكمل تمريناً من أنواع الكلمات == Finish one word types exercise
+راجع ١٠ بطاقات == Review 10 cards
+
+// dictionary.js
+أنواع الكلمات == Word types
+الأفعال == Verbs
+الأسماء == Nouns
+الصفات == Adjectives
+الظروف == Adverbs
+أدوات وأعداد == Small words and numbers
+أداة أو عدد == Small word
+تدلّ على عمل أو حالة == They name an action or a state
+أشخاص وأشياء وأماكن وأفكار == People, things, places and ideas
+تصف الاسم == They describe a noun
+تصف الفعل أو الصفة أو الجملة == They describe a verb, an adjective or a sentence
+حروف جر وربط وأعداد == Prepositions, linking words and numbers
+ما نوع الكلمة؟ == What type is it?
+فعل أم اسم أم صفة أم ظرف == Verb, noun, adjective or adverb
+النوع المناسب في الجملة == The right form in a sentence
+أكمل الفراغ بالفعل أو الاسم أو الصفة أو الظرف == Fill the gap with the verb, noun, adjective or adverb
+عائلات الكلمات == Word families
+من create إلى creation وcreative وcreatively == From create to creation, creative and creatively
+الأفعال الشاذّة == Irregular verbs
+الماضي والتصريف الثالث == The past and the past participle
+الجموع الخاصّة == Special plurals
+جمع لا تكفيه إضافة s == Plurals that need more than an s
+المقارنة والتفضيل == Comparing
+من big إلى bigger وthe biggest == From big to bigger and the biggest
+المعدود وغير المعدود == Countable and uncountable
+متى نقول many ومتى نقول much == When to say many and when to say much
+الأضداد == Opposites
+كلمات متعاكسة من النوع نفسه == Words of the same type with opposite meanings
+لا توجد كلمة بهذا الشكل. جرّب كتابة أقصر. == No word looks like this. Try typing less.
+أظهر المزيد == Show more
+كل كلمات الموقع مرتّبة حسب نوعها، مع تصريف الأفعال والجموع والأضداد وعائلات الكلمات. ابحث عن أي كلمة أو اختر قسماً. == All the words of the site by type, with verb forms, plurals, opposites and word families. Search for any word or choose a section.
+جداول وتمارين == Tables and exercises
+ابحث بالإنكليزي أو بالعربي == Search in English or Arabic
+ابحث في هذه القائمة == Search this list
+بطاقات الحفظ == Flashcards
+تدرّب على معاني هذه القائمة • ١٠ == Practise the meanings in this list • 10
+أخطاؤك محفوظة في قسم الأخطاء. == Your mistakes are saved in the mistakes section.
+بطاقة الكلمة == Word details
+هذه الكلمة ليست في قاموس الموقع. == This word is not in the dictionary of the site.
+تصريف الفعل • فعل شاذّ == Verb forms • irregular
+تصريف الفعل == Verb forms
+مع he وshe وit == With he, she and it
+الماضي == Past
+التصريف الثالث == Past participle
+صيغة ing == The ing form
+الجمع == Plural
+واحد == One
+أكثر من واحد == More than one
+بين اثنين == Between two
+الأكثر == The most
+عائلة الكلمة == Word family
+عكسها وما يشبهها == Opposite and similar words
+العكس == Opposite
+قريبة في المعنى == Similar meaning
+كل الأفعال == All verbs
+كل الأسماء == All nouns
+كل الصفات == All adjectives
+كل الظروف == All adverbs
+كل الأدوات والأعداد == All small words and numbers
+كل الأنواع == All types
+كل الأقسام == All sections
+ابحث عن كلمة أخرى == Search for another word
+نهايات تكشف نوع الكلمة == Endings that show the type
+النهاية == Ending
+النوع == Type
+أمثلة == Examples
+ابدأ التمرين • ١٠ == Start the exercise • 10
+الفعل == Verb
+المفرد == Singular
+الصفة == Adjective
+الاسم == Noun
+كيف نعدّه == How to count it
+أكملت هذا القسم كله. أعده بعد أيام حتى يثبت. == You have finished this whole section. Repeat it in a few days so that it stays.
+أتقنت {} من {}. الجولة القادمة تكمل من حيث وصلت. == You have mastered {} of {}. The next round continues from there.
+كلمات جديدة أتقنتها == New words mastered
+جولة جديدة == New round
+الجدول والشرح == Table and explanation
+أتقنت هذا المستوى. == You have mastered this level.
+تحتاج ١٠ من ١٢ لإتقان المستوى. راجع جدول النهايات ثم أعد المحاولة. == You need 10 of 12 to master the level. Look at the table of endings, then try again.
+نتيجة أفضل == Better result
+أعد التمرين == Repeat the exercise
+بطاقاتي == My cards
+ثبتت في الذاكرة == Well remembered
+احفظ أي كلمة بالنجمة ☆، ثم راجعها هنا. كل مرّة تتذكّرها تعود إليك بعد مدّة أطول: يوم، ثم ٣ أيام، ثم أسبوع، ثم أسبوعان، حتى تثبت في ذاكرتك. == Save any word with the star ☆, then review it here. Each time you remember it, it comes back after a longer time: a day, then 3 days, then a week, then two weeks, until you know it well.
+أضف كلمات == Add words
+راجع الآن • {} == Review now • {}
+الوجه: عربي == Front: Arabic
+الوجه: إنكليزي == Front: English
+أنهيت مراجعة اليوم. المراجعة القادمة غداً. == Today's review is done. The next one is tomorrow.
+أنهيت مراجعة اليوم. المراجعة القادمة بعد {} أيام. == Today's review is done. The next one is in {} days.
+أضيفت {} بطاقات == Cards added: {}
+أضفت كل كلمات هذا المستوى == You have added every word of this level
+كلمات أخطائي {} == Words I got wrong {}
+وصلت إلى الحدّ الأعلى للبطاقات == You have reached the limit for cards
+اختر من القاموس == Choose from the dictionary
+تذكّرت كل البطاقات من أول مرّة. == You remembered every card the first time.
+البطاقات التي نسيتها رجعت إلى البداية، وستراها غداً. == The cards you forgot went back to the start. You will see them tomorrow.
+كمّل المراجعة • {} == Go on reviewing • {}
+اضغط لترى المعنى == Press to see the meaning
+نسيتها == I forgot it
+تذكّرتها == I remembered it
+
+// pages
+WordHop | بطاقات الحفظ == WordHop | Flashcards
+WordHop | أنواع الكلمات == WordHop | Word types
+أفعال وأسماء وصفات == Verbs, nouns and adjectives
+التصريفات الثلاثة == The three forms
+مراجعة على فترات == Review at intervals
+أنواع الكلمات • أفعال وأسماء وصفات مع جداول وتمارين == Word types • verbs, nouns and adjectives with tables and exercises

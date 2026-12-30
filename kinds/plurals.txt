@@ -1,0 +1,78 @@
+// Plurals that need more than an s: noun|plural|rule|Arabic
+// Rules: i irregular, y (y becomes ies), f (f becomes ves), o (add es after o), s (add es after s, x, z, ch, sh),
+// u (stays the same), l (Latin and Greek nouns), r (words that look special but only take s).
+// Positions are saved with the progress of players: add new lines at the end only.
+man|men|i
+woman|women|i
+child|children|i
+person|people|i
+foot|feet|i
+tooth|teeth|i
+mouse|mice|i
+goose|geese|i
+city|cities|y
+baby|babies|y
+story|stories|y
+country|countries|y
+party|parties|y
+family|families|y
+lady|ladies|y
+library|libraries|y
+butterfly|butterflies|y
+strawberry|strawberries|y
+bus|buses|s
+box|boxes|s
+class|classes|s
+dish|dishes|s
+watch|watches|s|ساعة يد
+beach|beaches|s
+glass|glasses|s
+church|churches|s|كنيسة
+sandwich|sandwiches|s
+address|addresses|s
+potato|potatoes|o
+tomato|tomatoes|o
+hero|heroes|o
+echo|echoes|o|صدى
+knife|knives|f
+wife|wives|f
+life|lives|f
+leaf|leaves|f
+wolf|wolves|f
+shelf|shelves|f
+half|halves|f
+thief|thieves|f
+loaf|loaves|f|رغيف
+scarf|scarves|f
+sheep|sheep|u
+fish|fish|u
+deer|deer|u
+aircraft|aircraft|u
+species|species|u
+series|series|u
+photo|photos|r
+piano|pianos|r
+video|videos|r
+radio|radios|r
+key|keys|r
+day|days|r
+toy|toys|r
+monkey|monkeys|r
+roof|roofs|r
+chief|chiefs|r
+cliff|cliffs|r
+crisis|crises|l
+analysis|analyses|l
+hypothesis|hypotheses|l
+thesis|theses|l
+basis|bases|l
+diagnosis|diagnoses|l
+criterion|criteria|l
+phenomenon|phenomena|l
+stimulus|stimuli|l
+bacterium|bacteria|l|بكتيريا
+medium|media|l|وسيلة إعلام
+datum|data|l|معلومة رقمية
+policeman|policemen|i
+grandchild|grandchildren|i|حفيد
+headquarters|headquarters|u

@@ -1,0 +1,18 @@
+// Adjectives and how to compare with them, by rule. The build works out the forms of every rule but the last.
+// Positions are saved with the progress of players: add new words at the end of a rule only.
+# e add er and est
+small tall short long old young cheap clean cold warm cool fast slow high low near dark light bright deep hard soft strong weak loud quiet rich poor smart sweet thick great new kind
+# r ends in e: add r and st
+large nice late safe wide strange rude simple close=قريب brave wise=حكيم gentle
+# d one short vowel before the last letter: double it
+big hot thin fat sad wet fit
+# y ends in y: becomes ier and iest
+happy easy busy heavy funny dirty early angry hungry thirsty noisy lazy lucky healthy pretty friendly dry wealthy sunny cloudy
+# m two syllables or more: more and most
+beautiful expensive important interesting difficult dangerous comfortable popular famous careful useful modern intelligent powerful delicious exciting patient=صبور honest generous polite serious successful convenient confident
+# i irregular
+good better best
+bad worse worst
+far farther/further farthest/furthest
+little less least
+many=كثير more most

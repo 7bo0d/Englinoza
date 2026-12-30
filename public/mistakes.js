@@ -23,7 +23,7 @@ It depends of the weather.|It depends on the weather.|الفعل depend يأخذ
 I went to home.|I went home.|كلمة home لا تحتاج to بعد go.
 She gave me a good advice.|She gave me some good advice.|كلمة advice لا تُعدّ، فلا نستخدم a.
 The life is short.|Life is short.|لا نستخدم the مع الأسماء العامة المجرّدة.`.split('\n').map(r=>r.split('|'))
- const kinds={w:'المفردات',p:'كتابة الجمل',g:'القواعد',f:'إكمال الكلمة',y:'المرادفات'}
+ const labels={w:'المفردات',p:'كتابة الجمل',g:'القواعد',f:'إكمال الكلمة',y:'المرادفات',k:'أنواع الكلمات'}
  function word(l,i,stage=0){
   const row=data[l]?.[i]
   if(!row)return
@@ -44,6 +44,7 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
   if(type==='g'){const it=grammar.item(key);return it&&{...it}}
   if(type==='f')return det.item(key)
   if(type==='y')return games.item(key)
+  if(type==='k')return kinds.item(key)
  }
  const rows=()=>Object.entries(plus.read().miss).map(([key,m])=>({key,...m,it:item(key,m.ok)})).filter(r=>r.it)
  const due=()=>Object.values(plus.read().miss).filter(r=>r.due<=day()).length
@@ -54,15 +55,16 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
  }
  function home(filter=''){
   // Sentences from the larger question bank have to be loaded before they can be shown.
-  if(det.lacks(Object.keys(plus.read().miss))&&navigator.onLine!==false&&!home.tried){home.tried=true;det.load().then(()=>home(filter),()=>home(filter));return}
+  const ids=Object.keys(plus.read().miss),more=[det,kinds].filter(x=>x.lacks(ids))
+  if(more.length&&!home.tried){home.tried=true;Promise.allSettled(more.map(x=>x.load())).then(()=>home(filter));return}
   const all=rows(),list=all.filter(r=>!filter||r.key[0]===filter),ready=list.filter(r=>r.due<=day())
   page('قسم الأخطاء','<div class="grid three"><div class="metric"><b>'+all.length+'</b>قيد المراجعة</div><div class="metric"><b>'+all.filter(r=>r.due<=day()).length+'</b>للمراجعة اليوم</div><div class="metric"><b>'+plus.read().mastered+'</b>أخطاء أتقنتها</div></div><p>كل إجابة خاطئة في الموقع تُحفظ هنا. يخرج الخطأ من القائمة بعد ثلاث إجابات صحيحة في أيام متباعدة، لأن التباعد يثبّت المعلومة.</p><div id="kinds"></div><div id="acts"></div><div id="missList"></div>')
   tabs(0)
   if(!all.length){action('ابدأ جولة كلمات',()=>go('/levels/'),'primary',$('acts'));$('missList').textContent='لا توجد أخطاء محفوظة. العب أي تمرين وستظهر أخطاؤك هنا.';return}
-  const types=Object.keys(kinds).filter(k=>all.some(r=>r.key[0]===k))
+  const types=Object.keys(labels).filter(k=>all.some(r=>r.key[0]===k))
   if(types.length>1){
    action('الكل '+all.length,()=>home(),filter?'':'primary',$('kinds'))
-   for(const k of types)action(kinds[k]+' '+all.filter(r=>r.key[0]===k).length,()=>home(k),filter===k?'primary':'',$('kinds'))
+   for(const k of types)action(labels[k]+' '+all.filter(r=>r.key[0]===k).length,()=>home(k),filter===k?'primary':'',$('kinds'))
   }
   if(ready.length)action('راجع أخطاء اليوم • '+Math.min(20,ready.length),()=>review(ready,filter),'primary',$('acts'))
   else $('acts').append(drill.node('p','note','أنهيت مراجعة اليوم. التدريب الإضافي لا يغيّر موعد المراجعة القادم.'))
@@ -71,10 +73,10 @@ The life is short.|Life is short.|لا نستخدم the مع الأسماء ال
   for(const r of list.sort((a,b)=>b.at-a.at).slice(0,60)){
    const el=drill.node('div','missRow'),q=drill.raw(drill.node('b','',r.it.q),r.it.q)
    el.append(q)
-   const a=drill.node('p','','الصحيح ');a.append(drill.raw(drill.node('bdi','ok',r.it.show||r.it.a),r.it.show||r.it.a));el.append(a)
-   if(r.g){const g=drill.node('p','','إجابتك ');g.append(drill.raw(drill.node('bdi','bad',r.g),r.g));el.append(g)}
+   const a=drill.node('p','','الصحيح ');a.append(Object.assign(drill.solution(r.it),{className:'ok'}));el.append(a)
+   if(r.g){const g=drill.node('p','','إجابتك ');g.append((r.it.ui?drill.mark:drill.raw)(drill.node('bdi','bad',r.g),r.g));el.append(g)}
    const wait=r.due-day()
-   el.append(drill.node('span','note',kinds[r.key[0]]+' • أخطأت '+r.n+(r.n===1?' مرّة':' مرّات')+' • أتقنت '+r.ok+'/3 • '+(wait<=0?'اليوم':wait===1?'غداً':'بعد '+wait+' أيام')))
+   el.append(drill.node('span','note',labels[r.key[0]]+' • أخطأت '+r.n+(r.n===1?' مرّة':' مرّات')+' • أتقنت '+r.ok+'/3 • '+(wait<=0?'اليوم':wait===1?'غداً':'بعد '+wait+' أيام')))
    host.append(el)
   }
   if(list.length>60)host.append(drill.node('p','note','نعرض أحدث ٦٠ خطأً.'))

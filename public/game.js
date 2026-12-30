@@ -105,6 +105,8 @@ $('answers').append(b)
 })
 $('msg').textContent=done?((s.choice===1?'أحسنت! +'+(s.hint?5:10)+' نجوم':'الجواب الصحيح هو '+row[1])+(g?' • '+row[5]:'')):s.hint?'بقى خيارين، جرّب هسه!':''
 $('msg').dataset.feedback=done&&s.choice!==1?'wrong':'right'
+document.querySelector('#quiz .star')?.remove()
+if(done&&s.l>2)$('next').before(cards.star(s.l,s.ids[s.i],{label:true}))
 $('hint').style.display=done||s.hint?'none':'flex'
 $('next').style.display=done?'flex':'none'
 $('next').textContent=s.i+1===s.ids.length?'النتيجة':'التالي'

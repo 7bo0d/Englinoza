@@ -1,0 +1,69 @@
+// Explanations of the word types. They stay Arabic when the visitor asked for Arabic explanations.
+// kinds.js
+بعد a وan وthe يأتي اسم، حتى لو سبقته صفة. == After a, an and the comes a noun, even when an adjective stands before it.
+بعد my وyour وhis وher وأمثالها يأتي اسم. == After my, your, his, her and similar words comes a noun.
+بعد حرف الجر مثل of وto وwith يأتي اسم. == After a preposition such as of, to or with comes a noun.
+الكلمة هنا هي التي نتحدّث عنها في الجملة، أي الفاعل، والفاعل اسم. == This word is what the sentence is about, its subject, and a subject is a noun.
+الكلمة هنا هي الشيء الذي وقع عليه الفعل، أي المفعول به، فهي اسم. == This word is what the verb acts on, its object, so it is a noun.
+بعد no وany وsome يأتي اسم. == After no, any and some comes a noun.
+الصفة تأتي قبل الاسم مباشرة وتصفه. == An adjective comes right before a noun and describes it.
+بعد is وare وwas وbe تأتي صفة تصف الفاعل. == After is, are, was and be comes an adjective that describes the subject.
+الصفة المنتهية بـ ing تصف الشيء الذي يسبّب الشعور. == An adjective that ends in ing describes the thing that causes the feeling.
+الصفة المنتهية بـ ed تصف شعور الشخص نفسه. == An adjective that ends in ed describes how the person feels.
+بعد to يأتي الفعل بصيغته الأصلية. == After to comes the base form of the verb.
+بعد can وwill وmust وshould يأتي الفعل بصيغته الأصلية. == After can, will, must and should comes the base form of the verb.
+الجملة تحتاج فعلاً بعد الفاعل. == The sentence needs a verb after its subject.
+بعد do وdoes وdid يأتي الفعل بصيغته الأصلية. == After do, does and did comes the base form of the verb.
+جملة الأمر تبدأ بالفعل بصيغته الأصلية. == An instruction starts with the base form of the verb.
+الظرف يصف الفعل، ويجيب عن السؤال: كيف حدث؟ == An adverb describes the verb and answers the question: how did it happen?
+الظرف يأتي قبل الصفة ويبيّن درجتها. == An adverb comes before an adjective and shows its degree.
+الظرف في أول الجملة يصف الجملة كلها. == An adverb at the start describes the whole sentence.
+هذا جمع شاذّ، ويُحفظ كما هو. == This plural is irregular, so learn it as it is.
+إذا انتهى الاسم بحرف y وقبله حرف ساكن، تصبح النهاية ies. == When a noun ends in a consonant and y, the ending becomes ies.
+تتحوّل النهاية f أو fe إلى ves. == The ending f or fe becomes ves.
+بعض الأسماء المنتهية بحرف o تأخذ es. == Some nouns that end in o take es.
+بعد s وx وch وsh نضيف es. == After s, x, ch and sh we add es.
+لا يتغيّر هذا الاسم في الجمع. == This noun stays the same in the plural.
+أصل الكلمة لاتيني أو يوناني، لذلك جمعها مختلف. == The word comes from Latin or Greek, so its plural is different.
+هذا الاسم يأخذ s فقط، ولا يتبع التغييرات الأخرى. == This noun only takes an s and does not follow the other changes.
+الصفة القصيرة تأخذ er للمقارنة وest للتفضيل. == A short adjective takes er to compare two and est for the most.
+الصفة المنتهية بحرف e تأخذ r وst فقط. == An adjective that ends in e only takes r and st.
+نكرّر الحرف الأخير إذا سبقه حرف علّة واحد قصير. == We double the last letter when one short vowel stands before it.
+تتحوّل y إلى i ثم نضيف er أو est. == The y becomes i, and then we add er or est.
+الصفة الطويلة لا تتغيّر، ونضع قبلها more أو most. == A long adjective does not change. We put more or most before it.
+هذه صفة شاذّة، وصيغها تُحفظ كما هي. == This adjective is irregular, so learn its forms as they are.
+لا نجمعه ولا نضع قبله a، ونحدّد كميته بكلمة أخرى. == It has no plural and takes no a. We show how much there is with another word.
+له جمع، ويأتي قبله a أو an. == It has a plural, and a or an can stand before it.
+
+// dictionary.js
+اختبرها: هل تستطيع أن تضع قبلها I أو to؟ مثل I create وto create. == Test it: can you put I or to before it? For example I create, to create.
+يتغيّر شكل الفعل مع الزمن: create ثم created ثم creating. == A verb changes with time: create, created, creating.
+اختبرها: هل تستطيع أن تضع قبلها a أو the أو my؟ مثل the creation. == Test it: can you put a, the or my before it? For example the creation.
+أغلب الأسماء لها جمع، وبعضها لا يُعدّ مثل water وadvice. == Most nouns have a plural, and some cannot be counted, such as water and advice.
+اختبرها: هل تستطيع أن تضعها بعد very وقبل الاسم؟ مثل a very creative idea. == Test it: can you put it after very and before a noun? For example a very creative idea.
+لا جمع للصفة في الإنكليزية: نقول big house وbig houses. == Adjectives have no plural in English: we say big house and big houses.
+اختبرها: هل تجيب عن السؤال كيف أو متى أو أين أو كم مرّة؟ == Test it: does it answer the question how, when, where or how often?
+أغلبها صفة أضيف لها ly مثل slowly، وبعضها بلا ly مثل always وsoon. == Most are an adjective with ly, such as slowly, and some have no ly, such as always and soon.
+كلمات قصيرة تربط أجزاء الجملة، مثل because وwith وafter. == Short words that join the parts of a sentence, such as because, with and after.
+عددها قليل وتتكرّر في كل جملة، لذلك احفظها أولاً. == There are few of them and they appear in every sentence, so learn them first.
+انظر إلى نهاية الكلمة أولاً، فكثير من النهايات خاصّ بنوع واحد. == Look at the ending of the word first. Many endings belong to one type only.
+بعض الكلمات تأتي بأكثر من نوع، لكن هذا التمرين يسأل فقط عن الكلمات الواضحة. == Some words can have more than one type, but this exercise only asks about the clear ones.
+تعلّم الكلمة مع عائلتها، فتحفظ أربع كلمات بجهد كلمة واحدة. == Learn a word with its family, and you remember four words with the effort of one.
+هذا مهمّ في اختبار Duolingo، لأن المعنى نفسه يتكرّر بأنواع مختلفة. == This matters in the Duolingo test, because the same meaning comes back in different types.
+الفعل العادي يأخذ ed في الماضي، أما هذه الأفعال فلها صيغ خاصة. == A regular verb takes ed in the past, but these verbs have forms of their own.
+نستخدم الماضي مع وقت انتهى: I went yesterday. == We use the past with a finished time: I went yesterday.
+نستخدم التصريف الثالث بعد have وhas وفي المبني للمجهول: I have gone. == We use the past participle after have and has, and in the passive: I have gone.
+القائمة مرتّبة من الأكثر استعمالاً، فابدأ من أولها. == The list starts with the most common verbs, so begin at the top.
+أسماء شاذّة: man ثم men، وchild ثم children. == Irregular nouns: man, men and child, children.
+حرف ساكن قبل y: city ثم cities. == A consonant before y: city, cities.
+النهاية f أو fe: knife ثم knives. == The ending f or fe: knife, knives.
+النهاية s أو x أو ch أو sh: box ثم boxes. == The ending s, x, ch or sh: box, boxes.
+أسماء من اللاتينية واليونانية: crisis ثم crises. == Nouns from Latin and Greek: crisis, crises.
+نقارن بين اثنين بـ er أو more، ثم نضع than: She is taller than me. == We compare two with er or more, and then put than: She is taller than me.
+نفضّل واحداً على الكل بـ est أو most، وقبلها the: the tallest girl. == We put one above all the others with est or most, and the before it: the tallest girl.
+لا نجمع بين الطريقتين، فعبارة more taller خطأ. == We never use both ways together, so more taller is wrong.
+المعدود له مفرد وجمع: a chair ثم two chairs، ونسأل عنه بـ How many. == A countable noun has a singular and a plural: a chair, two chairs. We ask about it with How many.
+غير المعدود لا يُجمع ولا يأتي قبله a، ونسأل عنه بـ How much. == An uncountable noun has no plural and takes no a. We ask about it with How much.
+لنعدّ غير المعدود نضيف كلمة قبله: a piece of advice. == To count an uncountable noun, we add a word before it: a piece of advice.
+حفظ الكلمة مع عكسها أسهل من حفظ كل كلمة وحدها. == Learning a word with its opposite is easier than learning each one alone.
+بعض الأضداد تُصنع ببادئة مثل un وin وim وil وdis. == Some opposites are made with a prefix such as un, in, im, il or dis.

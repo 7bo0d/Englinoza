@@ -33,6 +33,8 @@ function visit(){
   $('readyNow').textContent='جاهزيتك '+det.ready()+'%'
   const waiting=mistakes.due()
   if(waiting)$('dueNow').textContent=waiting+' للمراجعة اليوم'
+  const review=cards.due().length
+  if(review)$('cardsNow').textContent=review+' للمراجعة اليوم'
   $('homeQuests').append(plus.questBox())
   break
  }
@@ -53,6 +55,8 @@ function visit(){
  case 'certificates':if(index<0&&codes.indexOf(params.get('exam'))<0)awards.home();else awards.intro(codes.indexOf(params.get('exam')));break
  case 'grammar':grammar.open(params.get('topic'));break
  case 'games':games.open(params.get('game'));break
+ case 'words':kinds.open('home');break
+ case 'cards':kinds.open('deck');break
  case 'det':det.open(params.get('task'));break
  case 'mistakes':mistakes.home();break
  case 'player':players.show();break
