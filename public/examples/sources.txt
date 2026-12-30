@@ -1,4 +1,4 @@
-WordHop – vocabulary sources and adapted level assignments
+Englinoza – vocabulary sources and adapted level assignments
 https://github.com/openlanguageprofiles/olp-en-cefrj
 
 The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Copyright Tono Laboratory at TUFS. http://www.cefr-j.org/download.html
@@ -13,4 +13,4 @@ https://tatoeba.org/en/downloads
 https://creativecommons.org/licenses/by/2.0/fr/
 The other sample sentences are practice material with recurring patterns.
 
-WordHop corrected an Arabic spelling typo (قهوى → قهوة) in one A1 example; the original Tatoeba attribution is retained.
+Englinoza corrected an Arabic spelling typo (قهوى → قهوة) in one A1 example; the original Tatoeba attribution is retained.

@@ -1,4 +1,4 @@
-name: WordHop checks
+name: Englinoza checks
 on:
   push:
     branches: [main]

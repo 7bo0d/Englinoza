@@ -207,9 +207,9 @@ function addReading(l,daily,n){
  share.textContent='شارك نتيجتك وتحدَّ صديقاً'
  share.onclick=async()=>{
  const url=location.origin+'/daily/?level='+codes[level]
- const text='نتيجتي '+n+'/10 في تحدّي WordHop اليوم • '+codes[level]+'، شكد تتوقّع تجيب؟'
+ const text='نتيجتي '+n+'/10 في تحدّي Englinoza اليوم • '+codes[level]+'، شكد تتوقّع تجيب؟'
  try{
- if(navigator.share){await navigator.share({title:'WordHop',text,url});return}
+ if(navigator.share){await navigator.share({title:'Englinoza',text,url});return}
  await navigator.clipboard.writeText(text+' '+url)
  share.textContent='تم نسخ النتيجة ورابط التحدّي'
  }catch(e){if(e.name!=='AbortError')window.prompt('انسخ رابط التحدّي',url)}

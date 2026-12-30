@@ -60,7 +60,7 @@ const exam=(()=>{
  // Four tabs: what to do today, the numbered tests, practice by type, and the tools.
  const tabs=[['','اليوم'],['tests','الاختبارات'],['types','التدريب'],['tools','الأدوات']]
  function home(tab=''){
-  page('الاستعداد لاختبار Duolingo','<div id="tabs"></div><div id="tab"></div><p class="note">الدرجات هنا تقدير تدريبي ولا تضمن نتيجة رسمية. WordHop موقع مستقل غير تابع لـ Duolingo، والاسم علامة تجارية لصاحبها، وكل الأسئلة هنا من كتابتنا.</p>')
+  page('الاستعداد لاختبار Duolingo','<div id="tabs"></div><div id="tab"></div><p class="note">الدرجات هنا تقدير تدريبي ولا تضمن نتيجة رسمية. Englinoza موقع مستقل غير تابع لـ Duolingo، والاسم علامة تجارية لصاحبها، وكل الأسئلة هنا من كتابتنا.</p>')
   for(const [k,name] of tabs){const b=action(name,()=>{history.replaceState(null,'',k?link(k):home0);home(k)},k===tab?'primary':'',$('tabs'));if(k===tab)b.setAttribute('aria-current','page')}
   ;({tests:testsTab,types:typesTab,tools:toolsTab}[tab]||todayTab)($('tab'))
  }

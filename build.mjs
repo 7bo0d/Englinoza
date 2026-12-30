@@ -90,7 +90,7 @@ for(const file of readdirSync(out,{recursive:true}).filter(f=>f.endsWith('.html'
  html=html.replace(/<script src="\/(words|exam|dictionary|play)\.js"><\/script>/g,'').replace('</head>',(html.match(/<script src="\/(words|exam|dictionary|play)\.js"><\/script>/g)||[]).join('').replaceAll('<script src=', '<script defer src=')+'</head>')
  html=html.replace('<meta charset="utf-8">','<meta charset="utf-8">'+english).replace('<button id="night"',languageButton+'<button id="night"')
  if(/^(profile|stats|player)\//.test(file)&&!html.includes('name="robots"'))html=html.replace('</head>','<meta name="robots" content="noindex"></head>')
- if(file==='index.html'&&!html.includes('property="og:title"'))html=html.replace('</head>','<meta property="og:title" content="WordHop — Learn English"><meta property="og:description" content="5,000 words, English practice and free lessons"><meta property="og:type" content="website"><meta property="og:url" content="https://wordhopen.netlify.app/"><meta property="og:image" content="https://wordhopen.netlify.app/512.png"></head>')
+ if(file==='index.html'&&!html.includes('property="og:title"'))html=html.replace('</head>','<meta property="og:title" content="Englinoza — Learn English"><meta property="og:description" content="5,000 words, English practice and free lessons"><meta property="og:type" content="website"><meta property="og:url" content="https://wordhopen.netlify.app/"><meta property="og:image" content="https://wordhopen.netlify.app/512.png"></head>')
  if(/<main\b/.test(html)){
   html=html.replace(/<main\b/,'<main id="mainContent" tabindex="-1"')
   html=html.replace(/<body[^>]*>/i,'$&<a class="skipContent" href="#mainContent" translate="no">انتقل إلى المحتوى / Skip to content</a>')

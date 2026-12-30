@@ -1,6 +1,6 @@
-# WordHop
+# Englinoza
 
-WordHop is a free website for Arabic speakers who are learning English. It runs in the browser, needs no sign-up, and saves progress on the device.
+Englinoza is a free website for Arabic speakers who are learning English. It runs in the browser, needs no sign-up, and saves progress on the device.
 
 [Play now](https://wordhopen.netlify.app/)
 
@@ -64,7 +64,7 @@ The question bank holds:
 
 Scores are practice estimates and do not guarantee an official result. Writing and speaking are marked by simple rules in the browser, which cannot judge meaning or pronunciation the way an examiner does.
 
-WordHop is independent and is not affiliated with or endorsed by Duolingo. The questions were written for this project.
+Englinoza is independent and is not affiliated with or endorsed by Duolingo. The questions were written for this project.
 
 ## Run it locally
 
@@ -230,7 +230,7 @@ The regression suite checks bounded JSON input, cross-site writes, score and ide
 - Device-link codes unlock encrypted progress and must stay private. The public nickname is not a login credential. Existing local and cloud saves remain compatible.
 - The voluntary leaderboards accept client-reported scores. Their validation limits malformed and oversized reports but cannot prove that a player actually answered a question. A competitive leaderboard would require server-issued, replay-resistant question sessions and server-side scoring. Do not treat this leaderboard as an exam or prize system.
 - Avoid simultaneous edits to the same active test/round on different devices. Independent counters and records merge, but active question state belongs to the device answering it. Best-effort browser backups do not replace an exported copy of important progress.
-- Exam scores and CEFR placement are practice estimates. WordHop is independent of Duolingo and does not grant official exam results. Automatic speech recognition is approximate and depends on the browser and device.
+- Exam scores and CEFR placement are practice estimates. Englinoza is independent of Duolingo and does not grant official exam results. Automatic speech recognition is approximate and depends on the browser and device.
 
 ### Performance and monetization
 

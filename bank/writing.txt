@@ -1,4 +1,4 @@
-// Interactive Writing. Written for WordHop.
+// Interactive Writing. Written for Englinoza.
 // # question   ~ follow-up when nothing was written   then three themes: words that show the theme was covered|follow-up question when it was not
 // = model answer (optional)
 # Some people think that students should be paid for getting good grades. Do you agree or disagree?

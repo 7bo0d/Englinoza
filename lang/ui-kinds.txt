@@ -137,8 +137,8 @@
 تذكّرتها == I remembered it
 
 // pages
-WordHop | بطاقات الحفظ == WordHop | Flashcards
-WordHop | أنواع الكلمات == WordHop | Word types
+Englinoza | بطاقات الحفظ == Englinoza | Flashcards
+Englinoza | أنواع الكلمات == Englinoza | Word types
 أفعال وأسماء وصفات == Verbs, nouns and adjectives
 التصريفات الثلاثة == The three forms
 مراجعة على فترات == Review at intervals

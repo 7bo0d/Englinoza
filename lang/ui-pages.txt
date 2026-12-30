@@ -158,7 +158,7 @@
 الجمل والقواعد == Sentences and grammar
 
 // privacy/index.html
-آخر تحديث في ٢٩ كانون الأول ٢٠٢٦. توضّح هذه الصفحة كيف يتعامل WordHop مع بياناتك عند اللعب أو الدراسة أو التواصل معنا. == Last updated on 29 December 2026. This page explains how WordHop handles your data when you play, study or contact us.
+آخر تحديث في ٢٩ كانون الأول ٢٠٢٦. توضّح هذه الصفحة كيف يتعامل Englinoza مع بياناتك عند اللعب أو الدراسة أو التواصل معنا. == Last updated on 29 December 2026. This page explains how Englinoza handles your data when you play, study or contact us.
 اللعب بدون حساب == Playing without an account
 الحفظ السحابي وربط الأجهزة == Cloud saving and connecting devices
 الصوت والمايكروفون == Sound and microphone

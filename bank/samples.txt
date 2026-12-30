@@ -1,4 +1,4 @@
-// Topics for the Writing Sample and the Speaking Sample, one per line. Written for WordHop.
+// Topics for the Writing Sample and the Speaking Sample, one per line. Written for Englinoza.
 Some people think that we should always say what we believe, while others prefer to avoid conflict. Which approach do you agree with, and why?
 Describe a time when you had to adapt to a new situation. What was difficult, and what helped you?
 Is it more important to have a good memory or a good imagination? Support your opinion with examples.

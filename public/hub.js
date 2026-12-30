@@ -75,7 +75,7 @@ function installHelp(){
  ?['افتح اللعبة في <bdi>Safari</bdi> واضغط زر المشاركة، أو افتح قائمة الصفحة ثم اختَر «مشاركة».','مرّر للأسفل واختَر «إضافة إلى الشاشة الرئيسية» <bdi>(Add to Home Screen)</bdi>.','فعّل «فتح كتطبيق ويب» إذا ظهر، ثم اضغط «إضافة».']
  :android?['افتح الرابط في <bdi>Chrome</bdi> واضغط القائمة ⋮.','اختَر «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».','اضغط «إضافة» أو «تثبيت» للتأكيد.']
  :['افتح الرابط في <bdi>Chrome</bdi> أو <bdi>Edge</bdi>.','ابحث عن رمز تثبيت التطبيق بشريط العنوان أو خيار التثبيت بقائمة المتصفح.','إذا ما ظهر الخيار، تقدر تحفظ الرابط بالمفضّلة.']
- page('إضافة إلى الشاشة الرئيسية','<div id="installHelp"><img src="/apple.png" width="68" height="68" alt="WordHop"><p dir="ltr">Add to Home Screen</p><ol>'+instructions.map(t=>'<li>'+t+'</li>').join('')+'</ol></div>')
+ page('إضافة إلى الشاشة الرئيسية','<div id="installHelp"><img src="/apple.png" width="68" height="68" alt="Englinoza"><p dir="ltr">Add to Home Screen</p><ol>'+instructions.map(t=>'<li>'+t+'</li>').join('')+'</ol></div>')
 }
 async function installGame(){
  if(installed)return
